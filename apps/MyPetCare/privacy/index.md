@@ -2,23 +2,23 @@
 # MyPetCare 앱 개인정보 처리방침 (스토어 등록용 공개 URL: https://tootoomaa.github.io/apps/MyPetCare/privacy/)
 # 원본: MyPetCare 저장소의 docs/privacy-policy.md. 내용을 고칠 때는 원본을 먼저 고치고 이 파일 본문에 그대로 복사한다.
 layout: privacy-policy
-title: "MyPetCare 개인정보 처리방침 (Privacy Policy)"
+title: "마이펫케어(MyPetCare) 개인정보 처리방침 (Privacy Policy)"
 lng_pair: id_apps_mypetcare_privacy
-meta_description: "MyPetCare 앱의 개인정보 처리방침입니다. MyPetCare privacy policy."
+meta_description: "마이펫케어 앱의 개인정보 처리방침입니다. MyPetCare privacy policy."
 on_site_search_exclude: true
 ---
 
-# MyPetCare 개인정보 처리방침 (Privacy Policy)
+# 마이펫케어(MyPetCare) 개인정보 처리방침 (Privacy Policy)
 
 - 시행일: 2026년 12월 6일
-- 적용 앱: MyPetCare (iOS App Store / Google Play)
+- 적용 앱: 마이펫케어 (iOS App Store / Google Play)
 - 한국어 → English 순서로 같은 내용을 실었습니다. (English version follows the Korean text.)
 
 ---
 
 # 한국어
 
-MyPetCare(이하 "앱")는 반려동물의 호흡수·체중·증상·일정·산책을 기록하는 앱입니다.
+마이펫케어(이하 "앱")는 반려동물의 호흡수·체중·증상·일정·산책을 기록하는 앱입니다.
 이 방침은 앱이 어떤 정보를 다루고, 어디에 저장하며, 누구에게 전달되는지 설명합니다.
 
 ## 1. 요약
