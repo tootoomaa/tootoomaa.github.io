@@ -10,7 +10,7 @@ on_site_search_exclude: true
 
 # MyPetCare 개인정보 처리방침 (Privacy Policy)
 
-- 시행일: 2026년 12월 1일 (※ 게시일에 맞춰 수정)
+- 시행일: 2026년 12월 6일
 - 적용 앱: MyPetCare (iOS App Store / Google Play)
 - 한국어 → English 순서로 같은 내용을 실었습니다. (English version follows the Korean text.)
 
@@ -133,7 +133,7 @@ MyPetCare(이하 "앱")는 반려동물의 호흡수·체중·증상·일정·�
 
 # English
 
-**Effective date:** December 1, 2026 (※ update on the publication date)
+**Effective date:** December 6, 2026
 **Applies to:** MyPetCare (iOS App Store / Google Play)
 
 MyPetCare ("the App") lets you log your pet's breathing rate, weight, symptoms, schedules and walks.
