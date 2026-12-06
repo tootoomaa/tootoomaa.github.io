@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+{%- comment -%}
+  앱 공개 문서(개인정보 처리방침 등) 전용 레이아웃. 블로그 테마(사이드 프로필·상단 메뉴·푸터)를 쓰지 않고 문서만 화면 전체에 보여준다.
+  apps/<앱이름>/... 페이지에서 layout: app-doc 으로 쓴다.
+{%- endcomment -%}
+<html lang="{{ page.lang | default: 'ko' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  {%- if page.meta_description %}
+  <meta name="description" content="{{ page.meta_description | escape }}">
+  {%- endif %}
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <style>
+    :root { --fg: #1d1d1f; --muted: #6e6e73; --bg: #ffffff; --line: #d2d2d7; --head: #f5f5f7; --link: #0066cc; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fg: #f5f5f7; --muted: #a1a1a6; --bg: #000000; --line: #3a3a3c; --head: #1c1c1e; --link: #4da3ff; }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+      font-size: 16px; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 26px; line-height: 1.35; margin: 0 0 16px; }
+    h1 + ul, h1 ~ ul:first-of-type { color: var(--muted); }
+    h2 { font-size: 20px; margin: 36px 0 8px; }
+    h3 { font-size: 17px; margin: 24px 0 6px; }
+    a { color: var(--link); }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
+    ul { padding-left: 1.3em; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; display: block; overflow-x: auto; margin: 12px 0; }
+    th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: var(--head); }
+  </style>
+</head>
+<body>
+  <main>
+{{ content }}
+  </main>
+</body>
+</html>

@@ -1,7 +1,7 @@
 ---
 # MyPetCare 앱 개인정보 처리방침 (스토어 등록용 공개 URL: https://tootoomaa.github.io/apps/MyPetCare/privacy/)
 # 원본: MyPetCare 저장소의 docs/privacy-policy.md. 내용을 고칠 때는 원본을 먼저 고치고 이 파일 본문에 그대로 복사한다.
-layout: privacy-policy
+layout: app-doc
 title: "마이펫케어(MyPetCare) 개인정보 처리방침 (Privacy Policy)"
 lng_pair: id_apps_mypetcare_privacy
 meta_description: "마이펫케어 앱의 개인정보 처리방침입니다. MyPetCare privacy policy."

@@ -9,7 +9,7 @@ Jekyll(Mr. Green Jekyll Theme) 기반 개인 사이트. `main` 에 푸시하면 
 - `<앱이름>` 은 스토어 등록 앱 이름(영문)과 같게, 대소문자까지 그대로 쓴다. GitHub Pages URL 은 대소문자를 구분하므로 한 번 스토어에 등록한 경로는 바꾸거나 옮기지 않는다(링크가 깨지면 심사 반려 사유).
 - 앱에 관한 다른 공개 문서가 필요하면 같은 앱 폴더 아래에 둔다(예: `apps/<앱이름>/terms/`, `apps/<앱이름>/support/`).
 - 페이지 머리말(front matter)
-  - `layout: privacy-policy`
+  - `layout: app-doc` (블로그 테마 없이 문서만 화면 전체에 보이는 전용 레이아웃 `_layouts/app-doc.html`. 사이드 프로필·메뉴가 보이면 안 된다)
   - `title`: "<앱이름> 개인정보 처리방침 (Privacy Policy)"
   - `lng_pair`: `id_apps_<앱이름 소문자>_privacy` 처럼 사이트 안에서 겹치지 않게
   - `on_site_search_exclude: true`
