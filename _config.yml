@@ -21,6 +21,13 @@ baseurl: ""
 # Front Matter Defaults (https://jekyllrb.com/docs/configuration/front-matter-defaults/)
 ###########################################################
 defaults:
+  # app public docs (privacy policy etc.) under apps/: full-screen document without the blog theme
+  - scope:
+      path: "apps"
+    values:
+      layout: "app-doc"
+      on_site_search_exclude: true
+
   # for posts
   - scope:
       # to separate language posts folders

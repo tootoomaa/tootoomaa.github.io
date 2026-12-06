@@ -4,6 +4,7 @@ Jekyll(Mr. Green Jekyll Theme) 기반 개인 사이트. `main` 에 푸시하면 
 
 ## 앱 개인정보 처리방침 (`apps/`)
 
+- **`apps/` 아래의 모든 페이지는 블로그 틀 없이 문서만 화면 전체에 보이게 한다.** 왼쪽 프로필·상단 메뉴·검색·푸터 등 블로그 테마 요소가 보이면 안 된다. 전용 레이아웃 `_layouts/app-doc.html` 을 쓰고, `_config.yml` 의 `defaults`(scope path `apps`)가 `layout: app-doc` 을 기본으로 넣는다. 페이지 머리말에 테마 레이아웃(`default`, `privacy-policy` 등)을 지정하지 않는다. 새 문서 종류를 추가할 때도 같은 레이아웃을 쓴다.
 - 앱별 개인정보 처리방침은 `apps/<앱이름>/privacy/index.md` 에 둔다. 공개 URL 은 `https://tootoomaa.github.io/apps/<앱이름>/privacy/` 이고, 이 URL 을 App Store·Google Play 에 입력한다.
   - 예: MyPetCare → `apps/MyPetCare/privacy/index.md` → `https://tootoomaa.github.io/apps/MyPetCare/privacy/`
 - `<앱이름>` 은 스토어 등록 앱 이름(영문)과 같게, 대소문자까지 그대로 쓴다. GitHub Pages URL 은 대소문자를 구분하므로 한 번 스토어에 등록한 경로는 바꾸거나 옮기지 않는다(링크가 깨지면 심사 반려 사유).
