@@ -122,7 +122,6 @@ MyPetCare(이하 "앱")는 반려동물의 호흡수·체중·증상·일정·�
 
 ## 12. 문의
 
-- 개발자: tootoomaa
 - 이메일: mypetcare.support@gmail.com
 
 ## 13. 오픈소스 라이선스
@@ -240,7 +239,6 @@ If this policy changes, we will update the effective date and post it on this pa
 
 ## 12. Contact
 
-- Developer: tootoomaa
 - Email: mypetcare.support@gmail.com
 
 ## 13. Open-source licenses
