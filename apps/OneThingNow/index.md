@@ -1,13 +1,13 @@
 ---
 # OneThingNow 앱 지원 페이지 (스토어 등록용 지원 URL: https://tootoomaa.github.io/apps/OneThingNow/)
 layout: app-doc
-title: "OneThingNow 지원 (Support)"
+title: "지금당장하나(OneThingNow) 지원 (Support)"
 lng_pair: id_apps_onethingnow_support
-meta_description: "OneThingNow 앱 문의와 지원 안내입니다. OneThingNow support."
+meta_description: "지금당장하나(OneThingNow) 앱 문의와 지원 안내입니다. OneThingNow support."
 on_site_search_exclude: true
 ---
 
-# OneThingNow 지원
+# 지금당장하나(OneThingNow) 지원
 
 머릿속 할 일을 쏟아내고, 지금 할 하나만 골라 집중하는 단순한 할 일 앱입니다.
 
@@ -23,7 +23,7 @@ on_site_search_exclude: true
 
 - **할 일과 기록은 어디에 저장되나요?** 회원가입 없이 내 기기에만 저장돼요.
 - **앱을 지우면 기록도 사라지나요?** 네. 기록은 기기에만 있어서 앱을 지우면 함께 지워져요.
-- **타이머 알림이 오지 않아요.** 기기 설정에서 OneThingNow의 알림이 켜져 있는지 확인해 주세요.
+- **타이머 알림이 오지 않아요.** 기기 설정에서 지금당장하나의 알림이 켜져 있는지 확인해 주세요.
 
 - [개인정보 처리방침](/apps/OneThingNow/privacy/)
 

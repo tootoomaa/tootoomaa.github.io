@@ -2,16 +2,16 @@
 # OneThingNow 앱 개인정보 처리방침 (스토어 등록용 공개 URL: https://tootoomaa.github.io/apps/OneThingNow/privacy/)
 # 원본: OneThingNow 저장소의 docs/privacy-policy.md. 내용을 고칠 때는 원본을 먼저 고치고 이 파일 본문에 그대로 복사한다.
 layout: app-doc
-title: "OneThingNow 개인정보 처리방침 (Privacy Policy)"
+title: "지금당장하나(OneThingNow) 개인정보 처리방침 (Privacy Policy)"
 lng_pair: id_apps_onethingnow_privacy
-meta_description: "OneThingNow 앱의 개인정보 처리방침입니다. OneThingNow privacy policy."
+meta_description: "지금당장하나(OneThingNow) 앱의 개인정보 처리방침입니다. OneThingNow privacy policy."
 on_site_search_exclude: true
 ---
 
-# OneThingNow 개인정보 처리방침 (Privacy Policy)
+# 지금당장하나(OneThingNow) 개인정보 처리방침 (Privacy Policy)
 
 - 시행일: 2026년 12월 7일
-- 적용 앱: OneThingNow (iOS App Store / Google Play)
+- 적용 앱: 지금당장하나(OneThingNow) (iOS App Store / Google Play)
 - 문의: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
 - 한국어 → English 순서로 같은 내용을 실었습니다. (English version follows the Korean text.)
 
@@ -20,7 +20,7 @@ on_site_search_exclude: true
 # 한국어
 
 ## 1. 앱이 저장하는 정보
-OneThingNow는 회원가입이 없습니다. 할 일 목록, 완료 기록, 설정은 사용자의 기기 안에만 저장되고 운영자의 서버로 전송되지 않습니다. 앱을 삭제하면 기록도 함께 삭제됩니다.
+지금당장하나는 회원가입이 없습니다. 할 일 목록, 완료 기록, 설정은 사용자의 기기 안에만 저장되고 운영자의 서버로 전송되지 않습니다. 앱을 삭제하면 기록도 함께 삭제됩니다.
 
 ## 2. 수집하지 않는 정보
 앱은 개인정보를 수집하지 않습니다. 광고, 분석 도구, 외부 로그인, 결제 기능이 없으며, 제3자에게 제공하는 정보도 없습니다.
