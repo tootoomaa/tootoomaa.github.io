@@ -122,7 +122,7 @@ on_site_search_exclude: true
 
 ## 12. 문의
 
-- 이메일: mypetcare.support@gmail.com
+- 이메일: tootoomaa@gmail.com
 
 ## 13. 오픈소스 라이선스
 
@@ -239,7 +239,7 @@ If this policy changes, we will update the effective date and post it on this pa
 
 ## 12. Contact
 
-- Email: mypetcare.support@gmail.com
+- Email: tootoomaa@gmail.com
 
 ## 13. Open-source licenses
 

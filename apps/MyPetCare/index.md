@@ -15,7 +15,7 @@ on_site_search_exclude: true
 
 앱 사용 중 궁금한 점이나 문제가 있으면 아래 이메일로 알려 주세요. 보통 2~3일 안에 답변드려요.
 
-- 이메일: [mypetcare.support@gmail.com](mailto:mypetcare.support@gmail.com)
+- 이메일: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
 
 문의하실 때 사용 중인 기기 모델, OS 버전, 앱 버전을 함께 적어 주시면 빨리 확인할 수 있어요.
 
@@ -37,7 +37,7 @@ MyPetCare helps you log your pet's sleeping breathing rate, walks and care.
 
 If you have a question or run into a problem, email us. We usually reply within 2–3 days.
 
-- Email: [mypetcare.support@gmail.com](mailto:mypetcare.support@gmail.com)
+- Email: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
 
 Please include your device model, OS version and app version.
 
