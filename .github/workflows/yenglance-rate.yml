@@ -12,7 +12,12 @@ on:
   schedule:
     # 한국 시간 평일 09:10~18:10 매시 10분 (UTC 00:10~09:10)
     - cron: '10 0-9 * * 1-5'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force_fallback:
+        description: '수출입은행을 건너뛰고 예비 출처(ECB)·알림 메일 시험'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -36,6 +41,7 @@ jobs:
         id: rate
         env:
           KOREAEXIM_AUTHKEY: ${{ secrets.KOREAEXIM_AUTHKEY }}
+          FORCE_FALLBACK: ${{ inputs.force_fallback && '1' || '' }}
         run: node .github/scripts/yenglance-rate.mjs
       - name: 바뀌었으면 커밋
         run: |
