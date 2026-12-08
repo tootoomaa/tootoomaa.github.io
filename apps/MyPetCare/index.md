@@ -23,7 +23,7 @@ on_site_search_exclude: true
 
 - **기록은 어디에 저장되나요?** 회원가입 없이 내 기기에만 저장돼요. 설정 > 백업에서 백업 파일을 만들어 새 기기로 옮길 수 있어요.
 - **앱을 지우면 기록도 사라지나요?** 네. 지우기 전에 꼭 백업 파일을 만들어 두세요.
-- **질병을 진단해 주나요?** 아니요. 마이펫케어는 보호자가 직접 센 값을 기록하는 참고용 앱이에요. 걱정되면 동물병원에 문의하세요.
+- **질병을 진단해 주나요?** 아니요. 마이펫케어는 보호자가 직접 센 값을 기록하는 참고용 앱이에요.
 
 - [개인정보 처리방침](/apps/MyPetCare/privacy/)
 
@@ -45,6 +45,6 @@ Please include your device model, OS version and app version.
 
 - **Where is my data stored?** Only on your device, with no account. Use Settings > Backup to create a backup file and move it to a new device.
 - **If I delete the app, are my records gone?** Yes. Please create a backup file first.
-- **Does the app diagnose illness?** No. MyPetCare is a reference log of values you count yourself. If you're worried about your pet, please contact your veterinarian.
+- **Does the app diagnose illness?** No. MyPetCare is a reference log of values you count yourself.
 
 - [Privacy Policy](/apps/MyPetCare/privacy/)
