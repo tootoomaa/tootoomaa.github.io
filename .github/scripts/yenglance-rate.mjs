@@ -8,7 +8,7 @@
 //
 // 실행: KOREAEXIM_AUTHKEY=... node .github/scripts/yenglance-rate.mjs
 //       (DRY_RUN=1 이면 파일을 쓰지 않고 결과만 출력, FORCE_FALLBACK=1 이면 2순위만 시험)
-import {readFile, writeFile, mkdir} from 'node:fs/promises';
+import {readFile, writeFile, mkdir, appendFile} from 'node:fs/promises';
 
 const API = 'https://oapi.koreaexim.go.kr/site/program/financial/exchangeJSON';
 const FALLBACK_API = 'https://api.frankfurter.dev/v2/rates?base=JPY&quotes=KRW&providers=ECB';
@@ -72,7 +72,13 @@ let fallback = false;
 try {
   found = await fromKoreaExim();
 } catch (e) {
-  console.warn(`수출입은행 실패 → ${FALLBACK_SOURCE} 로 넘어감: ${e.message}`);
+  // 오류 문구에 인증키가 섞이지 않게 가린다 (로그·알림 메일로 나감)
+  const reason = key ? String(e.message).replaceAll(key, '***') : String(e.message);
+  console.warn(`수출입은행 실패 → ${FALLBACK_SOURCE} 로 넘어감: ${reason}`);
+  // 워크플로가 알림 메일을 보내도록 알린다
+  if (process.env.GITHUB_OUTPUT) {
+    await appendFile(process.env.GITHUB_OUTPUT, `fallback=true\nreason=${reason.replace(/\s+/g, ' ').slice(0, 300)}\n`);
+  }
   found = await fromEcb();
   fallback = true;
 }

@@ -1,5 +1,10 @@
 # 한눈엔(YenGlance) 환율 캐시: 한국수출입은행 JPY(100) 매매기준율을 apps/YenGlance/rate.json 으로 올린다.
 # 수출입은행이 실패하면(호출 한도·장애) 유럽중앙은행(ECB) 기준환율(Frankfurter API, 키 없음)로 대신한다.
+# 실패하거나 예비 출처로 넘어가면 메일을 보낸다. 필요한 비밀값(Settings > Secrets and variables > Actions):
+#   MAIL_USERNAME  보내는 Gmail 주소
+#   MAIL_PASSWORD  그 계정의 Gmail 앱 비밀번호 (2단계 인증 켠 뒤 발급)
+#   MAIL_TO        받는 주소 (쉼표로 여러 개)
+# MAIL_USERNAME 이 없으면 메일 단계는 건너뛴다.
 # 앱·위젯은 https://tootoomaa.github.io/apps/YenGlance/rate.json 만 읽는다.
 name: YenGlance 환율 캐시
 
@@ -20,12 +25,15 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: 환율 받기 (수출입은행 → 실패 시 ECB)
+        id: rate
         env:
           KOREAEXIM_AUTHKEY: ${{ secrets.KOREAEXIM_AUTHKEY }}
         run: node .github/scripts/yenglance-rate.mjs
@@ -39,3 +47,24 @@ jobs:
           git add apps/YenGlance/rate.json
           git commit -m "chore(yenglance): 환율 캐시 갱신"
           git push
+      - name: 실패·예비 출처 알림 메일
+        if: ${{ always() && env.MAIL_USERNAME != '' && (failure() || steps.rate.outputs.fallback == 'true') }}
+        # v24, 태그 대신 커밋으로 고정
+        uses: dawidd6/action-send-mail@27bf7a883db6de205849f760badd38a1a3ce0dd0
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.MAIL_USERNAME }}
+          password: ${{ secrets.MAIL_PASSWORD }}
+          to: ${{ secrets.MAIL_TO }}
+          from: 한눈엔 환율 캐시 <${{ secrets.MAIL_USERNAME }}>
+          subject: ${{ job.status == 'failure' && '[한눈엔] 환율 캐시 실패 — rate.json 갱신 안 됨' || '[한눈엔] 수출입은행 실패, 예비 출처(ECB)로 갱신' }}
+          body: |
+            저장소: ${{ github.repository }}
+            결과: ${{ job.status }}
+            예비 출처 사용: ${{ steps.rate.outputs.fallback || 'false' }}
+            수출입은행 오류: ${{ steps.rate.outputs.reason || '-' }}
+            실행 기록: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+            앱은 마지막으로 받은 환율로 계속 동작합니다. 수출입은행 오류가 계속되면 인증키(KOREAEXIM_AUTHKEY)와 호출 한도를 확인하세요.
