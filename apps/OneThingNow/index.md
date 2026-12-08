@@ -9,7 +9,7 @@ on_site_search_exclude: true
 
 # 지금당장하나(OneThingNow) 지원
 
-머릿속 할 일을 쏟아내고, 지금 할 하나만 골라 집중하는 단순한 할 일 앱입니다.
+머릿속 일을 쏟아내고, 하나를 골라 지금 바로 시작하는 단순한 할 일 앱입니다.
 
 ## 문의
 
@@ -25,6 +25,7 @@ on_site_search_exclude: true
 - **앱을 지우면 기록도 사라지나요?** 네. 기록은 기기에만 있어서 앱을 지우면 함께 지워져요.
 - **타이머 알림이 오지 않아요.** 기기 설정에서 지금당장하나의 알림이 켜져 있는지 확인해 주세요.
 
+- [앱 소개](/apps/OneThingNow/intro/)
 - [개인정보 처리방침](/apps/OneThingNow/privacy/)
 
 ---
@@ -47,4 +48,5 @@ Please include your device model, OS version and app version.
 - **If I delete the app, are my records gone?** Yes. Records live only on your device, so they are removed with the app.
 - **I don't get timer notifications.** Check that notifications for OneThingNow are turned on in your device settings.
 
+- [About the app (Korean)](/apps/OneThingNow/intro/)
 - [Privacy Policy](/apps/OneThingNow/privacy/)

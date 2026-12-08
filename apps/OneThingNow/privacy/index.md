@@ -10,7 +10,7 @@ on_site_search_exclude: true
 
 # 지금당장하나(OneThingNow) 개인정보 처리방침 (Privacy Policy)
 
-- 시행일: 2026년 12월 7일
+- 시행일: 2026년 12월 8일
 - 적용 앱: 지금당장하나(OneThingNow) (iOS App Store / Google Play)
 - 문의: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
 - 한국어 → English 순서로 같은 내용을 실었습니다. (English version follows the Korean text.)
@@ -20,7 +20,7 @@ on_site_search_exclude: true
 # 한국어
 
 ## 1. 앱이 저장하는 정보
-지금당장하나는 회원가입이 없습니다. 할 일 목록, 완료 기록, 설정은 사용자의 기기 안에만 저장되고 운영자의 서버로 전송되지 않습니다. 앱을 삭제하면 기록도 함께 삭제됩니다.
+지금당장하나는 회원가입이 없습니다. 할 일 목록, 완료 기록, 설정은 사용자의 기기 안에만 저장되고 운영자의 서버로 전송되지 않습니다. 앱을 삭제하면 기록도 함께 삭제됩니다. 홈 화면 위젯은 기기 안에서 같은 기록을 읽어 보여 줄 뿐, 외부로 보내지 않습니다.
 
 ## 2. 수집하지 않는 정보
 앱은 개인정보를 수집하지 않습니다. 광고, 분석 도구, 외부 로그인, 결제 기능이 없으며, 제3자에게 제공하는 정보도 없습니다.
@@ -44,11 +44,11 @@ on_site_search_exclude: true
 
 # English
 
-- Effective date: December 7, 2026
+- Effective date: December 8, 2026
 - Applies to: OneThingNow (iOS App Store / Google Play)
 
 ## 1. Data stored by the app
-OneThingNow has no accounts. Your task list, completion history and settings are stored only on your device and are never sent to our servers. Deleting the app deletes your records.
+OneThingNow has no accounts. Your task list, completion history and settings are stored only on your device and are never sent to our servers. Deleting the app deletes your records. Home screen widgets read the same records on the device and do not send them anywhere.
 
 ## 2. Data we do not collect
 The app does not collect personal information. There are no ads, analytics tools, third-party sign-in or payments, and no data is shared with third parties.

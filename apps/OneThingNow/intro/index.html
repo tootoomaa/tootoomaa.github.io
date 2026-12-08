@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지금당장하나 - 고민 말고 하나만 | OneThingNow</title>
+<meta name="description" content="머릿속 일을 쏟아내고, 하나를 골라 지금 바로 시작하는 단순한 할 일 앱. 가입 없이 무료, 기록은 내 기기에만 저장됩니다.">
+<link rel="canonical" href="https://tootoomaa.github.io/apps/OneThingNow/intro/">
+<link rel="icon" type="image/png" href="/apps/OneThingNow/intro/icon.png">
+<link rel="apple-touch-icon" href="/apps/OneThingNow/intro/icon.png">
+<meta name="theme-color" content="#F3F0E8">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="지금당장하나">
+<meta property="og:title" content="지금당장하나 - 고민 말고 하나만">
+<meta property="og:description" content="머릿속 일을 쏟아내고, 하나를 골라 지금 바로 시작하세요.">
+<meta property="og:url" content="https://tootoomaa.github.io/apps/OneThingNow/intro/">
+<meta property="og:image" content="https://tootoomaa.github.io/apps/OneThingNow/intro/screens/01.png">
+<meta property="og:locale" content="ko_KR">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"지금당장하나","alternateName":"OneThingNow","operatingSystem":"iOS, Android","applicationCategory":"ProductivityApplication","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<style>
+  :root { --bg:#F3F0E8; --card:#FBFAF6; --ink:#1B1A17; --sub:#6E6A61; --faint:#A7A296; --line:#DDD7CA; --accent:#D2552D; --soft:#F2DFD5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141412; --card:#1C1B18; --ink:#EDE9DF; --sub:#9C978C; --faint:#6B675E; --line:#2F2D29; --accent:#E5734B; --soft:#3A2720; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; line-height:1.6; word-break:keep-all; }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { border-bottom: 1px solid var(--line); }
+  .top { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; text-decoration:none; letter-spacing:-0.02em; }
+  .brand img { width:32px; height:32px; border-radius:8px; }
+  .hero { display:grid; grid-template-columns: 1.1fr 0.9fr; gap:48px; align-items:center; padding:72px 0 56px; }
+  .eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:14px; font-weight:600; color:var(--sub); }
+  .dot { width:8px; height:8px; border-radius:50%; background:var(--accent); }
+  h1 { font-size: clamp(34px, 5.2vw, 56px); line-height:1.15; letter-spacing:-0.04em; margin:16px 0 18px; }
+  .lead { font-size: 19px; color: var(--sub); margin: 0 0 28px; }
+  .stores { display:flex; flex-wrap:wrap; gap:10px; }
+  .store { border:1px solid var(--line); background:var(--card); border-radius:12px; padding:12px 18px; font-weight:600; font-size:15px; color:var(--sub); }
+  .phone { justify-self:center; width:min(320px, 80vw); border-radius:40px; border:10px solid var(--ink); overflow:hidden; background:var(--card); box-shadow: 0 30px 60px -30px rgba(0,0,0,.35); }
+  .phone img { display:block; width:100%; height:auto; }
+  section.steps { border-top:1px solid var(--line); padding: 64px 0; }
+  h2 { font-size: 28px; letter-spacing:-0.03em; margin:0 0 8px; }
+  .sub { color: var(--sub); margin:0 0 36px; }
+  .grid { display:grid; grid-template-columns: repeat(4, 1fr); gap:20px; }
+  .step { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px; }
+  .step img { width:100%; border-radius:10px; border:1px solid var(--line); display:block; }
+  .step .n { font-size:13px; font-weight:700; color:var(--accent); margin:14px 0 2px; }
+  .step h3 { font-size:18px; margin:0 0 4px; letter-spacing:-0.02em; }
+  .step p { margin:0; color:var(--sub); font-size:15px; }
+  section.points { border-top:1px solid var(--line); padding: 56px 0; }
+  .points ul { list-style:none; padding:0; margin:0; display:grid; grid-template-columns: repeat(3,1fr); gap:20px; }
+  .points li { border-left:3px solid var(--ink); padding-left:14px; }
+  .points b { display:block; font-size:17px; }
+  .points span { color: var(--sub); font-size:15px; }
+  footer { border-top:1px solid var(--line); padding: 28px 0 48px; color: var(--sub); font-size:14px; }
+  footer a { margin-right:16px; }
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; padding-top:48px; }
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .points ul { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 520px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="/apps/OneThingNow/intro/"><img src="/apps/OneThingNow/intro/icon.png" alt=""><span>지금당장하나</span></a>
+  <a href="/apps/OneThingNow/">문의</a>
+</div></header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>고민 말고 하나만</span>
+      <h1>뭘 해야 할지 모르겠다면,<br>지금 하나만 잡고 시작하세요.</h1>
+      <p class="lead">머릿속 일을 쏟아내고, 하나를 골라 바로 시작하는 단순한 할 일 앱입니다. 계획은 나중에 해도 됩니다.</p>
+      <div class="stores">
+        <span class="store">App Store · 출시 준비 중</span>
+        <span class="store">Google Play · 출시 준비 중</span>
+      </div>
+    </div>
+    <div class="phone"><img src="/apps/OneThingNow/intro/screens/01.png" alt="지금당장하나 목록 화면" width="660" height="1434"></div>
+  </section>
+
+  <section class="steps"><div class="wrap">
+    <h2>쏟아내고, 고르고, 시작하기</h2>
+    <p class="sub">앱이 하는 일은 이게 전부입니다.</p>
+    <div class="grid">
+      <div class="step"><img src="/apps/OneThingNow/intro/screens/02.png" alt="적기 화면" loading="lazy"><p class="n">1</p><h3>쏟아내기</h3><p>떠오르는 대로 적으세요. 순서도 정리도 필요 없어요.</p></div>
+      <div class="step"><img src="/apps/OneThingNow/intro/screens/03.png" alt="무작위로 뽑은 일" loading="lazy"><p class="n">2</p><h3>하나 고르기</h3><p>[시작]을 누르거나, 고르기 어려우면 무작위로 하나.</p></div>
+      <div class="step"><img src="/apps/OneThingNow/intro/screens/04.png" alt="활동 화면" loading="lazy"><p class="n">3</p><h3>지금 시작</h3><p>타이머를 정하면 그 일 하나만 화면에 남아요.</p></div>
+      <div class="step"><img src="/apps/OneThingNow/intro/screens/05.png" alt="기록 화면" loading="lazy"><p class="n">4</p><h3>돌아보기</h3><p>끝낸 일을 주·월·분기·년 그래프로 봐요.</p></div>
+    </div>
+  </div></section>
+
+  <section class="points"><div class="wrap">
+    <ul>
+      <li><b>가입 없이 바로</b><span>계정도 로그인도 없습니다. 켜면 바로 씁니다.</span></li>
+      <li><b>기록은 내 기기에만</b><span>할 일과 기록은 서버로 보내지 않습니다.</span></li>
+      <li><b>홈 화면 위젯</b><span>지금 할 일 하나, 무작위 뽑기, 남은 일 개수.</span></li>
+    </ul>
+  </div></section>
+</main>
+
+<footer><div class="wrap">
+  <a href="/apps/OneThingNow/">지원·문의</a><a href="/apps/OneThingNow/privacy/">개인정보 처리방침</a>
+  <p>© 2026 Kwangsoo Kim</p>
+</div></footer>
+</body>
+</html>
