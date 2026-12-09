@@ -7,6 +7,8 @@ meta_description: "체감한끗(Feels Notch) 앱 문의와 지원 안내입니�
 on_site_search_exclude: true
 ---
 
+- 한국어 → English 순서로 같은 내용을 실었습니다. ([English](#feels-notch-support))
+
 # 체감한끗 지원
 
 출퇴근 시간대 체감온도를 어제와 비교해서, 오늘 옷을 더 입을지 덜 입을지 알려 주는 앱입니다. 홈 화면·잠금화면 위젯과 Apple Watch 컴플리케이션을 지원해요.
@@ -28,3 +30,28 @@ on_site_search_exclude: true
 - **워치에 값이 안 보여요.** iPhone에서 체감한끗을 한 번 열면 워치로 최신 값이 전달돼요.
 
 - [개인정보 처리방침](/apps/ChegamHankkeut/privacy/)
+
+---
+
+# Feels Notch Support
+
+Feels Notch compares today's feels-like temperature with yesterday's for your commute times, and tells you whether to wear one more layer or one less. It supports Home Screen and Lock Screen widgets and Apple Watch complications.
+
+## Contact
+
+If you have a question or a problem with the app, please email us. We usually reply within 2–3 days.
+
+- Email: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
+
+Including your device model, OS version and app version helps us look into it faster.
+
+## FAQ
+
+- **Where is my data stored?** There is no sign-up. Everything stays on your device.
+- **How is the feels-like temperature calculated?** We use the Korea Meteorological Administration formulas (wind in winter, humidity in summer), and compare yesterday and today with the same formula.
+- **Can I use °F and mph?** Yes. Units follow your device region by default, and you can change them in Settings.
+- **The recommendations don't fit me.** Answer "How did your outfit feel?" with Cold, Just right or Warm, and the app gradually adjusts to you.
+- **The weather shows sample data.** Check your internet connection and open the app again. Weather data comes from  Weather (Apple WeatherKit).
+- **My watch shows no values.** Open Feels Notch on your iPhone once, and the latest values are sent to your watch.
+
+- [Privacy Policy](/apps/ChegamHankkeut/privacy/#english)
