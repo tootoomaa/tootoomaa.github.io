@@ -22,8 +22,8 @@ on_site_search_exclude: true
 이 약관은 운영자가 제공하는 수다판 앱(이하 "서비스")의 이용 조건과 운영자·이용자의 권리와 의무를 정합니다.
 
 ## 2. 가입과 계정
-- 만 14세 이상만 가입할 수 있습니다.
-- Apple·카카오·네이버·Google 계정으로 로그인하면 회원이 됩니다. 로그인하면 이 약관, [개인정보 처리방침](/apps/Sudapan/privacy/), [위치기반서비스 이용약관](/apps/Sudapan/location-terms/)에 동의한 것으로 봅니다.
+- 만 14세 이상만 이용할 수 있습니다. 첫 실행 때 만 14세 이상임을 확인받습니다.
+- Apple·카카오·네이버·Google 계정으로 로그인하면 회원이 됩니다. [위치기반서비스 이용약관](/apps/Sudapan/location-terms/)과 개인위치정보 수집·이용에는 첫 실행 때 따로 동의받습니다. 로그인하면 이 약관과 [개인정보 처리방침](/apps/Sudapan/privacy/)에 동의한 것으로 봅니다.
 - 로그인하지 않아도 주변 글을 볼 수 있습니다. 글쓰기·댓글·좋아요·신고·차단은 회원만 할 수 있습니다.
 - 회원은 언제든 앱의 설정 > 계정 삭제로 탈퇴할 수 있습니다.
 
@@ -74,8 +74,8 @@ on_site_search_exclude: true
 These terms set out the conditions for using the Sudapan app (the "Service") provided by the operator, and the rights and duties of the operator and users.
 
 ## 2. Accounts
-- You must be 14 or older to sign up.
-- You become a member by signing in with Apple, Kakao, Naver or Google. By signing in you agree to these terms, the [Privacy Policy](/apps/Sudapan/privacy/) and the [Location-Based Service Terms](/apps/Sudapan/location-terms/).
+- You must be 14 or older to use Sudapan; you confirm this at first launch.
+- You become a member by signing in with Apple, Kakao, Naver or Google. You agree separately to the [Location-Based Service Terms](/apps/Sudapan/location-terms/) and to the collection and use of personal location information at first launch. By signing in you agree to these terms and the [Privacy Policy](/apps/Sudapan/privacy/).
 - You can read nearby posts without signing in. Writing, commenting, liking, reporting and blocking are for members only.
 - You can delete your account anytime in Settings > Delete account.
 
