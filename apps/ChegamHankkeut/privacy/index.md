@@ -24,7 +24,9 @@ on_site_search_exclude: true
 체감한끗은 회원가입이 없습니다. 출근·퇴근 시각, 추위·더위 성향, 알림 설정, 고른 도시 또는 대략적인 위치, 받아 온 시간별 날씨, 입은 옷과 "추웠어요·딱 좋았어요·더웠어요" 기록은 사용자의 기기 안에만 저장되고 운영자의 서버로 전송되지 않습니다.
 
 ## 2. 위치
-출퇴근 시간대 날씨를 가져오기 위해 위치를 사용합니다. 위치 권한은 선택이며, 허용하면 앱을 쓰는 동안 대략적인 위치를 한 번 확인하고 소수 둘째 자리(약 1km)로 줄여서 씁니다. 허용하지 않아도 도시를 직접 골라 쓸 수 있고, 권한은 기기 설정에서 언제든 끌 수 있습니다.
+출퇴근 시간대 날씨를 가져오기 위해 위치를 사용합니다. 위치 권한은 선택이며, 허용하면 앱을 쓰는 동안 대략적인 위치를 한 번 확인하고 소수 둘째 자리(약 1km)로 줄여서 씁니다. 허용하지 않거나 위치를 확인하지 못하면 도시를 직접 검색해 고를 수 있고, 권한은 기기 설정에서 언제든 끌 수 있습니다.
+
+도시 검색(iOS)은 Apple 지도(MapKit)를 사용합니다. 입력한 검색어가 검색 결과를 받기 위해 Apple로 전송되며, 기기 식별자나 앱 기록은 붙이지 않습니다. 이 처리는 Apple의 개인정보 처리방침을 따릅니다. 고른 도시의 이름과 좌표(소수 둘째 자리로 줄임)는 기기 안에만 저장됩니다.
 
 ## 3. 날씨 받기 (Apple WeatherKit)
 날씨는 Apple WeatherKit으로 받습니다. 이때 줄인 좌표와 조회 기간이 Apple로 전송되며, 기기 식별자나 기록은 붙이지 않습니다. 이 처리는 Apple의 개인정보 처리방침(<https://www.apple.com/legal/privacy/>)을 따릅니다. Android에서는 WeatherKit 호출용 인증 토큰을 운영자가 Google Firebase에 둔 토큰 서버에서 받습니다. 이 요청에는 위치나 기록이 담기지 않으며, 인터넷 요청의 특성상 Google이 접속 IP 주소 등 접속 기록을 남길 수 있습니다. 운영자는 이 접속 기록을 활용하지 않습니다.
@@ -36,7 +38,7 @@ on_site_search_exclude: true
 아침 날씨 알림과 저녁 옷차림 피드백 알림은 기기 안에서 예약되며, 알림 권한은 기기 설정에서 언제든 끌 수 있습니다.
 
 ## 6. 광고 (Google AdMob)
-앱은 홈 화면 아래쪽과 설정 화면 중간에 Google AdMob 배너 광고를 보여 줍니다. 홈 화면 위젯과 Apple Watch에는 광고가 없습니다.
+앱은 홈 화면 아래쪽, 기록 화면 아래쪽, 설정 화면 중간에 Google AdMob 배너 광고를 보여 줍니다. 홈 화면 위젯과 Apple Watch에는 광고가 없습니다.
 
 Google AdMob은 광고 제공과 측정을 위해 다음 정보를 수집할 수 있습니다: 기기 식별자(광고 식별자 포함), 광고 상호작용 정보, IP 주소 기반 대략적 위치, 진단 정보. 앱이 저장한 출퇴근 시각, 위치, 날씨, 옷차림·피드백 기록은 광고에 쓰거나 Google에 보내지 않습니다.
 
@@ -79,7 +81,9 @@ Google AdMob은 광고 제공과 측정을 위해 다음 정보를 수집할 수
 Feels Notch has no accounts. Your commute and return times, cold/heat sensitivity, notification settings, chosen city or approximate location, downloaded hourly weather, and your outfit and "cold / just right / hot" records are stored only on your device and are never sent to our servers.
 
 ## 2. Location
-The app uses your location to get the weather for your commute. Location access is optional. If you allow it, the app checks your approximate location once while in use and rounds it to two decimal places (about 1 km). You can pick a city instead, and you can turn off location access anytime in your device settings.
+The app uses your location to get the weather for your commute. Location access is optional. If you allow it, the app checks your approximate location once while in use and rounds it to two decimal places (about 1 km). If you don't allow it or your location can't be determined, you can search for and pick a city instead, and you can turn off location access anytime in your device settings.
+
+City search on iOS uses Apple Maps (MapKit). The text you type is sent to Apple to get search results, with no device identifier or app records attached, under the Apple Privacy Policy. The chosen city's name and coordinates (rounded to two decimal places) are stored only on your device.
 
 ## 3. Weather (Apple WeatherKit)
 Weather comes from Apple WeatherKit. The rounded coordinates and the requested time range are sent to Apple, with no device identifier or records attached, under the Apple Privacy Policy (<https://www.apple.com/legal/privacy/>). On Android, the app gets a WeatherKit access token from our token server on Google Firebase. That request carries no location or records; as with any web request, Google may log access information such as your IP address. We do not use those logs.
@@ -91,7 +95,7 @@ The watch app exchanges with your iPhone only a display summary (feels-like temp
 Morning weather and evening outfit-feedback notifications are scheduled on your device. You can turn them off anytime in your device settings.
 
 ## 6. Ads (Google AdMob)
-The app shows Google AdMob banner ads at the bottom of the home screen and in the middle of the settings screen. There are no ads in home screen widgets or on Apple Watch.
+The app shows Google AdMob banner ads at the bottom of the home and history screens and in the middle of the settings screen. There are no ads in home screen widgets or on Apple Watch.
 
 Google AdMob may collect device identifiers (including the advertising identifier), ad interaction data, approximate location based on IP address, and diagnostics for advertising and measurement. Your commute times, location, weather, and outfit/feedback records stored by the app are not used for ads or sent to Google.
 
