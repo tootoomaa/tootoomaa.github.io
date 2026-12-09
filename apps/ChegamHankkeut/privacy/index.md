@@ -10,7 +10,7 @@ on_site_search_exclude: true
 
 # 체감한끗(Feels Notch) 개인정보 처리방침 (Privacy Policy)
 
-- 시행일: 2026년 12월 8일
+- 시행일: 2026년 12월 9일 (이전 버전: 2026년 12월 8일)
 - 적용 앱: 체감한끗(Feels Notch) (iOS App Store / Google Play, Apple Watch 포함)
 - 운영자: Kwangsoo Kim (개인 개발자)
 - 문의: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
@@ -35,19 +35,28 @@ on_site_search_exclude: true
 ## 5. 알림
 아침 날씨 알림과 저녁 옷차림 피드백 알림은 기기 안에서 예약되며, 알림 권한은 기기 설정에서 언제든 끌 수 있습니다.
 
-## 6. 수집하지 않는 정보
-운영자는 개인정보를 수집하지 않습니다. 광고, 외부 로그인, 결제 기능이 없고, 광고 식별자나 쿠키 같은 자동 수집 장치도 쓰지 않습니다. 운영자가 개인정보를 제3자에게 제공하거나 처리를 위탁하는 일은 없습니다.
+## 6. 광고 (Google AdMob)
+앱은 홈 화면 아래쪽과 설정 화면 중간에 Google AdMob 배너 광고를 보여 줍니다. 홈 화면 위젯과 Apple Watch에는 광고가 없습니다.
 
-## 7. 보관과 삭제
-운영자는 사용자의 기록을 따로 보관하지 않습니다. 기기에 저장된 기록은 앱의 설정 > 모든 기록 지우기 또는 앱 삭제로 모두 지워집니다. iOS에서는 사용자가 켠 iCloud·기기 백업에 앱 기록이 함께 담길 수 있으며, 이는 사용자의 Apple 계정 설정을 따르고 운영자는 접근할 수 없습니다.
+Google AdMob은 광고 제공과 측정을 위해 다음 정보를 수집할 수 있습니다: 기기 식별자(광고 식별자 포함), 광고 상호작용 정보, IP 주소 기반 대략적 위치, 진단 정보. 앱이 저장한 출퇴근 시각, 위치, 날씨, 옷차림·피드백 기록은 광고에 쓰거나 Google에 보내지 않습니다.
 
-## 8. 이용자의 권리
+- iOS에서는 앱을 처음 실행할 때 광고 추적에 관한 설명과 Apple의 추적 허용(ATT) 팝업을 한 번 보여 줍니다. 허용한 경우에만 광고 식별자가 맞춤 광고에 사용되며, 허용하지 않아도 맞춤이 아닌 광고가 표시되고 앱은 그대로 쓸 수 있습니다. 선택은 기기의 설정 > 개인정보 보호 및 보안 > 추적에서 바꿀 수 있습니다.
+- 유럽 등 동의가 필요한 지역에서는 Google의 동의 화면이 표시되고, 해당 지역에서는 앱의 설정 > "광고 개인정보 설정"에서 언제든 선택을 바꿀 수 있습니다.
+- Google의 정보 처리 방식: <https://policies.google.com/technologies/partner-sites>
+
+## 7. 운영자가 수집하지 않는 정보
+운영자는 개인정보를 직접 수집하거나 서버에 보관하지 않습니다. 회원가입, 외부 로그인, 결제 기능이 없습니다. 앱에 포함된 Google AdMob이 광고를 위해 수집하는 정보는 6절을 따르며, 그 밖에 운영자가 개인정보를 제3자에게 제공하거나 처리를 위탁하는 일은 없습니다.
+
+## 8. 보관과 삭제
+운영자는 사용자의 기록을 따로 보관하지 않습니다. Google AdMob이 수집한 정보의 보관과 삭제는 Google의 정책을 따릅니다. 기기에 저장된 기록은 앱의 설정 > 모든 기록 지우기 또는 앱 삭제로 모두 지워집니다. iOS에서는 사용자가 켠 iCloud·기기 백업에 앱 기록이 함께 담길 수 있으며, 이는 사용자의 Apple 계정 설정을 따르고 운영자는 접근할 수 없습니다.
+
+## 9. 이용자의 권리
 운영자가 보관하는 개인정보가 없으므로 열람·정정·삭제를 요청할 대상 정보가 없습니다. 모든 기록은 앱에서 직접 지울 수 있습니다. 궁금한 점은 아래 문의처로 연락해 주세요.
 
-## 9. 아동
+## 10. 아동
 이 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 정보를 수집하지 않습니다.
 
-## 10. 개인정보 보호책임자와 문의
+## 11. 개인정보 보호책임자와 문의
 - 개인정보 보호책임자: Kwangsoo Kim
 - 이메일: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
 
@@ -55,14 +64,14 @@ on_site_search_exclude: true
 - 개인정보침해신고센터(한국인터넷진흥원): 국번 없이 118, privacy.kisa.or.kr
 - 개인정보분쟁조정위원회: 1833-6972, www.kopico.go.kr
 
-## 11. 변경
+## 12. 변경
 이 방침이 바뀌면 이 페이지에 게시하고 시행일을 갱신합니다.
 
 ---
 
 # English
 
-- Effective date: December 8, 2026
+- Effective date: December 9, 2026 (previous version: December 8, 2026)
 - Applies to: Feels Notch (iOS App Store / Google Play, including Apple Watch)
 - Operator: Kwangsoo Kim (individual developer)
 
@@ -81,21 +90,30 @@ The watch app exchanges with your iPhone only a display summary (feels-like temp
 ## 5. Notifications
 Morning weather and evening outfit-feedback notifications are scheduled on your device. You can turn them off anytime in your device settings.
 
-## 6. Data we do not collect
-We do not collect personal information. The app has no ads, third-party sign-in, or payments, and uses no automatic collection such as advertising identifiers or cookies. We do not share personal information with third parties or outsource its processing.
+## 6. Ads (Google AdMob)
+The app shows Google AdMob banner ads at the bottom of the home screen and in the middle of the settings screen. There are no ads in home screen widgets or on Apple Watch.
 
-## 7. Retention and deletion
-We do not keep your records. Records on your device are removed with Settings > Clear all data in the app, or by deleting the app. On iOS, app data may be included in iCloud or device backups you turn on; this follows your Apple account settings and we cannot access it.
+Google AdMob may collect device identifiers (including the advertising identifier), ad interaction data, approximate location based on IP address, and diagnostics for advertising and measurement. Your commute times, location, weather, and outfit/feedback records stored by the app are not used for ads or sent to Google.
 
-## 8. Your rights
+- On iOS, when you first open the app, an explanation about ad tracking and Apple's App Tracking Transparency prompt are shown once. The advertising identifier is used for personalized ads only if you allow it; if you don't, you still see non-personalized ads and can use the app as usual. You can change this anytime in Settings > Privacy & Security > Tracking.
+- In regions that require consent, Google's consent form is shown, and in those regions you can change your choice anytime from Settings > "Ad privacy settings" in the app.
+- How Google uses data: <https://policies.google.com/technologies/partner-sites>
+
+## 7. Data we do not collect
+We do not collect personal information ourselves or keep it on any server. The app has no accounts, third-party sign-in, or payments. Information that Google AdMob, included in the app, collects for advertising is covered in section 6; otherwise we do not share personal information with third parties or outsource its processing.
+
+## 8. Retention and deletion
+We do not keep your records. Data collected by Google AdMob is retained and deleted under Google's policies. Records on your device are removed with Settings > Clear all data in the app, or by deleting the app. On iOS, app data may be included in iCloud or device backups you turn on; this follows your Apple account settings and we cannot access it.
+
+## 9. Your rights
 Because we hold no personal information, there is nothing to access, correct, or delete on our side. You can remove all records in the app. Contact us with any questions.
 
-## 9. Children
+## 10. Children
 The app is not directed to children under 14 and does not collect children's information.
 
-## 10. Privacy officer and contact
+## 11. Privacy officer and contact
 - Privacy officer: Kwangsoo Kim
 - Email: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
 
-## 11. Changes
+## 12. Changes
 If this policy changes, we will post the update on this page and revise the effective date.
