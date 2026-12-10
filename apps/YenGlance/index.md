@@ -9,7 +9,7 @@ on_site_search_exclude: true
 
 # 한눈엔(YenGlance) 지원
 
-엔화를 누르면 원화가 바로 보이는 일본 여행용 엔화 계산기입니다.
+엔화를 누르거나 가격표를 비추면 내 통화 금액이 바로 보이는 일본 여행용 엔화 계산기입니다.
 
 ## 문의
 
@@ -21,16 +21,17 @@ on_site_search_exclude: true
 
 ## 자주 묻는 질문
 
-- **환율은 어디서 오나요?** 한국수출입은행이 고시하는 매매기준율을 씁니다. 받지 못한 날은 유럽중앙은행 기준환율을 씁니다. 참고용 환율이라 카드사·은행이 실제로 적용하는 환율과 다를 수 있어요.
+- **환율은 어디서 오나요?** 유럽중앙은행(ECB)이 영업일마다 고시하는 기준환율을 쓰고, ECB가 고시하지 않는 통화만 exchange-api(fawazahmed0, CC0)의 값을 씁니다. 참고용 환율이라 카드사·은행이 실제로 적용하는 환율과 다를 수 있어요.
+- **내 통화는 어떻게 바꾸나요?** 처음에는 기기의 지역 설정에 맞춰 정해지고, 설정 > 내 통화에서 바꿀 수 있어요.
 - **인터넷이 없어도 되나요?** 네. 마지막으로 받은 환율로 계산하고, 처음 설치한 뒤 인터넷이 없으면 앱에 들어 있는 기본 환율을 씁니다.
-- **환산 기록은 어디에 저장되나요?** 회원가입 없이 내 기기에만 저장돼요. 앱을 지우면 함께 지워져요.
+- **계산 기록은 어디에 저장되나요?** 회원가입 없이 내 기기에만 저장돼요. 앱을 지우면 함께 지워져요.
 - [개인정보 처리방침](/apps/YenGlance/privacy/)
 
 ---
 
 # YenGlance Support
 
-YenGlance is a yen-to-won calculator for trips to Japan.
+YenGlance is a yen converter for trips to Japan. Type a yen amount or point your camera at a price tag to see it in your home currency.
 
 ## Contact
 
@@ -42,7 +43,8 @@ Please include your device model, OS version and app version.
 
 ## FAQ
 
-- **Where does the rate come from?** The Export-Import Bank of Korea's published base rate, or the European Central Bank reference rate on days it is unavailable. It is for reference and may differ from card or bank rates.
+- **Where does the rate come from?** European Central Bank (ECB) reference rates, published on business days, plus exchange-api (fawazahmed0, CC0) only for currencies the ECB does not publish. Rates are for reference and may differ from card or bank rates.
+- **How do I change my currency?** It is picked from your device's region at first, and you can change it in Settings > Home currency.
 - **Does it work offline?** Yes. It uses the last downloaded rate, or a built-in default rate if it has never been online.
 - **Where is my history stored?** Only on your device, with no account. It is removed when you delete the app.
 - [Privacy Policy](/apps/YenGlance/privacy/)

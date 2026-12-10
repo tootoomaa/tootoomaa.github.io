@@ -10,7 +10,7 @@ on_site_search_exclude: true
 
 # 한눈엔(YenGlance) 개인정보 처리방침 (Privacy Policy)
 
-- 시행일: 2026년 12월 8일
+- 시행일: 2026년 12월 10일 (이전 버전 2026년 12월 8일)
 - 적용 앱: 한눈엔(YenGlance) (iOS App Store / Google Play)
 - 운영자: Kwangsoo Kim (개인 개발자)
 - 문의: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
@@ -22,7 +22,9 @@ on_site_search_exclude: true
 
 ## 1. 앱이 저장하는 정보
 
-한눈엔은 회원가입이 없습니다. 환산 기록, 마지막으로 받은 환율, 화면 설정(다크 모드 등)은 사용자의 기기 안에만 저장되고 운영자의 서버로 전송되지 않습니다.
+한눈엔은 회원가입이 없습니다. 계산 기록, 마지막으로 받은 환율, 내 통화, 앱 언어, 화면 설정(다크 모드 등)은 사용자의 기기 안에만 저장되고 운영자의 서버로 전송되지 않습니다.
+
+처음 실행할 때 내 통화를 정하기 위해 기기의 지역 설정(예: 대한민국)을 기기 안에서 읽습니다. 위치 정보(GPS)는 쓰지 않으며, 지역 설정 값은 기기 밖으로 보내지 않습니다. 내 통화는 설정에서 언제든 바꿀 수 있습니다.
 
 ## 2. 환율 받기
 
@@ -30,7 +32,7 @@ on_site_search_exclude: true
 
 ## 3. 카메라
 
-가격표와 메뉴판의 엔화 가격을 읽어 원화로 보여 주기 위해, 카메라 화면을 쓰는 동안에만 카메라를 사용합니다. 글자 인식은 기기 안에서만 처리하며, 사진이나 영상을 저장하거나 외부로 전송하지 않습니다. 카메라 권한은 기기 설정에서 언제든 끌 수 있고, 꺼도 키패드 환산은 그대로 쓸 수 있습니다.
+가격표와 메뉴판의 엔화 가격을 읽어 내 통화로 보여 주기 위해, 카메라 화면을 쓰는 동안에만 카메라를 사용합니다. 글자 인식은 기기 안에서만 처리하며, 사진이나 영상을 저장하거나 외부로 전송하지 않습니다. 카메라 권한은 기기 설정에서 언제든 끌 수 있고, 꺼도 키패드 환산은 그대로 쓸 수 있습니다.
 
 ## 4. 수집하지 않는 정보
 
@@ -66,13 +68,15 @@ on_site_search_exclude: true
 
 # English
 
-- Effective date: December 8, 2026
+- Effective date: December 10, 2026 (previous version: December 8, 2026)
 - Applies to: YenGlance (iOS App Store / Google Play)
 - Operator: Kwangsoo Kim (individual developer)
 
 ## 1. Data stored by the app
 
-YenGlance has no accounts. Your conversion history, the last downloaded exchange rate, and display settings (such as dark mode) are stored only on your device and are never sent to our servers.
+YenGlance has no accounts. Your calculation history, the last downloaded exchange rate, your home currency, app language, and display settings (such as dark mode) are stored only on your device and are never sent to our servers.
+
+On first launch, the app reads your device's region setting on the device to pick your home currency. It does not use location (GPS), and the region setting never leaves your device. You can change your home currency anytime in Settings.
 
 ## 2. Exchange rate download
 
@@ -80,7 +84,7 @@ To show the yen exchange rate, the app downloads a rate file that we host on Git
 
 ## 3. Camera
 
-To read yen prices on price tags and menus and show them in won, the app uses the camera only while the camera screen is open. Text recognition runs on the device only; photos and video are never stored or sent anywhere. You can turn off camera access anytime in your device settings, and the keypad calculator still works.
+To read yen prices on price tags and menus and show them in your home currency, the app uses the camera only while the camera screen is open. Text recognition runs on the device only; photos and video are never stored or sent anywhere. You can turn off camera access anytime in your device settings, and the keypad calculator still works.
 
 ## 4. Data we do not collect
 
