@@ -52,6 +52,8 @@ Google AdMob은 광고 제공과 측정을 위해 다음 정보를 수집할 수
 - Firebase Analytics는 앱 설치별 식별자, 앱에서 일어난 일부 이벤트(예: 처음 설정 완료, 피드백 입력, 알림 켜기, 위치 방식 선택), 기기 모델·운영체제·앱 버전, IP 주소로 추정한 국가 등 대략적 지역을 수집합니다.
 - Firebase Crashlytics는 앱이 멈추거나 오류가 났을 때 오류 내용, 기기 모델·운영체제·앱 버전, 설치별 식별자를 수집합니다.
 - 이 정보에는 위치 좌표, 도시 이름, 출퇴근 시각, 옷차림·피드백 기록 내용 같은 입력값을 넣지 않습니다. 광고 식별자(IDFA)는 사용하지 않으며, 이 정보를 광고에 쓰지 않습니다.
+- 앱의 설정 > '사용 통계 및 진단 데이터 공유'에서 언제든 끌 수 있습니다.
+- 유럽 등 동의가 필요한 지역에서는 동의한 경우에만 수집합니다.
 - 정보는 Google의 서버(미국 등 해외 포함)에서 처리·보관되며, 보관과 삭제는 Google의 정책을 따릅니다. 운영자는 통계 화면과 오류 보고만 볼 수 있고, 특정 개인을 알아보는 데 쓰지 않습니다.
 - Google의 정보 처리 방식: <https://firebase.google.com/support/privacy>
 
@@ -118,6 +120,8 @@ To fix and improve the app, we use Google Firebase Analytics (usage statistics) 
 - Firebase Analytics collects a per-installation identifier, some in-app events (for example, finishing setup, submitting feedback, turning on notifications, choosing a location method), device model, OS and app version, and approximate region such as country estimated from your IP address.
 - Firebase Crashlytics collects crash and error details, device model, OS and app version, and a per-installation identifier when the app crashes or hits an error.
 - None of this includes your inputs such as location coordinates, city names, commute times, or outfit/feedback records. The advertising identifier (IDFA) is not used, and this data is not used for ads.
+- You can turn this off at any time in the app under Settings > 'Share usage & diagnostics'.
+- In regions where consent is required, such as Europe, we collect this data only if you agree.
 - The data is processed and stored on Google's servers (including outside your country, such as in the United States) and is retained and deleted under Google's policies. We see only aggregate statistics and crash reports and do not use them to identify you.
 - How Google handles this data: <https://firebase.google.com/support/privacy>
 
