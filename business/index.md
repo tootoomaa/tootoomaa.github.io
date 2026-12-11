@@ -30,9 +30,8 @@ on_site_search_exclude: true
 - [지금당장하나 (OneThingNow)](/apps/OneThingNow/)
 - [마이펫케어 (MyPetCare)](/apps/MyPetCare/)
 - [캔들다이얼 (CandleDial)](/apps/CandleDial/)
-- [Highlit](/apps/Highlit/)
+- [하일릿 (Highlit)](/apps/Highlit/)
 - [체감한끗 (Feels Notch)](/apps/ChegamHankkeut/)
-- [수다판 (Sudapan)](/apps/Sudapan/)
 - [한눈엔 (YenGlance)](/apps/YenGlance/)
 
 ---
@@ -60,5 +59,4 @@ An independent developer that builds and publishes mobile apps.
 - [CandleDial](/apps/CandleDial/)
 - [Highlit](/apps/Highlit/)
 - [Feels Notch](/apps/ChegamHankkeut/)
-- [Sudapan](/apps/Sudapan/)
 - [YenGlance](/apps/YenGlance/)
