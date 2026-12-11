@@ -11,6 +11,8 @@ on_site_search_exclude: true
 
 엔화를 누르거나 가격표를 비추면 내 통화 금액이 바로 보이는 일본 여행용 엔화 계산기입니다.
 
+[한눈엔 소개 페이지 보기 →](/apps/YenGlance/intro/)
+
 ## 문의
 
 앱 사용 중 궁금한 점이나 문제가 있으면 아래 이메일로 알려 주세요. 보통 2~3일 안에 답변드려요.
@@ -32,6 +34,8 @@ on_site_search_exclude: true
 # YenGlance Support
 
 YenGlance is a yen converter for trips to Japan. Type a yen amount or point your camera at a price tag to see it in your home currency.
+
+[See what YenGlance can do →](/apps/YenGlance/intro/en/)
 
 ## Contact
 
