@@ -51,7 +51,7 @@
   .store { border:1px solid var(--line); background:var(--card); border-radius:999px; padding:10px 18px; font-size:15px; color:var(--sub); }
   .phone { justify-self:center; width:min(300px,78vw); border-radius:40px; border:10px solid var(--ink); overflow:hidden; background:var(--card); box-shadow:0 30px 60px -30px rgba(0,0,0,.35); }
   .phone img { display:block; width:100%; height:auto; }
-  section.steps, section.points, section.note { border-top:1px solid var(--line); padding:64px 0; }
+  section.steps, section.points { border-top:1px solid var(--line); padding:64px 0; }
   h2 { font-size:28px; margin:0 0 8px; }
   .sub { color:var(--sub); margin:0 0 36px; }
   .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
@@ -66,7 +66,6 @@
   .points li { border-left:3px solid var(--accent); padding-left:14px; }
   .points b { display:block; font-size:17px; }
   .points span { color:var(--sub); font-size:15px; }
-  .note p { margin:0; color:var(--sub); font-size:15px; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
   footer { border-top:1px solid var(--line); padding:28px 0 48px; color:var(--sub); font-size:14px; }
   footer a { margin-right:16px; }
   @media (max-width:860px) { .hero { grid-template-columns:1fr; padding-top:48px; gap:32px; } .grid { grid-template-columns:1fr 1fr; } .points ul { grid-template-columns:1fr; } }
@@ -112,9 +111,6 @@
     </ul>
   </div></section>
 
-  <section class="note"><div class="wrap">
-    <p>한숨은 의료기기가 아니며 진단·치료 목적이 아닙니다. 어지럽거나 숨이 차면 언제든 멈추고 평소처럼 숨 쉬세요.</p>
-  </div></section>
 </main>
 
 <footer><div class="wrap">
