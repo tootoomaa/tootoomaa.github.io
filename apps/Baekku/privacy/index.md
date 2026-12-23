@@ -5,8 +5,9 @@
 # 규제/법무 검토 필요 (게시 전 확인, 이 주석은 페이지에 표시되지 않음):
 #  - 통계 수집 기본값 켜짐 + 첫 실행 동의 화면 없음: 개인정보보호법(동의·고지), EU·영국 GDPR(사전 동의) 요건 충족 여부
 #  - Firebase 는 설치별 식별자를 쓰므로 "익명"이라는 표현은 쓰지 않았다. 앱 안 문구와 함께 검토
-#  - 6절 국외 이전 고지 항목(개인정보보호법 제28조의8) 충분성, 보관 기간 표기
+#  - 7절 국외 이전 고지 항목(개인정보보호법 제28조의8) 충분성, 보관 기간 표기
 #  - 아동(만 14세 미만) 문구, 스토어 개인정보 라벨(App Privacy / Data safety)과 일치 여부
+#  - 4절 광고(Google AdMob): Google Mobile Ads SDK 가 실제로 보내는 항목과 일치 여부, 유럽경제지역·영국 배포 시 동의 화면(Google EU 사용자 동의 정책) 필요 여부
 layout: app-doc
 title: "배꾸(Baekku) 개인정보 처리방침 (Privacy Policy)"
 lng_pair: id_apps_baekku_privacy
@@ -30,6 +31,7 @@ on_site_search_exclude: true
 배꾸는 회원가입과 로그인이 없습니다. 다음 정보는 사용자의 기기 안에만 저장되고 운영자의 서버로 전송되지 않습니다. 운영자는 서버를 두지 않습니다.
 
 - 꾸미는 중인 배경화면: 올린 사진의 사본, 글씨 내용, 스티커·형광펜·마스킹 테이프·배경과 각 요소의 위치·크기·순서 (앱을 다시 열었을 때 이어서 꾸미기 위해 저장)
+- 내 배경화면 목록: 보관한 배경화면과 미리보기 이미지
 - 설정: 화면 모드(라이트·다크), 처음 안내를 본 적이 있는지, 시계 미리보기 상태, 사용 통계 및 오류 보고 보내기 여부
 
 ## 2. 사진
@@ -44,47 +46,58 @@ on_site_search_exclude: true
 
 - **Firebase Analytics**는 다음을 수집합니다.
   - 앱 설치마다 무작위로 만들어지는 식별자(앱 인스턴스 ID)
-  - 앱 안에서 일어난 일: 화면 이동, 처음 안내 단계, 추가 메뉴 열기와 고른 요소 종류(사진·스티커·글씨·형광펜·마스킹 테이프·배경·시계), 시계 미리보기 켜기·끄기와 모양, 사진 추가, 배경 적용, 요소 적용, 사진 정렬, 실행 취소·다시 실행, 저장 성공·실패, Android 배경화면 적용 결과
+  - 앱 안에서 일어난 일: 화면 이동, 처음 안내 단계, 보상형 광고 결과(끝까지 봄·중간에 닫음·광고 없음), 추가 메뉴 열기와 고른 요소 종류(사진·스티커·글씨·형광펜·마스킹 테이프·배경·시계), 시계 미리보기 켜기·끄기와 모양, 사진 추가, 배경 적용, 요소 적용, 사진 정렬, 실행 취소·다시 실행, 저장 성공·실패, Android 배경화면 적용 결과
   - 위 이벤트에 붙는 정해진 값: 고른 사진의 장수, 저장할 때의 요소 개수, 배경 종류(단색·그라데이션·무늬·풍경·사진·포토부스), 적용한 화면(잠금화면·홈 화면·두 화면)과 결과
   - 기기 모델, 운영체제와 앱 버전, IP 주소로 추정한 국가 등 대략적 지역
 - **Firebase Crashlytics**는 앱이 멈추거나 오류가 났을 때 오류 정보(오류가 난 위치), 기기 모델, 운영체제와 앱 버전, 설치별 식별자를 수집합니다.
-- 사진, 글씨 내용, 파일 경로는 보내지 않습니다. 광고 식별자(IDFA·광고 ID)는 수집하지 않으며, 이 정보를 광고에 쓰지 않습니다. 앱에는 광고가 없습니다.
+- 사진, 글씨 내용, 파일 경로는 보내지 않습니다. 광고 식별자(IDFA·광고 ID)는 수집하지 않으며, 이 통계와 오류 정보를 광고에 쓰지 않습니다. 앱의 광고는 4절에 따로 적었습니다.
 - 앱의 **설정 > 사용 통계 및 오류 보고 보내기**를 끄면 사용 통계와 오류 보고를 모두 보내지 않습니다. 처음 설치했을 때는 켜져 있습니다.
 - 운영자는 Firebase가 보여 주는 통계 화면과 오류 보고만 볼 수 있으며, 이를 특정 개인을 알아보는 데 쓰지 않습니다.
 - Google의 정보 처리 방식: <https://firebase.google.com/support/privacy>
 
-## 4. 운영자가 수집하지 않는 정보
-운영자는 개인정보를 직접 수집하거나 서버에 보관하지 않습니다. 회원가입, 외부 로그인, 결제, 광고, 위치, 연락처, 카메라, 마이크 기능이 없습니다. 3절의 Google Firebase를 제외하면 개인정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다.
+## 4. 광고 (Google AdMob)
+배꾸는 Google AdMob의 보상형 광고를 사용합니다. 다른 종류의 광고(배너, 전면 광고 등)는 없습니다.
 
-## 5. 처리 위탁
+- **언제 보이나요**: 내 배경화면 목록에서 새로 만들기(+)를 눌러 배경화면을 하나 더 만들 때, 광고를 끝까지 보면 새 배경화면을 만들 수 있다고 먼저 알리고 사용자가 광고 보기를 고른 경우에만 광고를 보여 줍니다. 취소하면 광고는 나오지 않고 새 배경화면도 만들어지지 않습니다. 이미 만든 배경화면을 열거나 편집·저장·삭제할 때는 광고가 없습니다.
+- **Google이 처리하는 정보**: 광고를 불러오고 보여 주고 부정 사용을 막기 위해 앱에 들어 있는 Google Mobile Ads SDK가 IP 주소(국가 등 대략적 지역 추정에 사용), 기기 모델·운영체제·앱 버전 같은 기기 정보, 앱 또는 개발자 단위의 식별자, 광고가 표시되었는지와 광고를 눌렀는지 같은 광고 이용 기록, 진단 정보를 Google로 보낼 수 있습니다. 이 전송은 내 배경화면 목록을 열어 광고를 미리 불러올 때부터 일어날 수 있습니다.
+- **광고 식별자와 맞춤형 광고**: 앱은 맞춤형이 아닌 광고만 요청합니다. iOS에서는 추적 허용을 요청하지 않으므로 광고 식별자(IDFA)를 쓰지 않고, Android에서는 광고 ID 권한을 앱에서 뺐습니다.
+- 사진, 글씨 내용, 꾸민 배경화면은 광고에 쓰이지 않으며 Google에 보내지 않습니다.
+- 광고 요청은 **설정 > 사용 통계 및 오류 보고 보내기**로 끌 수 없습니다. 광고 보기를 고르지 않으면 광고는 표시되지 않습니다.
+- Google이 광고에서 정보를 쓰는 방식: <https://policies.google.com/technologies/partner-sites>, Google 개인정보처리방침: <https://policies.google.com/privacy>
+
+## 5. 운영자가 수집하지 않는 정보
+운영자는 개인정보를 직접 수집하거나 서버에 보관하지 않습니다. 회원가입, 외부 로그인, 결제, 위치, 연락처, 카메라, 마이크 기능이 없습니다. 3절의 Google Firebase와 4절의 Google AdMob을 제외하면 개인정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다.
+
+## 6. 처리 위탁
 | 받는 곳 | 하는 일 |
 |---|---|
 | Google LLC (Firebase Analytics, Firebase Crashlytics) | 앱 사용 통계 집계, 오류 보고 |
+| Google LLC (Google AdMob) | 보상형 광고 제공, 광고 부정 사용 방지 |
 
-## 6. 개인정보의 국외 이전
-3절의 정보는 앱을 쓰는 동안 인터넷으로 Google의 서버에 전송되어 처리·보관됩니다.
+## 7. 개인정보의 국외 이전
+3절과 4절의 정보는 앱을 쓰는 동안 인터넷으로 Google의 서버에 전송되어 처리·보관됩니다.
 
 - 이전받는 자: Google LLC (연락처: <https://support.google.com/policies/contact/general_privacy_form>)
 - 이전되는 국가: 미국 등 Google이 서버를 운영하는 국가
-- 이전 항목: 3절에 적은 설치별 식별자, 앱 이벤트와 정해진 값, 기기·운영체제·앱 버전, 대략적 지역, 오류 정보
+- 이전 항목: 3절에 적은 설치별 식별자, 앱 이벤트와 정해진 값, 기기·운영체제·앱 버전, 대략적 지역, 오류 정보와 4절에 적은 IP 주소, 기기 정보, 앱 또는 개발자 단위의 식별자, 광고 이용 기록, 진단 정보
 - 이전 시기와 방법: 앱을 사용할 때 암호화된 네트워크로 전송
-- 목적: 앱 사용 통계 집계, 오류 확인과 수정
+- 목적: 앱 사용 통계 집계, 오류 확인과 수정, 보상형 광고 제공
 - 보관 기간: Google Analytics 이벤트 데이터 보관 기간 설정과 Google의 정책에 따름
-- 거부 방법과 영향: 앱의 설정 > 사용 통계 및 오류 보고 보내기를 끄면 전송되지 않으며, 꺼도 앱의 모든 기능을 그대로 쓸 수 있습니다.
+- 거부 방법과 영향: 앱의 설정 > 사용 통계 및 오류 보고 보내기를 끄면 3절의 정보는 전송되지 않으며, 꺼도 앱의 모든 기능을 그대로 쓸 수 있습니다. 4절의 광고 관련 전송은 이 설정으로 끌 수 없습니다.
 
-## 7. 보관과 삭제
+## 8. 보관과 삭제
 - 운영자는 사용자의 사진이나 작업을 따로 보관하지 않습니다.
 - 기기에 저장된 작업과 사진 사본은 앱을 삭제하면 설정과 함께 모두 지워집니다. 사진 앱(갤러리)에 저장한 배경화면 이미지는 앱을 삭제해도 남으며, 사진 앱에서 직접 지울 수 있습니다.
 - iOS에서는 사용자가 켠 iCloud·기기 백업에 앱 데이터가 함께 담길 수 있으며, 이는 사용자의 Apple 계정 설정을 따르고 운영자는 접근할 수 없습니다. Android 기기 백업도 사용자의 Google 계정 설정을 따릅니다.
-- Google Firebase가 수집한 정보의 보관과 삭제는 Google의 정책을 따릅니다.
+- Google Firebase와 Google AdMob이 수집한 정보의 보관과 삭제는 Google의 정책을 따릅니다.
 
-## 8. 이용자의 권리
+## 9. 이용자의 권리
 운영자가 보관하는 개인정보가 없으므로 열람·정정·삭제를 요청할 대상 정보가 없습니다. 기기의 작업은 앱에서 직접 지울 수 있고, 사용 통계 전송은 설정에서 끌 수 있습니다. 궁금한 점은 아래 문의처로 연락해 주세요.
 
-## 9. 아동
+## 10. 아동
 이 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 정보를 따로 수집하지 않습니다.
 
-## 10. 개인정보 보호책임자와 문의
+## 11. 개인정보 보호책임자와 문의
 - 개인정보 보호책임자: Kwangsoo Kim
 - 이메일: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
 
@@ -92,7 +105,7 @@ on_site_search_exclude: true
 - 개인정보침해신고센터(한국인터넷진흥원): 국번 없이 118, privacy.kisa.or.kr
 - 개인정보분쟁조정위원회: 1833-6972, www.kopico.go.kr
 
-## 11. 변경
+## 12. 변경
 이 방침이 바뀌면 이 페이지에 게시하고 시행일을 갱신합니다.
 
 ---
@@ -108,6 +121,7 @@ on_site_search_exclude: true
 Baekku has no accounts or sign-in. The following is stored only on your device and is never sent to our servers. We do not run any servers.
 
 - The wallpaper you are working on: copies of the photos you added, the text you typed, stickers, highlighter strokes, washi tape, the background, and the position, size and order of each item (saved so you can continue when you reopen the app)
+- My wallpapers: the wallpapers you keep and their preview images
 - Settings: appearance (light or dark), whether you have seen the intro, the clock preview state, and whether usage statistics and crash reports are sent
 
 ## 2. Photos
@@ -122,49 +136,60 @@ To fix and improve the app, we use Google Firebase Analytics (usage statistics) 
 
 - **Firebase Analytics** collects:
   - a random identifier created for each installation (app instance ID)
-  - in-app events: screen views, intro steps, opening the add menu and which kind of item you picked (photo, sticker, text, highlighter, washi tape, background, clock), turning the clock preview on or off and its style, adding photos, applying a background, applying an item, photo arrangement, undo and redo, save success or failure, and the result of applying a wallpaper on Android
+  - in-app events: screen views, intro steps, the result of a rewarded ad (watched to the end, closed early, or no ad available), opening the add menu and which kind of item you picked (photo, sticker, text, highlighter, washi tape, background, clock), turning the clock preview on or off and its style, adding photos, applying a background, applying an item, photo arrangement, undo and redo, save success or failure, and the result of applying a wallpaper on Android
   - fixed values attached to those events: the number of photos picked, the number of items when saving, the background kind (solid, gradient, pattern, landscape, photo, photo booth), and which screen was applied (Lock screen, Home screen, or both) with its result
   - device model, OS and app version, and approximate region such as country estimated from your IP address
 - **Firebase Crashlytics** collects error information (where the error occurred), device model, OS and app version, and a per-installation identifier when the app crashes or hits an error.
-- No photos, typed text, or file paths are sent. The advertising identifier (IDFA / advertising ID) is not collected, and this data is not used for ads. The app has no ads.
+- No photos, typed text, or file paths are sent. The advertising identifier (IDFA / advertising ID) is not collected, and these statistics and crash data are not used for ads. Ads in the app are described in section 4.
 - Turning off **Settings > Send usage statistics and crash reports** in the app stops both usage statistics and crash reports. It is on when you first install the app.
 - We see only aggregate statistics and crash reports in Firebase and do not use them to identify you.
 - How Google handles this data: <https://firebase.google.com/support/privacy>
 
-## 4. Data we do not collect
-We do not collect personal information ourselves or keep it on any server. The app has no accounts, third-party sign-in, payments, ads, or access to your location, contacts, camera, or microphone. Apart from Google Firebase in section 3, we do not share personal information with third parties or outsource its processing.
+## 4. Ads (Google AdMob)
+Baekku uses rewarded ads from Google AdMob. There are no other kinds of ads (no banners or interstitials).
 
-## 5. Service providers
+- **When ads appear**: When you tap New (+) in My wallpapers to create one more wallpaper, the app first tells you that watching an ad to the end lets you create a new wallpaper, and shows the ad only if you choose to watch it. If you cancel, no ad is shown and no new wallpaper is created. There are no ads when you open, edit, save, or delete a wallpaper you already made.
+- **Data Google processes**: To load and show ads and to prevent fraud, the Google Mobile Ads SDK in the app may send Google your IP address (used to estimate approximate region such as country), device information such as model, OS and app version, app-level or developer-level identifiers, ad activity such as whether an ad was shown or tapped, and diagnostic information. This can start when you open My wallpapers and an ad is loaded in advance.
+- **Advertising identifier and personalized ads**: The app requests non-personalized ads only. On iOS the app does not ask for permission to track, so the advertising identifier (IDFA) is not used. On Android the advertising ID permission is removed from the app.
+- Your photos, typed text, and wallpapers are not used for ads and are never sent to Google.
+- Ad requests cannot be turned off with **Settings > Send usage statistics and crash reports**. No ad is shown unless you choose to watch one.
+- How Google uses information in ads: <https://policies.google.com/technologies/partner-sites>. Google Privacy Policy: <https://policies.google.com/privacy>
+
+## 5. Data we do not collect
+We do not collect personal information ourselves or keep it on any server. The app has no accounts, third-party sign-in, payments, or access to your location, contacts, camera, or microphone. Apart from Google Firebase in section 3 and Google AdMob in section 4, we do not share personal information with third parties or outsource its processing.
+
+## 6. Service providers
 | Provider | Purpose |
 |---|---|
 | Google LLC (Firebase Analytics, Firebase Crashlytics) | Usage statistics and crash reports |
+| Google LLC (Google AdMob) | Rewarded ads and ad fraud prevention |
 
-## 6. International transfer
-The data in section 3 is sent over the internet while you use the app and is processed and stored on Google's servers.
+## 7. International transfer
+The data in sections 3 and 4 is sent over the internet while you use the app and is processed and stored on Google's servers.
 
 - Recipient: Google LLC (contact: <https://support.google.com/policies/contact/general_privacy_form>)
 - Countries: the United States and other countries where Google operates servers
-- Data: the installation identifier, app events and fixed values, device/OS/app version, approximate region, and error information listed in section 3
+- Data: the installation identifier, app events and fixed values, device/OS/app version, approximate region, and error information listed in section 3, and the IP address, device information, app-level or developer-level identifiers, ad activity, and diagnostic information listed in section 4
 - When and how: sent over an encrypted connection while you use the app
-- Purpose: usage statistics, finding and fixing errors
+- Purpose: usage statistics, finding and fixing errors, showing rewarded ads
 - Retention: according to the Google Analytics data retention setting and Google's policies
-- How to opt out: turn off Settings > Send usage statistics and crash reports in the app. All features keep working when it is off.
+- How to opt out: turn off Settings > Send usage statistics and crash reports in the app to stop sending the data in section 3. All features keep working when it is off. Ad-related transfers in section 4 cannot be turned off with this setting.
 
-## 7. Retention and deletion
+## 8. Retention and deletion
 - We do not keep your photos or your work.
 - Work and photo copies stored on your device are removed, along with settings, when you delete the app. Wallpaper images you saved to the Photos app (gallery) remain after the app is deleted; you can delete them in the Photos app.
 - On iOS, app data may be included in iCloud or device backups you turn on; this follows your Apple account settings and we cannot access it. Android device backups follow your Google account settings.
-- Data collected by Google Firebase is retained and deleted under Google's policies.
+- Data collected by Google Firebase and Google AdMob is retained and deleted under Google's policies.
 
-## 8. Your rights
+## 9. Your rights
 Because we hold no personal information, there is nothing to access, correct, or delete on our side. You can remove your work in the app and turn off usage statistics in Settings. Contact us with any questions.
 
-## 9. Children
+## 10. Children
 The app is not directed to children under 14 and does not knowingly collect children's information.
 
-## 10. Privacy officer and contact
+## 11. Privacy officer and contact
 - Privacy officer: Kwangsoo Kim
 - Email: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
 
-## 11. Changes
+## 12. Changes
 If this policy changes, we will post the update on this page and revise the effective date.
