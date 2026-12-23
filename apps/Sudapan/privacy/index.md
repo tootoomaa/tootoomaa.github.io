@@ -159,6 +159,7 @@ You can read nearby posts without signing in. Writing, commenting, liking, repor
 - Copies in our providers' backups are removed when their backup retention period ends.
 
 ## 5. Service providers
+
 | Provider | Purpose |
 |---|---|
 | Supabase Inc. | Database, authentication and server functions (data stored in the Seoul, South Korea region) |
