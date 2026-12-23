@@ -9,7 +9,7 @@ on_site_search_exclude: true
 
 # 세모내기 지원
 
-점을 이어 삼각형을 만들고, 가장 적게 만든 사람이 벌칙을 받는 게임입니다. 폰 하나로 2명부터 6명까지 함께 합니다. 회원가입 없이 무료이고 광고가 없습니다.
+점을 이어 삼각형을 만들고, 적게 만든 사람이 벌칙을 받는 게임입니다. 폰 하나로 둘이 함께 합니다. 회원가입 없이 무료이고 광고가 없습니다.
 
 ## 문의
 
@@ -29,7 +29,7 @@ on_site_search_exclude: true
 
 # SemoNaegi Support
 
-Connect dots to make triangles. Whoever makes the fewest does the forfeit. Two to six players share one phone. Free, with no sign-up and no ads.
+Connect dots to make triangles. Whoever makes fewer does the forfeit. Two players share one phone. Free, with no sign-up and no ads.
 
 If you have a question or a problem, email [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com).
 
