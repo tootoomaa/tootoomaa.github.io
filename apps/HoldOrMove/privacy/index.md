@@ -44,8 +44,9 @@ iPhone에서는 이 정보가 사용자의 iCloud 백업이나 컴퓨터 백업�
 - **사용 통계로 보내는 정보**: 아래 표의 앱 안 행동, 첫 실행과 이용 세션, 앱 설치마다 만들어지는 식별자(앱 인스턴스 ID), 기기 모델, 운영체제와 앱 버전, 언어, IP 주소로 추정한 국가 등 대략적 지역, 앱을 받은 경로 구분(테스트용 또는 스토어)
 - **오류 보고로 보내는 정보**: 앱이 멈추거나 오류가 났을 때의 시각과 오류 위치, 기기 모델, 운영체제와 앱 버전, 메모리·저장 공간 상태, 설치별 식별자
 - **보내지 않는 정보**: 입력한 급여, 목표 급여, 월급날, 급여 주기, 통화, 금액의 구간이나 차이. 통계에는 광고 식별자, Android ID, 공급업체 식별자(IDFV)도 쓰지 않습니다.
-- **끄는 방법**: 앱의 설정 > 사용 통계와 오류 보고 보내기를 끄면 둘 다 보내지 않습니다. 이 설정은 처음에 켜져 있습니다.
-- **유럽경제지역·영국·스위스**: 설정이 켜져 있어도, 4절의 동의 화면에서 기기에 정보를 저장하는 것과 측정에 동의한 경우에만 통계와 오류 보고를 보냅니다.
+- **끄는 방법**: 앱의 설정 > 사용 통계와 오류 보고 보내기를 끄면 둘 다 보내지 않습니다.
+- **처음 상태**: 기기의 지역 설정이 대한민국, 미국, 일본, 대만, 홍콩, 싱가포르, 말레이시아, 호주, 뉴질랜드, 멕시코이면 이 설정이 켜진 채 시작합니다. 그 밖의 지역에서는 꺼진 채 시작하며, 사용자가 직접 켠 경우에만 보냅니다. 유럽경제지역·영국·스위스에서는 아래의 동의를 따릅니다.
+- **유럽경제지역·영국·스위스**: 4절의 동의 화면에서 기기에 정보를 저장하는 것과 측정에 동의한 경우에만 이 설정이 켜지고 통계와 오류 보고를 보냅니다. 동의하지 않으면 보내지 않습니다. 동의한 뒤에도 설정에서 끌 수 있습니다.
 - **보관 기간**: 오류 보고는 90일 보관한 뒤 삭제 절차를 시작합니다. 사용 통계의 행동 기록은 2개월, 앱 인스턴스 ID에 연결된 정보는 마지막 이용부터 14개월 뒤 삭제됩니다.
 - 사용 통계는 맞춤형 광고에 쓰지 않습니다.
 - Firebase의 개인정보 보호: <https://firebase.google.com/support/privacy>
@@ -73,6 +74,7 @@ iPhone에서는 이 정보가 사용자의 iCloud 백업이나 컴퓨터 백업�
 - **iPhone**: 앱을 처음 열 때 Apple의 추적 허용 팝업을 보여 줍니다. 여기서 허용한 경우에만 광고 식별자를 씁니다. 허용하지 않아도 앱의 모든 기능을 쓸 수 있습니다. 선택은 기기의 설정 > 개인정보 보호 및 보안 > 추적에서 바꿀 수 있습니다.
 - **Android**: 기기의 설정에서 광고 ID를 삭제하거나 재설정할 수 있습니다.
 - **유럽경제지역·영국·스위스**: 광고를 요청하기 전에 Google의 동의 화면을 보여 줍니다. 맞춤형 광고에 동의하지 않아도 앱을 쓸 수 있으며, 이 경우 맞춤형이 아닌 광고가 나올 수 있습니다. 선택은 앱의 설정 > 광고 개인정보 설정에서 언제든 바꿀 수 있습니다.
+- **그 밖의 지역**: 3절에서 설정이 켜진 채 시작하는 지역과 동의 화면이 나오는 지역을 빼면, 맞춤형이 아닌 광고만 요청합니다. 이때도 광고 제공과 부정 사용 방지를 위해 IP 주소와 기기 식별자 같은 위의 정보가 쓰일 수 있습니다.
 - Google이 정보를 쓰는 방식: <https://business.safety.google/privacy/>, <https://policies.google.com/technologies/partner-sites>
 
 ## 5. 정보를 처리하는 곳과 국외 이전
@@ -97,7 +99,7 @@ iPhone에서는 이 정보가 사용자의 iCloud 백업이나 컴퓨터 백업�
 
 ## 7. 보관과 삭제
 
-- 앱의 설정 > 모든 정보 지우기를 누르면 2절의 정보가 기기에서 지워지고 처음 화면으로 돌아가며, 사용 통계의 앱 인스턴스 ID도 새로 바뀝니다. 되돌릴 수 없습니다. 다만 사용 통계와 오류 보고를 보내지 않기로 골랐다면 그 선택은 남겨 두어 계속 보내지 않습니다. 앱을 삭제해도 지워집니다.
+- 앱의 설정 > 모든 정보 지우기를 누르면 2절의 정보가 기기에서 지워지고 처음 화면으로 돌아가며, 사용 통계의 앱 인스턴스 ID도 새로 바뀝니다. 되돌릴 수 없습니다. 다만 사용 통계와 오류 보고를 보내지 않기로 골랐다면 그 선택은 남겨 두어 계속 보내지 않습니다. 보내기로 골랐다면 그 선택은 지워지고 3절의 처음 상태로 돌아갑니다. 앱을 삭제해도 지워집니다.
 - 기기 백업에 남은 정보는 해당 백업을 지워야 삭제됩니다.
 - 이미 Google에 전송된 통계·오류·광고 정보는 위에 적은 보관 기간과 Google의 정책에 따라 삭제됩니다.
 
@@ -106,6 +108,8 @@ iPhone에서는 이 정보가 사용자의 iCloud 백업이나 컴퓨터 백업�
 사용자는 개인정보의 열람, 정정, 삭제, 처리 정지를 요청하고 동의를 거둘 수 있습니다. 기기에 저장한 정보는 앱에서 직접 확인하고 고치거나 지울 수 있습니다. 운영자는 이름이나 계정을 받지 않으므로 통계 정보가 누구의 것인지 알기 어렵습니다. 요청은 9절의 이메일로 보내 주세요.
 
 **유럽경제지역·영국·스위스 사용자**: 3절의 통계와 오류 보고, 4절의 맞춤형 광고는 동의를 바탕으로 처리합니다. 동의는 설정 > 광고 개인정보 설정에서 언제든 거둘 수 있습니다. 열람, 정정, 삭제, 처리 제한, 이동, 반대를 요청할 수 있고, 사는 나라의 개인정보 감독기관에 민원을 낼 수 있습니다.
+
+**통계를 직접 켠 사용자**: 설정 > 사용 통계와 오류 보고 보내기를 끄면 언제든 동의를 거둘 수 있습니다.
 
 **미국 사용자**: 운영자는 개인정보를 돈을 받고 팔지 않습니다. 맞춤형 광고를 위한 정보 전송은 일부 주의 법에서 "공유"나 "판매"로 볼 수 있으며, 법이 적용되는 주에서는 앱의 설정 > 광고 개인정보 설정에서 거부할 수 있습니다.
 
@@ -157,8 +161,9 @@ We use Google Analytics for Firebase (usage statistics) and Firebase Crashlytics
 - **Usage statistics we send**: the in-app actions in the table below, first launch and sessions, an identifier created for each installation (app instance ID), device model, OS and app version, language, approximate region such as country estimated from your IP address, and whether the app is a test or store version
 - **Crash reports we send**: when and where the app crashed or hit an error, device model, OS and app version, memory and storage state, and per-installation identifiers
 - **Never sent**: your pay, target pay, payday, pay cycle or currency, or ranges of or differences between the amounts. Statistics also do not use the advertising identifier, Android ID or the identifier for vendors (IDFV).
-- **How to turn it off**: turn off Settings > Share usage and crash reports in the app, and neither is sent. This setting is on by default.
-- **European Economic Area, United Kingdom and Switzerland**: even with the setting on, statistics and crash reports are sent only if you agree to storage on your device and to measurement in the consent form described in section 4.
+- **How to turn it off**: turn off Settings > Share usage and crash reports in the app, and neither is sent.
+- **Starting state**: if your device's region is set to South Korea, the United States, Japan, Taiwan, Hong Kong, Singapore, Malaysia, Australia, New Zealand or Mexico, this setting starts on. In other regions it starts off, and data is sent only if you turn it on yourself. In the European Economic Area, United Kingdom and Switzerland, the consent described below applies.
+- **European Economic Area, United Kingdom and Switzerland**: the setting turns on, and statistics and crash reports are sent, only if you agree to storage on your device and to measurement in the consent form described in section 4. If you do not agree, nothing is sent. After agreeing, you can still turn the setting off.
 - **Retention**: crash reports are kept for 90 days before deletion begins. Records of actions in usage statistics are deleted after 2 months, and data linked to the app instance ID is deleted 14 months after your last use.
 - Usage statistics are not used for personalized ads.
 - Firebase privacy information: <https://firebase.google.com/support/privacy>
@@ -186,6 +191,7 @@ Your pay and target pay are not used for ads and are never sent to Google.
 - **iPhone**: Apple's tracking prompt is shown when you first open the app. The advertising identifier is used only if you allow it. All features work if you do not. You can change this in Settings > Privacy & Security > Tracking.
 - **Android**: you can delete or reset your advertising ID in your device settings.
 - **European Economic Area, United Kingdom and Switzerland**: Google's consent form is shown before ads are requested. You can use the app without agreeing to personalized ads, in which case you may see non-personalized ads. You can change your choice anytime in the app under Settings > Ad privacy settings.
+- **Other regions**: except in the regions where the setting in section 3 starts on and the regions where the consent form is shown, the app requests only non-personalized ads. The information above, such as your IP address and device identifiers, may still be used to deliver ads and prevent fraud.
 - How Google uses information: <https://business.safety.google/privacy/>, <https://policies.google.com/technologies/partner-sites>
 
 ## 5. Who processes data, and international transfers
@@ -210,7 +216,7 @@ If you agree to Google's advertising partners in the consent form, those partner
 
 ## 7. Retention and deletion
 
-- Settings > Erase all data in the app erases the data in section 2 from your device, returns you to the first screen and resets the app instance ID used for statistics. This cannot be undone. If you had chosen not to share usage and crash reports, that choice is kept so they stay off. Deleting the app also erases it.
+- Settings > Erase all data in the app erases the data in section 2 from your device, returns you to the first screen and resets the app instance ID used for statistics. This cannot be undone. If you had chosen not to share usage and crash reports, that choice is kept so they stay off. If you had chosen to share them, that choice is erased and the setting returns to its starting state in section 3. Deleting the app also erases it.
 - Data left in a device backup is removed when you delete that backup.
 - Statistics, crash and ad data already sent to Google is deleted according to the periods above and Google's policies.
 
@@ -219,6 +225,8 @@ If you agree to Google's advertising partners in the consent form, those partner
 You may ask to access, correct, delete or stop the processing of your personal information, and you may withdraw consent. You can check, change or delete what is on your device in the app itself. Because we do not receive your name or an account, it is hard for us to tell which statistics are yours. Send requests to the email in section 9.
 
 **European Economic Area, United Kingdom and Switzerland**: statistics and crash reports in section 3 and personalized ads in section 4 are processed based on your consent, which you can withdraw anytime under Settings > Ad privacy settings. You may request access, correction, deletion, restriction or portability, object to processing, and complain to the data protection authority where you live.
+
+**If you turned on statistics yourself**: you can withdraw consent anytime by turning off Settings > Share usage and crash reports.
 
 **United States**: we do not sell personal information for money. Under some state laws, sending data for personalized ads may count as "sharing" or a "sale". In states where such a law applies, you can opt out in the app under Settings > Ad privacy settings.
 
