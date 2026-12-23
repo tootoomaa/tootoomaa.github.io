@@ -57,14 +57,15 @@ on_site_search_exclude: true
 - Google의 정보 처리 방식: <https://firebase.google.com/support/privacy>
 
 ## 4. 광고 (Google AdMob)
-배꾸는 Google AdMob의 보상형 광고를 사용합니다. 다른 종류의 광고(배너, 전면 광고 등)는 없습니다.
+배꾸는 Google AdMob의 보상형 광고와 배너 광고를 사용합니다. 다른 종류의 광고(전면 광고 등)는 없습니다.
 
-- **언제 보이나요**: 내 배경화면 목록에서 새로 만들기(+)를 눌러 배경화면을 하나 더 만들 때, 광고를 끝까지 보면 새 배경화면을 만들 수 있다고 먼저 알리고 사용자가 광고 보기를 고른 경우에만 광고를 보여 줍니다. 취소하면 광고는 나오지 않고 새 배경화면도 만들어지지 않습니다. 이미 만든 배경화면을 열거나 편집·저장·삭제할 때는 광고가 없습니다.
-- **Google이 처리하는 정보**: 광고를 불러오고 보여 주고 부정 사용을 막기 위해 앱에 들어 있는 Google Mobile Ads SDK가 IP 주소(국가 등 대략적 지역 추정에 사용), 기기 모델·운영체제·앱 버전 같은 기기 정보, 앱 또는 개발자 단위의 식별자, 광고가 표시되었는지와 광고를 눌렀는지 같은 광고 이용 기록, 진단 정보를 Google로 보낼 수 있습니다. 이 전송은 내 배경화면 목록을 열어 광고를 미리 불러올 때부터 일어날 수 있습니다.
+- **보상형 광고가 보이는 때**: 내 배경화면 목록에서 새로 만들기(+)를 눌러 배경화면을 하나 더 만들 때, 광고를 끝까지 보면 새 배경화면을 만들 수 있다고 먼저 알리고 사용자가 광고 보기를 고른 경우에만 광고를 보여 줍니다. 취소하면 광고는 나오지 않고 새 배경화면도 만들어지지 않습니다.
+- **배너 광고가 보이는 곳**: 내 배경화면 목록 화면의 맨 아래에 배너 광고가 표시됩니다. 배경화면을 꾸미는 편집 화면과 그 밖의 화면에는 광고가 없습니다.
+- **Google이 처리하는 정보**: 광고를 불러오고 보여 주고 부정 사용을 막기 위해 앱에 들어 있는 Google Mobile Ads SDK가 IP 주소(국가 등 대략적 지역 추정에 사용), 기기 모델·운영체제·앱 버전 같은 기기 정보, 앱 또는 개발자 단위의 식별자, 광고가 표시되었는지와 광고를 눌렀는지 같은 광고 이용 기록, 진단 정보를 Google로 보낼 수 있습니다. 이 전송은 내 배경화면 목록을 열어 광고를 불러올 때부터 일어날 수 있습니다.
 - **아동 대상 취급**: 앱은 사용자의 나이를 묻지 않으므로 모든 광고 요청을 Google의 아동 대상 취급으로 표시하고, 전체 이용가(G) 등급의 광고만 요청합니다.
 - **광고 식별자와 맞춤형 광고**: 앱은 맞춤형이 아닌 광고만 요청합니다. iOS에서는 추적 허용을 요청하지 않으므로 광고 식별자(IDFA)를 쓰지 않고, Android에서는 광고 ID 권한을 앱에서 뺐습니다.
 - 사진, 글씨 내용, 꾸민 배경화면은 광고에 쓰이지 않으며 Google에 보내지 않습니다.
-- 광고 요청은 **설정 > 사용 통계 및 오류 보고 보내기**로 끌 수 없습니다. 광고 보기를 고르지 않으면 광고는 표시되지 않습니다.
+- 광고 요청은 **설정 > 사용 통계 및 오류 보고 보내기**로 끌 수 없습니다. 보상형 광고는 광고 보기를 고르지 않으면 표시되지 않습니다.
 - Google이 광고에서 정보를 쓰는 방식: <https://policies.google.com/technologies/partner-sites>, Google 개인정보처리방침: <https://policies.google.com/privacy>
 
 ## 5. 운영자가 수집하지 않는 정보
@@ -74,7 +75,7 @@ on_site_search_exclude: true
 | 받는 곳 | 하는 일 |
 |---|---|
 | Google LLC (Firebase Analytics, Firebase Crashlytics) | 앱 사용 통계 집계, 오류 보고 |
-| Google LLC (Google AdMob) | 보상형 광고 제공, 광고 부정 사용 방지 |
+| Google LLC (Google AdMob) | 광고(보상형·배너) 제공, 광고 부정 사용 방지 |
 
 ## 7. 개인정보의 국외 이전
 3절과 4절의 정보는 앱을 쓰는 동안 인터넷으로 Google의 서버에 전송되어 처리·보관됩니다.
@@ -83,7 +84,7 @@ on_site_search_exclude: true
 - 이전되는 국가: 미국 등 Google이 서버를 운영하는 국가
 - 이전 항목: 3절에 적은 설치별 식별자, 앱 이벤트와 정해진 값, 기기·운영체제·앱 버전, 대략적 지역, 오류 정보와 4절에 적은 IP 주소, 기기 정보, 앱 또는 개발자 단위의 식별자, 광고 이용 기록, 진단 정보
 - 이전 시기와 방법: 앱을 사용할 때 암호화된 네트워크로 전송 (3절의 정보는 설정에서 켠 경우에만)
-- 목적: 앱 사용 통계 집계, 오류 확인과 수정, 보상형 광고 제공
+- 목적: 앱 사용 통계 집계, 오류 확인과 수정, 광고(보상형·배너) 제공
 - 보관 기간: Google Analytics 이벤트 데이터 보관 기간 설정과 Google의 정책에 따름
 - 거부 방법과 영향: 3절의 정보는 앱의 설정 > 사용 통계 및 오류 보고 보내기를 켜지 않으면 전송되지 않고, 켠 뒤에도 끄면 전송되지 않습니다. 꺼 두어도 앱의 모든 기능을 그대로 쓸 수 있습니다. 4절의 광고 관련 전송은 이 설정으로 끌 수 없습니다.
 
@@ -151,14 +152,15 @@ To fix and improve the app, we use Google Firebase Analytics (usage statistics) 
 - How Google handles this data: <https://firebase.google.com/support/privacy>
 
 ## 4. Ads (Google AdMob)
-Baekku uses rewarded ads from Google AdMob. There are no other kinds of ads (no banners or interstitials).
+Baekku uses rewarded ads and banner ads from Google AdMob. There are no other kinds of ads (no interstitials).
 
-- **When ads appear**: When you tap New (+) in My wallpapers to create one more wallpaper, the app first tells you that watching an ad to the end lets you create a new wallpaper, and shows the ad only if you choose to watch it. If you cancel, no ad is shown and no new wallpaper is created. There are no ads when you open, edit, save, or delete a wallpaper you already made.
-- **Data Google processes**: To load and show ads and to prevent fraud, the Google Mobile Ads SDK in the app may send Google your IP address (used to estimate approximate region such as country), device information such as model, OS and app version, app-level or developer-level identifiers, ad activity such as whether an ad was shown or tapped, and diagnostic information. This can start when you open My wallpapers and an ad is loaded in advance.
+- **When rewarded ads appear**: When you tap New (+) in My wallpapers to create one more wallpaper, the app first tells you that watching an ad to the end lets you create a new wallpaper, and shows the ad only if you choose to watch it. If you cancel, no ad is shown and no new wallpaper is created.
+- **Where banner ads appear**: A banner ad is shown at the bottom of the My wallpapers screen. There are no ads on the editing screen or on any other screen.
+- **Data Google processes**: To load and show ads and to prevent fraud, the Google Mobile Ads SDK in the app may send Google your IP address (used to estimate approximate region such as country), device information such as model, OS and app version, app-level or developer-level identifiers, ad activity such as whether an ad was shown or tapped, and diagnostic information. This can start when you open My wallpapers and ads are loaded.
 - **Child treatment**: Because the app does not ask for your age, every ad request is marked for Google's child age treatment, and only ads rated General audiences (G) are requested.
 - **Advertising identifier and personalized ads**: The app requests non-personalized ads only. On iOS the app does not ask for permission to track, so the advertising identifier (IDFA) is not used. On Android the advertising ID permission is removed from the app.
 - Your photos, typed text, and wallpapers are not used for ads and are never sent to Google.
-- Ad requests cannot be turned off with **Settings > Send usage statistics and crash reports**. No ad is shown unless you choose to watch one.
+- Ad requests cannot be turned off with **Settings > Send usage statistics and crash reports**. A rewarded ad is not shown unless you choose to watch one.
 - How Google uses information in ads: <https://policies.google.com/technologies/partner-sites>. Google Privacy Policy: <https://policies.google.com/privacy>
 
 ## 5. Data we do not collect
@@ -168,7 +170,7 @@ We do not collect personal information ourselves or keep it on any server. The a
 | Provider | Purpose |
 |---|---|
 | Google LLC (Firebase Analytics, Firebase Crashlytics) | Usage statistics and crash reports |
-| Google LLC (Google AdMob) | Rewarded ads and ad fraud prevention |
+| Google LLC (Google AdMob) | Ads (rewarded and banner) and ad fraud prevention |
 
 ## 7. International transfer
 The data in sections 3 and 4 is sent over the internet while you use the app and is processed and stored on Google's servers.
@@ -177,7 +179,7 @@ The data in sections 3 and 4 is sent over the internet while you use the app and
 - Countries: the United States and other countries where Google operates servers
 - Data: the installation identifier, app events and fixed values, device/OS/app version, approximate region, and error information listed in section 3, and the IP address, device information, app-level or developer-level identifiers, ad activity, and diagnostic information listed in section 4
 - When and how: sent over an encrypted connection while you use the app (the data in section 3 only if you turned it on in Settings)
-- Purpose: usage statistics, finding and fixing errors, showing rewarded ads
+- Purpose: usage statistics, finding and fixing errors, showing ads (rewarded and banner)
 - Retention: according to the Google Analytics data retention setting and Google's policies
 - How to opt out: the data in section 3 is not sent unless you turn on Settings > Send usage statistics and crash reports in the app, and turning it off again stops it. All features keep working when it is off. Ad-related transfers in section 4 cannot be turned off with this setting.
 
