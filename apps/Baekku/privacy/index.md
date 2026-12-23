@@ -1,0 +1,170 @@
+---
+# 배꾸(Baekku) 앱 개인정보 처리방침 (스토어 등록용 공개 URL: https://tootoomaa.github.io/apps/Baekku/privacy/)
+# 앱 설정 화면 링크: Baekku 저장소 app-rn/src/config/app.ts 의 PRIVACY_URL 과 같은 주소.
+# 원본: Baekku 저장소의 docs/privacy-policy.md. 내용을 고칠 때는 원본을 먼저 고치고 이 파일 본문에 그대로 복사한다.
+# 규제/법무 검토 필요 (게시 전 확인, 이 주석은 페이지에 표시되지 않음):
+#  - 통계 수집 기본값 켜짐 + 첫 실행 동의 화면 없음: 개인정보보호법(동의·고지), EU·영국 GDPR(사전 동의) 요건 충족 여부
+#  - Firebase 는 설치별 식별자를 쓰므로 "익명"이라는 표현은 쓰지 않았다. 앱 안 문구와 함께 검토
+#  - 6절 국외 이전 고지 항목(개인정보보호법 제28조의8) 충분성, 보관 기간 표기
+#  - 아동(만 14세 미만) 문구, 스토어 개인정보 라벨(App Privacy / Data safety)과 일치 여부
+layout: app-doc
+title: "배꾸(Baekku) 개인정보 처리방침 (Privacy Policy)"
+lng_pair: id_apps_baekku_privacy
+meta_description: "배꾸(Baekku) 앱의 개인정보 처리방침입니다. Baekku privacy policy."
+on_site_search_exclude: true
+---
+
+# 배꾸(Baekku) 개인정보 처리방침 (Privacy Policy)
+
+- 시행일: 2026년 12월 23일
+- 적용 앱: 배꾸(Baekku) (iOS App Store / Google Play)
+- 운영자: Kwangsoo Kim (개인 개발자)
+- 문의: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
+- 한국어 → English 순서로 같은 내용을 실었습니다. ([English version](#english))
+
+---
+
+# 한국어
+
+## 1. 앱이 기기에 저장하는 정보
+배꾸는 회원가입과 로그인이 없습니다. 다음 정보는 사용자의 기기 안에만 저장되고 운영자의 서버로 전송되지 않습니다. 운영자는 서버를 두지 않습니다.
+
+- 꾸미는 중인 배경화면: 올린 사진의 사본, 글씨 내용, 스티커·형광펜·마스킹 테이프·배경과 각 요소의 위치·크기·순서 (앱을 다시 열었을 때 이어서 꾸미기 위해 저장)
+- 설정: 화면 모드(라이트·다크), 처음 안내를 본 적이 있는지, 시계 미리보기 상태, 사용 통계 및 오류 보고 보내기 여부
+
+## 2. 사진
+- **사진 고르기**: 사용자가 기기의 사진 고르기 화면에서 직접 고른 사진만 앱이 읽습니다. 고르지 않은 사진에는 접근하지 않습니다. 고른 사진은 꾸미는 데 쓰려고 앱 안에 사본으로 보관하며, 기기 밖으로 보내지 않습니다.
+- **붙여넣기**: 사용자가 스티커에서 이미지 붙여넣기를 누른 경우에만, 그때 클립보드에 있는 이미지를 읽어 스티커로 올립니다. 기기 밖으로 보내지 않습니다.
+- **저장**: 저장을 누르면 완성한 배경화면 이미지를 기기의 사진 앱(갤러리)에 저장합니다. 사진 저장 권한은 이때만 사용합니다.
+- **배경화면 적용(Android)**: 저장한 뒤 사용자가 적용할 화면(잠금화면·홈 화면·두 화면)을 고르고 적용을 누른 경우에만, 배경화면 설정 권한으로 저장한 이미지를 배경화면으로 적용합니다. iOS에서는 앱이 배경화면을 바꾸지 않으며 설정 방법만 안내합니다.
+- 사진, 사진을 오린 선, 글씨 내용은 운영자나 제3자에게 전송되지 않고, 3절의 사용 통계에도 넣지 않습니다.
+
+## 3. 앱 사용 통계와 오류 보고 (Google Firebase)
+앱을 고치고 개선하기 위해 Google Firebase Analytics(사용 통계)와 Firebase Crashlytics(오류 보고)를 사용합니다. 이름, 이메일, 전화번호처럼 사용자를 직접 알아볼 수 있는 정보는 보내지 않습니다.
+
+- **Firebase Analytics**는 다음을 수집합니다.
+  - 앱 설치마다 무작위로 만들어지는 식별자(앱 인스턴스 ID)
+  - 앱 안에서 일어난 일: 화면 이동, 처음 안내 단계, 추가 메뉴 열기와 고른 요소 종류(사진·스티커·글씨·형광펜·마스킹 테이프·배경·시계), 시계 미리보기 켜기·끄기와 모양, 사진 추가, 배경 적용, 요소 적용, 사진 정렬, 실행 취소·다시 실행, 저장 성공·실패, Android 배경화면 적용 결과
+  - 위 이벤트에 붙는 정해진 값: 고른 사진의 장수, 저장할 때의 요소 개수, 배경 종류(단색·그라데이션·무늬·풍경·사진·포토부스), 적용한 화면(잠금화면·홈 화면·두 화면)과 결과
+  - 기기 모델, 운영체제와 앱 버전, IP 주소로 추정한 국가 등 대략적 지역
+- **Firebase Crashlytics**는 앱이 멈추거나 오류가 났을 때 오류 정보(오류가 난 위치), 기기 모델, 운영체제와 앱 버전, 설치별 식별자를 수집합니다.
+- 사진, 글씨 내용, 파일 경로는 보내지 않습니다. 광고 식별자(IDFA·광고 ID)는 수집하지 않으며, 이 정보를 광고에 쓰지 않습니다. 앱에는 광고가 없습니다.
+- 앱의 **설정 > 사용 통계 및 오류 보고 보내기**를 끄면 사용 통계와 오류 보고를 모두 보내지 않습니다. 처음 설치했을 때는 켜져 있습니다.
+- 운영자는 Firebase가 보여 주는 통계 화면과 오류 보고만 볼 수 있으며, 이를 특정 개인을 알아보는 데 쓰지 않습니다.
+- Google의 정보 처리 방식: <https://firebase.google.com/support/privacy>
+
+## 4. 운영자가 수집하지 않는 정보
+운영자는 개인정보를 직접 수집하거나 서버에 보관하지 않습니다. 회원가입, 외부 로그인, 결제, 광고, 위치, 연락처, 카메라, 마이크 기능이 없습니다. 3절의 Google Firebase를 제외하면 개인정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다.
+
+## 5. 처리 위탁
+| 받는 곳 | 하는 일 |
+|---|---|
+| Google LLC (Firebase Analytics, Firebase Crashlytics) | 앱 사용 통계 집계, 오류 보고 |
+
+## 6. 개인정보의 국외 이전
+3절의 정보는 앱을 쓰는 동안 인터넷으로 Google의 서버에 전송되어 처리·보관됩니다.
+
+- 이전받는 자: Google LLC (연락처: <https://support.google.com/policies/contact/general_privacy_form>)
+- 이전되는 국가: 미국 등 Google이 서버를 운영하는 국가
+- 이전 항목: 3절에 적은 설치별 식별자, 앱 이벤트와 정해진 값, 기기·운영체제·앱 버전, 대략적 지역, 오류 정보
+- 이전 시기와 방법: 앱을 사용할 때 암호화된 네트워크로 전송
+- 목적: 앱 사용 통계 집계, 오류 확인과 수정
+- 보관 기간: Google Analytics 이벤트 데이터 보관 기간 설정과 Google의 정책에 따름
+- 거부 방법과 영향: 앱의 설정 > 사용 통계 및 오류 보고 보내기를 끄면 전송되지 않으며, 꺼도 앱의 모든 기능을 그대로 쓸 수 있습니다.
+
+## 7. 보관과 삭제
+- 운영자는 사용자의 사진이나 작업을 따로 보관하지 않습니다.
+- 기기에 저장된 작업과 사진 사본은 앱을 삭제하면 설정과 함께 모두 지워집니다. 사진 앱(갤러리)에 저장한 배경화면 이미지는 앱을 삭제해도 남으며, 사진 앱에서 직접 지울 수 있습니다.
+- iOS에서는 사용자가 켠 iCloud·기기 백업에 앱 데이터가 함께 담길 수 있으며, 이는 사용자의 Apple 계정 설정을 따르고 운영자는 접근할 수 없습니다. Android 기기 백업도 사용자의 Google 계정 설정을 따릅니다.
+- Google Firebase가 수집한 정보의 보관과 삭제는 Google의 정책을 따릅니다.
+
+## 8. 이용자의 권리
+운영자가 보관하는 개인정보가 없으므로 열람·정정·삭제를 요청할 대상 정보가 없습니다. 기기의 작업은 앱에서 직접 지울 수 있고, 사용 통계 전송은 설정에서 끌 수 있습니다. 궁금한 점은 아래 문의처로 연락해 주세요.
+
+## 9. 아동
+이 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 정보를 따로 수집하지 않습니다.
+
+## 10. 개인정보 보호책임자와 문의
+- 개인정보 보호책임자: Kwangsoo Kim
+- 이메일: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
+
+개인정보 침해에 관한 신고나 상담은 아래 기관에 할 수 있습니다.
+- 개인정보침해신고센터(한국인터넷진흥원): 국번 없이 118, privacy.kisa.or.kr
+- 개인정보분쟁조정위원회: 1833-6972, www.kopico.go.kr
+
+## 11. 변경
+이 방침이 바뀌면 이 페이지에 게시하고 시행일을 갱신합니다.
+
+---
+
+# English
+
+- Effective date: December 23, 2026
+- Applies to: Baekku (iOS App Store / Google Play)
+- Operator: Kwangsoo Kim (individual developer)
+- Contact: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
+
+## 1. Data stored on your device
+Baekku has no accounts or sign-in. The following is stored only on your device and is never sent to our servers. We do not run any servers.
+
+- The wallpaper you are working on: copies of the photos you added, the text you typed, stickers, highlighter strokes, washi tape, the background, and the position, size and order of each item (saved so you can continue when you reopen the app)
+- Settings: appearance (light or dark), whether you have seen the intro, the clock preview state, and whether usage statistics and crash reports are sent
+
+## 2. Photos
+- **Picking photos**: The app reads only the photos you choose yourself in your device's photo picker. It does not access photos you did not choose. Chosen photos are kept as copies inside the app for decorating and are never sent off your device.
+- **Pasting**: Only when you tap paste image for a sticker does the app read the image currently on your clipboard and add it as a sticker. It is never sent off your device.
+- **Saving**: When you tap save, the finished wallpaper image is saved to your device's Photos app (gallery). Permission to add to your photo library is used only for this.
+- **Applying the wallpaper (Android)**: Only after you save, choose a screen (Lock screen, Home screen, or both) and tap apply does the app use the set-wallpaper permission to apply the saved image. On iOS the app never changes your wallpaper; it only shows you how to set it.
+- Photos, cut-out lines, and the text you type are never sent to us or to third parties, and are not included in the usage statistics in section 3.
+
+## 3. Usage statistics and crash reports (Google Firebase)
+To fix and improve the app, we use Google Firebase Analytics (usage statistics) and Firebase Crashlytics (crash reports). We never send information that directly identifies you, such as your name, email, or phone number.
+
+- **Firebase Analytics** collects:
+  - a random identifier created for each installation (app instance ID)
+  - in-app events: screen views, intro steps, opening the add menu and which kind of item you picked (photo, sticker, text, highlighter, washi tape, background, clock), turning the clock preview on or off and its style, adding photos, applying a background, applying an item, photo arrangement, undo and redo, save success or failure, and the result of applying a wallpaper on Android
+  - fixed values attached to those events: the number of photos picked, the number of items when saving, the background kind (solid, gradient, pattern, landscape, photo, photo booth), and which screen was applied (Lock screen, Home screen, or both) with its result
+  - device model, OS and app version, and approximate region such as country estimated from your IP address
+- **Firebase Crashlytics** collects error information (where the error occurred), device model, OS and app version, and a per-installation identifier when the app crashes or hits an error.
+- No photos, typed text, or file paths are sent. The advertising identifier (IDFA / advertising ID) is not collected, and this data is not used for ads. The app has no ads.
+- Turning off **Settings > Send usage statistics and crash reports** in the app stops both usage statistics and crash reports. It is on when you first install the app.
+- We see only aggregate statistics and crash reports in Firebase and do not use them to identify you.
+- How Google handles this data: <https://firebase.google.com/support/privacy>
+
+## 4. Data we do not collect
+We do not collect personal information ourselves or keep it on any server. The app has no accounts, third-party sign-in, payments, ads, or access to your location, contacts, camera, or microphone. Apart from Google Firebase in section 3, we do not share personal information with third parties or outsource its processing.
+
+## 5. Service providers
+| Provider | Purpose |
+|---|---|
+| Google LLC (Firebase Analytics, Firebase Crashlytics) | Usage statistics and crash reports |
+
+## 6. International transfer
+The data in section 3 is sent over the internet while you use the app and is processed and stored on Google's servers.
+
+- Recipient: Google LLC (contact: <https://support.google.com/policies/contact/general_privacy_form>)
+- Countries: the United States and other countries where Google operates servers
+- Data: the installation identifier, app events and fixed values, device/OS/app version, approximate region, and error information listed in section 3
+- When and how: sent over an encrypted connection while you use the app
+- Purpose: usage statistics, finding and fixing errors
+- Retention: according to the Google Analytics data retention setting and Google's policies
+- How to opt out: turn off Settings > Send usage statistics and crash reports in the app. All features keep working when it is off.
+
+## 7. Retention and deletion
+- We do not keep your photos or your work.
+- Work and photo copies stored on your device are removed, along with settings, when you delete the app. Wallpaper images you saved to the Photos app (gallery) remain after the app is deleted; you can delete them in the Photos app.
+- On iOS, app data may be included in iCloud or device backups you turn on; this follows your Apple account settings and we cannot access it. Android device backups follow your Google account settings.
+- Data collected by Google Firebase is retained and deleted under Google's policies.
+
+## 8. Your rights
+Because we hold no personal information, there is nothing to access, correct, or delete on our side. You can remove your work in the app and turn off usage statistics in Settings. Contact us with any questions.
+
+## 9. Children
+The app is not directed to children under 14 and does not knowingly collect children's information.
+
+## 10. Privacy officer and contact
+- Privacy officer: Kwangsoo Kim
+- Email: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
+
+## 11. Changes
+If this policy changes, we will post the update on this page and revise the effective date.

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배꾸 - 내 폰 화면 그대로 꾸미는 배경화면 | Baekku</title>
+<meta name="description" content="내 휴대폰 화면 크기 그대로의 캔버스에 사진·스티커·글씨를 겹쳐 꾸미고, 잠금화면 시계가 가리는 자리를 미리 보면서 배경화면으로 저장하세요. 가입 없이, 사진은 내 기기 안에서만.">
+<link rel="canonical" href="https://tootoomaa.github.io/apps/Baekku/intro/">
+<link rel="alternate" hreflang="ko" href="https://tootoomaa.github.io/apps/Baekku/intro/">
+<link rel="alternate" hreflang="en" href="https://tootoomaa.github.io/apps/Baekku/intro/en/">
+<link rel="alternate" hreflang="x-default" href="https://tootoomaa.github.io/apps/Baekku/intro/en/">
+<link rel="icon" type="image/png" href="/apps/Baekku/intro/icon.png">
+<link rel="apple-touch-icon" href="/apps/Baekku/intro/icon.png">
+<meta name="theme-color" content="#FF6B57">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="배꾸">
+<meta property="og:title" content="배꾸 - 내 폰 화면 그대로 꾸미는 배경화면 | Baekku">
+<meta property="og:description" content="사진과 스티커를 겹쳐 꾸미고, 시계가 가리는 자리까지 미리 보는 배경화면 만들기.">
+<meta property="og:url" content="https://tootoomaa.github.io/apps/Baekku/intro/">
+<meta property="og:image" content="https://tootoomaa.github.io/apps/Baekku/intro/icon.png">
+<meta property="og:locale" content="ko_KR">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Baekku", "alternateName": "배꾸", "operatingSystem": "iOS, Android", "applicationCategory": "LifestyleApplication", "inLanguage": "ko"}</script>
+<style>
+  :root { --bg:#F6F3F2; --card:#FFFFFF; --ink:#221E1D; --sub:#76706D; --line:#ECE7E5; --accent:#E5482F; --coral:#FF6B57; --soft:#FFF0EC; --canvas:#FFE9E3; --clock:#221F3A; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1A1716; --card:#221E1D; --ink:#F6F3F2; --sub:#A8A19D; --line:#2E2927; --accent:#FF9A8A; --coral:#FF6B57; --soft:#3A1A14; --canvas:#FFE9E3; --clock:#221F3A; }
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",Roboto,sans-serif; line-height:1.65; word-break:keep-all; overflow-x:hidden; }
+  a { color:inherit; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+  header { border-bottom:1px solid var(--line); }
+  .top { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:800; text-decoration:none; font-size:18px; }
+  .brand img { width:32px; height:32px; border-radius:8px; }
+  .nav a { margin-left:16px; color:var(--sub); text-decoration:none; font-size:15px; }
+  .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:center; padding-top:72px; padding-bottom:64px; }
+  .eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:14px; font-weight:700; color:var(--accent); background:var(--soft); border-radius:999px; padding:5px 14px; }
+  h1 { font-size:clamp(34px,5.2vw,54px); line-height:1.2; letter-spacing:-.03em; font-weight:800; margin:18px 0 18px; }
+  .lead { font-size:19px; color:var(--sub); margin:0 0 28px; max-width:30em; }
+  .stores { display:flex; flex-wrap:wrap; gap:10px; }
+  .store { border:1px solid var(--line); background:var(--card); border-radius:999px; padding:10px 18px; font-size:15px; color:var(--sub); }
+  .phone { position:relative; justify-self:center; width:min(290px,76vw); aspect-ratio:9/19.5; border-radius:44px; border:10px solid #221E1D; overflow:hidden; background:linear-gradient(170deg,#FFF0EC,#FFD9D0); box-shadow:0 30px 60px -30px rgba(0,0,0,.4); color:var(--clock); }
+  .phone .date { position:absolute; top:11%; left:0; right:0; text-align:center; font-size:14px; font-weight:600; z-index:5; }
+  .phone .time { position:absolute; top:14%; left:0; right:0; text-align:center; font-size:76px; line-height:1.1; font-weight:800; letter-spacing:-.02em; z-index:5; }
+  .pic { position:absolute; background:#fff; padding:7px 7px 22px; box-shadow:0 8px 18px -8px rgba(0,0,0,.35); }
+  .pic i { display:block; width:100%; height:100%; }
+  .p1 { width:52%; height:28%; left:7%; top:38%; transform:rotate(-7deg); }
+  .p1 i { background:linear-gradient(160deg,#9FD3F5 0 55%,#F7E3B0 55% 70%,#6BBF8A 70%); }
+  .p2 { width:46%; height:25%; right:6%; top:50%; transform:rotate(6deg); }
+  .p2 i { background:radial-gradient(circle at 70% 30%,#FFE08A 0 16%,transparent 17%),linear-gradient(180deg,#FFB199,#C9A7F5); }
+  .p3 { width:44%; height:22%; left:14%; top:70%; transform:rotate(-3deg); }
+  .p3 i { background:linear-gradient(135deg,#BFE6C8,#7FC6B5 60%,#4E9FA8); }
+  .tape { position:absolute; left:18%; top:36.5%; width:30%; height:4.2%; transform:rotate(-11deg); opacity:.85; background:repeating-linear-gradient(90deg,#FF9A8A 0 8px,#FFE1DA 8px 16px); z-index:3; }
+  .emoji { position:absolute; font-size:44px; z-index:4; }
+  .e1 { right:9%; top:41%; transform:rotate(12deg); }
+  .e2 { right:12%; top:78%; transform:rotate(-10deg); font-size:38px; }
+  .word { position:absolute; left:0; right:0; bottom:4.5%; text-align:center; font-size:20px; font-weight:800; color:#E5482F; z-index:4; }
+  .word span { background:linear-gradient(transparent 55%,#FFE08A 55%); padding:0 4px; }
+  section.steps, section.tools, section.points { border-top:1px solid var(--line); padding:64px 0; }
+  h2 { font-size:28px; letter-spacing:-.02em; margin:0 0 8px; }
+  .sub { color:var(--sub); margin:0 0 36px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .step { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; }
+  .step .n { display:inline-flex; width:32px; height:32px; border-radius:50%; align-items:center; justify-content:center; background:var(--coral); color:#fff; font-weight:800; margin:0 0 12px; }
+  .step h3 { font-size:19px; margin:0 0 6px; }
+  .step p.d { margin:0; color:var(--sub); font-size:15px; }
+  .tgrid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+  .tool { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; }
+  .tool b { display:block; font-size:16px; margin-bottom:4px; }
+  .tool span { color:var(--sub); font-size:14px; }
+  .points ul { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .points li { border-left:3px solid var(--coral); padding-left:14px; }
+  .points b { display:block; font-size:17px; }
+  .points span { color:var(--sub); font-size:15px; }
+  footer { border-top:1px solid var(--line); padding:28px 0 48px; color:var(--sub); font-size:14px; }
+  footer a { margin-right:16px; }
+  @media (max-width:860px) { .hero { grid-template-columns:1fr; padding-top:48px; gap:40px; } .grid { grid-template-columns:1fr; } .tgrid { grid-template-columns:1fr 1fr; } .points ul { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="/apps/Baekku/intro/"><img src="/apps/Baekku/intro/icon.png" alt=""><span>배꾸</span></a>
+  <nav class="nav"><a href="/apps/Baekku/intro/en/">English</a><a href="/apps/Baekku/">지원·문의</a></nav>
+</div></header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <span class="eyebrow">배경화면 꾸미기</span>
+      <h1>내 폰 화면 그대로,<br>사진을 겹쳐<br>꾸며요.</h1>
+      <p class="lead">내 휴대폰 크기에 딱 맞는 캔버스에 사진과 스티커를 올리고, 잠금화면 시계가 어디를 가리는지 미리 보면서 배경화면으로 저장해요.</p>
+      <div class="stores">
+        <span class="store">App Store · 출시 준비 중</span>
+        <span class="store">Google Play · 출시 준비 중</span>
+      </div>
+    </div>
+    <div class="phone" role="img" aria-label="시계 미리보기를 켠 채 사진과 스티커를 올린 캔버스를 그린 그림">
+      <div class="date">12월 25일 금요일</div>
+      <div class="time">9:41</div>
+      <div class="pic p1"><i></i></div>
+      <div class="tape"></div>
+      <div class="pic p2"><i></i></div>
+      <div class="pic p3"><i></i></div>
+      <div class="emoji e1">🎄</div>
+      <div class="emoji e2">⛄</div>
+      <div class="word"><span>우리의 겨울</span></div>
+    </div>
+  </section>
+
+  <section class="steps"><div class="wrap">
+    <h2>올리고, 확인하고, 저장하기</h2>
+    <p class="sub">꾸미는 순서는 이게 전부예요.</p>
+    <div class="grid">
+      <div class="step"><p class="n">1</p><h3>사진과 스티커 올리기</h3><p class="d">왼쪽 아래 + 를 눌러 사진을 여러 장 올려요. 손가락으로 옮기고, 키우고, 돌리고, 겹치는 순서를 바꿔요.</p></div>
+      <div class="step"><p class="n">2</p><h3>시계 자리 확인하기</h3><p class="d">시계 미리보기를 켜면 잠금화면 시계와 날짜가 어디를 가리는지 보면서 배치할 수 있어요. 저장한 사진에는 시계가 들어가지 않아요.</p></div>
+      <div class="step"><p class="n">3</p><h3>저장하고 설정하기</h3><p class="d">완성하면 사진 앱에 저장해요. iPhone은 설정 방법을 안내하고, Android는 잠금화면·홈 화면에 바로 적용할 수 있어요.</p></div>
+    </div>
+  </div></section>
+
+  <section class="tools"><div class="wrap">
+    <h2>꾸미는 재료</h2>
+    <p class="sub">+ 버튼 하나에 모여 있어요.</p>
+    <div class="tgrid">
+      <div class="tool"><b>사진</b><span>여러 장을 한 번에 올리고 격자·세로·가로로 정렬해요.</span></div>
+      <div class="tool"><b>스티커</b><span>이모지를 크게 올리거나, 사진에서 피사체만 떼어 스티커로 만들어요.</span></div>
+      <div class="tool"><b>글씨</b><span>글꼴과 크기, 색, 외곽선을 골라 한마디를 적어요.</span></div>
+      <div class="tool"><b>형광펜</b><span>손가락으로 줄을 긋고 강조해요.</span></div>
+      <div class="tool"><b>마스킹 테이프</b><span>도트·체크·줄무늬 무늬 테이프를 붙여요.</span></div>
+      <div class="tool"><b>배경</b><span>단색, 그라데이션, 무늬, 풍경, 내 사진 중에서 골라요.</span></div>
+      <div class="tool"><b>포토부스</b><span>2컷부터 8컷까지 프레임에 사진을 채워요.</span></div>
+      <div class="tool"><b>사진 오리기</b><span>가위로 원하는 모양대로 오리고 테두리를 둘러요.</span></div>
+    </div>
+  </div></section>
+
+  <section class="points"><div class="wrap">
+    <ul>
+      <li><b>가입 없이, 광고 없이</b><span>계정도 로그인도 없고 광고가 없어요.</span></li>
+      <li><b>사진은 내 기기에만</b><span>고른 사진과 꾸민 배경화면은 기기 안에서만 처리하고 서버로 보내지 않아요.</span></li>
+      <li><b>껐다 켜도 이어서</b><span>꾸미던 내용은 자동으로 저장되고, 뒤로·앞으로 버튼으로 언제든 되돌려요.</span></li>
+    </ul>
+  </div></section>
+</main>
+
+<footer><div class="wrap">
+  <a href="/apps/Baekku/">지원·문의</a><a href="/apps/Baekku/privacy/">개인정보 처리방침</a>
+  <p>문의 <a href="mailto:tootoomaa@gmail.com">tootoomaa@gmail.com</a> · © 2026 Kwangsoo Kim</p>
+</div></footer>
+</body>
+</html>
