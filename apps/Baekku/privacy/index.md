@@ -6,7 +6,8 @@
 #  - 통계 수집 기본값 켜짐 + 첫 실행 동의 화면 없음: 개인정보보호법(동의·고지), EU·영국 GDPR(사전 동의) 요건 충족 여부
 #  - Firebase 는 설치별 식별자를 쓰므로 "익명"이라는 표현은 쓰지 않았다. 앱 안 문구와 함께 검토
 #  - 7절 국외 이전 고지 항목(개인정보보호법 제28조의8) 충분성, 보관 기간 표기
-#  - 아동(만 14세 미만) 문구, 스토어 개인정보 라벨(App Privacy / Data safety)과 일치 여부
+#  - 스토어 개인정보 라벨(App Privacy / Data safety)과 일치 여부
+#  - 10절 아동: 만 14세 미만도 쓰는 앱(2026-12-23 결정). 법정대리인 동의(개인정보보호법 제22조의2), 미국 COPPA, Google Play 가족 정책, 통계 수집 기본값 켜짐과의 정합은 규제 검토 필요
 #  - 4절 광고(Google AdMob): Google Mobile Ads SDK 가 실제로 보내는 항목과 일치 여부, 유럽경제지역·영국 배포 시 동의 화면(Google EU 사용자 동의 정책) 필요 여부
 layout: app-doc
 title: "배꾸(Baekku) 개인정보 처리방침 (Privacy Policy)"
@@ -60,6 +61,7 @@ on_site_search_exclude: true
 
 - **언제 보이나요**: 내 배경화면 목록에서 새로 만들기(+)를 눌러 배경화면을 하나 더 만들 때, 광고를 끝까지 보면 새 배경화면을 만들 수 있다고 먼저 알리고 사용자가 광고 보기를 고른 경우에만 광고를 보여 줍니다. 취소하면 광고는 나오지 않고 새 배경화면도 만들어지지 않습니다. 이미 만든 배경화면을 열거나 편집·저장·삭제할 때는 광고가 없습니다.
 - **Google이 처리하는 정보**: 광고를 불러오고 보여 주고 부정 사용을 막기 위해 앱에 들어 있는 Google Mobile Ads SDK가 IP 주소(국가 등 대략적 지역 추정에 사용), 기기 모델·운영체제·앱 버전 같은 기기 정보, 앱 또는 개발자 단위의 식별자, 광고가 표시되었는지와 광고를 눌렀는지 같은 광고 이용 기록, 진단 정보를 Google로 보낼 수 있습니다. 이 전송은 내 배경화면 목록을 열어 광고를 미리 불러올 때부터 일어날 수 있습니다.
+- **아동 대상 취급**: 앱은 사용자의 나이를 묻지 않으므로 모든 광고 요청을 Google의 아동 대상 취급으로 표시하고, 전체 이용가(G) 등급의 광고만 요청합니다.
 - **광고 식별자와 맞춤형 광고**: 앱은 맞춤형이 아닌 광고만 요청합니다. iOS에서는 추적 허용을 요청하지 않으므로 광고 식별자(IDFA)를 쓰지 않고, Android에서는 광고 ID 권한을 앱에서 뺐습니다.
 - 사진, 글씨 내용, 꾸민 배경화면은 광고에 쓰이지 않으며 Google에 보내지 않습니다.
 - 광고 요청은 **설정 > 사용 통계 및 오류 보고 보내기**로 끌 수 없습니다. 광고 보기를 고르지 않으면 광고는 표시되지 않습니다.
@@ -95,7 +97,10 @@ on_site_search_exclude: true
 운영자가 보관하는 개인정보가 없으므로 열람·정정·삭제를 요청할 대상 정보가 없습니다. 기기의 작업은 앱에서 직접 지울 수 있고, 사용 통계 전송은 설정에서 끌 수 있습니다. 궁금한 점은 아래 문의처로 연락해 주세요.
 
 ## 10. 아동
-이 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 정보를 따로 수집하지 않습니다.
+- 배꾸는 나이 제한 없이 쓸 수 있으며, 만 14세 미만 아동도 사용할 수 있습니다.
+- 앱은 이름, 나이, 생년월일, 연락처를 묻지 않습니다. 그래서 운영자는 사용자가 아동인지 알 수 없고, 아동의 정보를 따로 구분해 수집하지 않습니다.
+- 광고(4절)는 모든 사용자에게 Google의 아동 대상 취급과 전체 이용가(G) 광고 등급을 적용해 요청합니다. 맞춤형 광고는 요청하지 않습니다.
+- 3절의 사용 통계와 오류 보고는 앱의 설정에서 끌 수 있습니다. 보호자는 아동이 쓰는 기기에서 이 설정을 끌 수 있으며, 궁금한 점은 아래 문의처로 연락해 주세요.
 
 ## 11. 개인정보 보호책임자와 문의
 - 개인정보 보호책임자: Kwangsoo Kim
@@ -150,6 +155,7 @@ Baekku uses rewarded ads from Google AdMob. There are no other kinds of ads (no 
 
 - **When ads appear**: When you tap New (+) in My wallpapers to create one more wallpaper, the app first tells you that watching an ad to the end lets you create a new wallpaper, and shows the ad only if you choose to watch it. If you cancel, no ad is shown and no new wallpaper is created. There are no ads when you open, edit, save, or delete a wallpaper you already made.
 - **Data Google processes**: To load and show ads and to prevent fraud, the Google Mobile Ads SDK in the app may send Google your IP address (used to estimate approximate region such as country), device information such as model, OS and app version, app-level or developer-level identifiers, ad activity such as whether an ad was shown or tapped, and diagnostic information. This can start when you open My wallpapers and an ad is loaded in advance.
+- **Child treatment**: Because the app does not ask for your age, every ad request is marked for Google's child age treatment, and only ads rated General audiences (G) are requested.
 - **Advertising identifier and personalized ads**: The app requests non-personalized ads only. On iOS the app does not ask for permission to track, so the advertising identifier (IDFA) is not used. On Android the advertising ID permission is removed from the app.
 - Your photos, typed text, and wallpapers are not used for ads and are never sent to Google.
 - Ad requests cannot be turned off with **Settings > Send usage statistics and crash reports**. No ad is shown unless you choose to watch one.
@@ -185,7 +191,10 @@ The data in sections 3 and 4 is sent over the internet while you use the app and
 Because we hold no personal information, there is nothing to access, correct, or delete on our side. You can remove your work in the app and turn off usage statistics in Settings. Contact us with any questions.
 
 ## 10. Children
-The app is not directed to children under 14 and does not knowingly collect children's information.
+- Baekku has no age limit and can be used by children, including children under 14.
+- The app does not ask for a name, age, date of birth, or contact details. We therefore cannot tell whether a user is a child, and we do not collect children's information separately.
+- Ads (section 4) are requested for all users with Google's child age treatment and the General audiences (G) ad content rating. Personalized ads are not requested.
+- Usage statistics and crash reports in section 3 can be turned off in the app's Settings. A parent or guardian can turn this off on the child's device, and can contact us with any questions.
 
 ## 11. Privacy officer and contact
 - Privacy officer: Kwangsoo Kim
