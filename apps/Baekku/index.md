@@ -1,10 +1,10 @@
 ---
-# 배꾸(Baekku) 앱 지원 페이지 (스토어 등록용 지원 URL: https://tootoomaa.github.io/apps/Baekku/)
+# 배꾸(Decoo) 앱 지원 페이지 (스토어 등록용 지원 URL: https://tootoomaa.github.io/apps/Baekku/)
 # 앱 설정 화면 링크: Baekku 저장소 app-rn/src/config/app.ts 의 SUPPORT_URL 과 같은 주소.
 layout: app-doc
-title: "배꾸(Baekku) 지원 (Support)"
+title: "배꾸(Decoo) 지원 (Support)"
 lng_pair: id_apps_baekku_support
-meta_description: "배꾸(Baekku) 앱 문의와 지원 안내입니다. Baekku support."
+meta_description: "배꾸(Decoo) 앱 문의와 지원 안내입니다. Decoo support."
 on_site_search_exclude: true
 ---
 
@@ -38,9 +38,9 @@ on_site_search_exclude: true
 
 ---
 
-# Baekku Support
+# Decoo Support
 
-Baekku lets you layer photos and stickers on a canvas the exact size of your phone screen, preview where the Lock Screen clock will sit, and save the result as a wallpaper. There is no sign-up, and your photos are processed only on your device.
+Decoo lets you layer photos and stickers on a canvas the exact size of your phone screen, preview where the Lock Screen clock will sit, and save the result as a wallpaper. There is no sign-up, and your photos are processed only on your device.
 
 ## Contact
 
@@ -62,4 +62,4 @@ Including your device model, OS version and app version (at the bottom of Settin
 - **How do I turn off usage statistics?** Turn off Settings > Send usage statistics and crash reports. Everything keeps working.
 
 - [Privacy Policy](/apps/Baekku/privacy/#english)
-- [About Baekku](/apps/Baekku/intro/en/)
+- [About Decoo](/apps/Baekku/intro/en/)
