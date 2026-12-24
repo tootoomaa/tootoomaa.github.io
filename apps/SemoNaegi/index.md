@@ -38,7 +38,7 @@ on_site_search_exclude: true
 
 # Durihanpan Support
 
-Quick games for two players on one device. Free, with no sign-up and no purchases. The app is in Korean.
+Quick games for two players on one device. Free, with no sign-up and no purchases. The app is in Korean and English.
 
 ## Contact
 
@@ -52,7 +52,7 @@ If you have a question or a problem, please email us. Including your device mode
 - **Why can't I draw this line in the triangle game?** A line can't cross another line, pass through another dot, or repeat an existing line.
 - **My big triangle didn't score.** In the triangle game, only triangles with no dots inside count.
 - **Why did my turn end after I made a triangle or a box?** That is the rule here. You don't get an extra turn.
-- **I made a wrong move.** In turn-based games, tap 무르기 (Undo) to take back the last move. The reaction game has no undo.
+- **I made a wrong move.** In turn-based games, tap Undo to take back the last move. The reaction game has no undo.
 - **When do ads appear?** At the bottom of the game list and on the winner screen after a game ends, never while you play.
 - **Why am I asked to allow tracking?** On iPhone and iPad, this asks whether ads may use your device's advertising identifier. Every game works the same if you don't allow it.
 - **Are names saved?** No. Names disappear when you fully close the app.

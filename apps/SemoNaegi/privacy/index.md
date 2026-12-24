@@ -46,6 +46,8 @@ iPhone과 iPad에서는 광고를 처음 불러오기 전에 추적을 허용할
 
 수집된 정보는 Google의 서버(미국 등 해외 포함)에서 처리됩니다. Google의 정보 처리 방식은 <https://policies.google.com/technologies/partner-sites> 에서 볼 수 있습니다.
 
+유럽 경제 지역(EEA), 영국, 스위스에서는 그보다 먼저 Google의 광고 동의 화면이 나옵니다. 동의한 범위에서만 기기에 정보를 저장하거나 읽고 광고에 사용합니다. 동의하지 않아도 모든 게임을 똑같이 할 수 있으며, 이때는 개인정보를 덜 쓰는 제한된 광고가 나오거나 광고가 나오지 않을 수 있습니다. 선택은 게임을 고르는 화면의 "광고 동의 설정"에서 언제든 바꾸거나 철회할 수 있습니다.
+
 ## 4. 기기 권한
 
 iPhone과 iPad에서 3절의 추적 허용 여부만 묻습니다. 카메라, 마이크, 위치, 연락처, 알림 권한은 요청하지 않습니다.
@@ -61,6 +63,13 @@ iPhone과 iPad에서 3절의 추적 허용 여부만 묻습니다. 카메라, �
 ## 7. 이용자의 권리
 
 개인정보의 열람, 정정, 삭제에 관해 궁금한 점은 아래 문의처로 연락해 주세요. 운영자가 보관하는 정보는 이메일 문의 내용뿐입니다.
+
+유럽 경제 지역, 영국, 스위스에 사는 이용자는 다음 권리가 있습니다.
+
+- 처리 근거: 광고를 위해 기기에 정보를 저장하거나 읽는 일은 이용자의 동의, 이메일 답변은 문의에 답할 정당한 이익에 근거합니다. 광고 동의 화면에서 고른 광고 회사는 화면에 표시된 근거에 따라 처리합니다.
+- 개인정보의 열람, 정정, 삭제, 처리 제한, 이동을 요구하고 처리에 반대할 수 있습니다. 동의는 언제든 철회할 수 있으며, 철회 전에 한 처리에는 영향이 없습니다.
+- 사는 곳, 일하는 곳, 또는 침해가 일어난 곳의 개인정보 감독기관에 불만을 제기할 수 있습니다.
+- Google은 유럽 밖으로 정보를 옮길 때 적정성 결정이나 표준 계약 조항을 따른다고 밝히고 있습니다. <https://policies.google.com/privacy/frameworks>
 
 ## 8. 아동
 
@@ -113,6 +122,8 @@ On iPhone and iPad, the app asks once for permission to track before it loads th
 
 This information is processed on Google's servers, including in the United States and other countries. See how Google uses it at <https://policies.google.com/technologies/partner-sites>.
 
+In the European Economic Area (EEA), the United Kingdom, and Switzerland, Google's ad consent message appears before this. Information is stored on or read from your device and used for ads only to the extent you consent. If you do not consent, every game works the same, and you may see limited ads that use less information, or no ads. You can change or withdraw your choice at any time using "Ad consent settings" on the game selection screen.
+
 ## 4. Permissions
 
 On iPhone and iPad, the app asks only for the tracking permission described in Section 3. It does not ask for access to the camera, microphone, location, contacts, or notifications.
@@ -128,6 +139,13 @@ We do not keep personal information from the app. Information collected by Googl
 ## 7. Your rights
 
 Contact us with any question about accessing, correcting, or deleting personal information. The only information we hold is email you send us.
+
+If you live in the EEA, the United Kingdom, or Switzerland:
+
+- Legal bases: we rely on your consent to store or read information on your device for ads, and on our legitimate interest in answering you when you email us. The ad companies listed in the consent message process information on the legal bases shown there.
+- You may request access, correction, deletion, restriction, or portability of your personal information, and you may object to its processing. You may withdraw consent at any time. This does not affect processing that took place before you withdrew it.
+- You may complain to the data protection authority where you live or work, or where you believe an infringement took place.
+- Google states that it relies on adequacy decisions or standard contractual clauses when it transfers information outside Europe. See <https://policies.google.com/privacy/frameworks>.
 
 ## 8. Children
 
