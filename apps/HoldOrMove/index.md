@@ -31,6 +31,7 @@ on_site_search_exclude: true
 - **월급날이 31일인데 이번 달에 31일이 없으면요?** 그달 말일을 월급날로 계산해요.
 - **이직 화면의 금액은 왜 내려가나요?** 지금 월급에서 목표 월급을 뺀 차이라서, 옮기지 않아 놓친 돈이 시간이 갈수록 커져요.
 - **통화를 바꾸면 금액도 환산되나요?** 아니요. 설정 > 통화에서는 표기만 바뀌어요.
+- **앱 언어를 바꾸고 싶어요.** 설정 > 언어에서 고를 수 있어요.
 - **회사에서 금액을 숨길 수 있나요?** 홈 화면 위쪽의 '가리기'를 누르면 금액이 보이지 않아요.
 - **입력한 정보를 모두 지우고 싶어요.** 설정 > 모든 정보 지우기를 누르면 월급, 목표, 설정이 지워지고 처음 화면으로 돌아가요. 앱을 삭제해도 지워져요.
 - **사용 통계를 보내고 싶지 않아요.** 설정 > 사용 통계와 오류 보고 보내기를 꺼 주세요.
@@ -60,6 +61,7 @@ Please include your device model, OS version and app version. The app version is
 - **My payday is the 31st. What about shorter months?** The last day of the month is used.
 - **Why does the Move amount go down?** It is your current pay minus your target pay, so the money you miss grows over time.
 - **Does changing the currency convert the amount?** No. Settings > Currency changes only how the amount is shown.
+- **How do I change the app language?** Choose one under Settings > Language.
 - **Can I hide the amounts?** Yes. Tap Hide at the top of the home screen.
 - **How do I erase everything?** Settings > Erase all data erases your pay, goal and settings and returns you to the first screen. Deleting the app also erases them.
 - **How do I stop sending usage statistics?** Turn off Settings > Share usage and crash reports.

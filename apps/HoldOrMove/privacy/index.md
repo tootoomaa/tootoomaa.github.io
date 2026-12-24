@@ -30,10 +30,10 @@ on_site_search_exclude: true
 
 - 지금 실수령액, 목표 실수령액, 급여 주기(매월·2주마다·매주), 월급날 또는 기준이 되는 급여일
 - 마지막으로 본 급여 주기의 시작일(월급날 화면을 한 번만 보여 주기 위한 값)
-- 고른 통화, 화면 모드(시스템·라이트·다크), 홈 화면 보기, 마지막에 본 탭, 금액 가리기
+- 고른 통화, 언어, 화면 모드(시스템·라이트·다크), 홈 화면 보기, 마지막에 본 탭, 금액 가리기
 - 화면에 나오는 문구의 순서, 사용 통계와 오류 보고를 보낼지 고른 값
 
-급여 정보는 금액을 계산해 화면에 보여 주는 데만 쓰고 기기 밖으로 보내지 않습니다. 탭, 홈 화면 보기, 금액 가리기를 바꾼 기록은 3절의 사용 통계에 들어갈 수 있습니다. 통화와 언어는 기기의 지역·언어 설정을 기기 안에서 읽어 정하고, 통화는 설정에서 바꿀 수 있습니다. 이를 위해 위치 정보를 쓰거나 위치 권한을 요청하지 않습니다.
+급여 정보는 금액을 계산해 화면에 보여 주는 데만 쓰고 기기 밖으로 보내지 않습니다. 탭, 홈 화면 보기, 금액 가리기를 바꾼 기록은 3절의 사용 통계에 들어갈 수 있습니다. 통화와 언어는 기기의 지역·언어 설정(Android에서는 시간대 설정도 포함)을 기기 안에서 읽어 정하고, 둘 다 앱의 설정에서 바꿀 수 있습니다. 이를 위해 위치 정보를 쓰거나 위치 권한을 요청하지 않습니다.
 
 iPhone에서는 이 정보가 사용자의 iCloud 백업이나 컴퓨터 백업에 포함될 수 있습니다. Android에서는 Google 클라우드 백업에 포함되지 않도록 설정했지만, 새 기기로 옮기는 기능을 쓰면 기기에 따라 함께 옮겨질 수 있습니다.
 
@@ -45,7 +45,7 @@ iPhone에서는 이 정보가 사용자의 iCloud 백업이나 컴퓨터 백업�
 - **오류 보고로 보내는 정보**: 앱이 멈추거나 오류가 났을 때의 시각과 오류 위치, 기기 모델, 운영체제와 앱 버전, 메모리·저장 공간 상태, 설치별 식별자
 - **보내지 않는 정보**: 입력한 급여, 목표 급여, 월급날, 급여 주기, 통화, 금액의 구간이나 차이. 통계에는 광고 식별자, Android ID, 공급업체 식별자(IDFV)도 쓰지 않습니다.
 - **끄는 방법**: 앱의 설정 > 사용 통계와 오류 보고 보내기를 끄면 둘 다 보내지 않습니다.
-- **처음 상태**: 기기의 지역 설정이 대한민국, 미국, 일본, 대만, 홍콩, 싱가포르, 말레이시아, 호주, 뉴질랜드, 멕시코이면 이 설정이 켜진 채 시작합니다. 그 밖의 지역에서는 꺼진 채 시작하며, 사용자가 직접 켠 경우에만 보냅니다. 유럽경제지역·영국·스위스에서는 아래의 동의를 따릅니다.
+- **처음 상태**: 2절의 방법으로 기기에서 읽은 지역이 대한민국, 미국, 일본, 대만, 홍콩, 싱가포르, 말레이시아, 호주, 뉴질랜드, 멕시코이면 이 설정이 켜진 채 시작합니다. 그 밖의 지역에서는 꺼진 채 시작하며, 사용자가 직접 켠 경우에만 보냅니다. 유럽경제지역·영국·스위스에서는 아래의 동의를 따릅니다.
 - **유럽경제지역·영국·스위스**: 4절의 동의 화면에서 기기에 정보를 저장하는 것과 측정에 동의한 경우에만 이 설정이 켜지고 통계와 오류 보고를 보냅니다. 동의하지 않으면 보내지 않습니다. 동의한 뒤에도 설정에서 끌 수 있습니다.
 - **보관 기간**: 오류 보고는 90일 보관한 뒤 삭제 절차를 시작합니다. 사용 통계의 행동 기록은 2개월, 앱 인스턴스 ID에 연결된 정보는 마지막 이용부터 14개월 뒤 삭제됩니다.
 - 사용 통계는 맞춤형 광고에 쓰지 않습니다.
@@ -147,10 +147,10 @@ iPhone에서는 이 정보가 사용자의 iCloud 백업이나 컴퓨터 백업�
 
 - Your current take-home pay, target take-home pay, pay cycle (monthly, every two weeks or weekly), and payday or reference payday
 - The start date of the last pay cycle you viewed, so the payday screen is shown only once
-- Your chosen currency, appearance (system, light or dark), home screen view, last tab viewed and whether amounts are hidden
+- Your chosen currency, language, appearance (system, light or dark), home screen view, last tab viewed and whether amounts are hidden
 - The order of the quotes shown on screen, and whether you chose to share usage and crash reports
 
-Your pay information is used only to calculate and display amounts and is never sent off your device. Changes to the tab, home screen view and hidden amounts may be recorded in the usage statistics in section 3. The app picks your currency and language by reading your device's region and language settings on the device, and you can change the currency in Settings. It does not use your location or ask for location permission for this.
+Your pay information is used only to calculate and display amounts and is never sent off your device. Changes to the tab, home screen view and hidden amounts may be recorded in the usage statistics in section 3. The app picks your currency and language by reading your device's region and language settings (and, on Android, its time zone setting) on the device, and you can change both in the app's Settings. It does not use your location or ask for location permission for this.
 
 On iPhone, this data may be included in your iCloud or computer backup. On Android, the app is set not to be included in Google cloud backup, but the data may be carried over by a device-to-device transfer, depending on the device.
 
@@ -162,7 +162,7 @@ We use Google Analytics for Firebase (usage statistics) and Firebase Crashlytics
 - **Crash reports we send**: when and where the app crashed or hit an error, device model, OS and app version, memory and storage state, and per-installation identifiers
 - **Never sent**: your pay, target pay, payday, pay cycle or currency, or ranges of or differences between the amounts. Statistics also do not use the advertising identifier, Android ID or the identifier for vendors (IDFV).
 - **How to turn it off**: turn off Settings > Share usage and crash reports in the app, and neither is sent.
-- **Starting state**: if your device's region is set to South Korea, the United States, Japan, Taiwan, Hong Kong, Singapore, Malaysia, Australia, New Zealand or Mexico, this setting starts on. In other regions it starts off, and data is sent only if you turn it on yourself. In the European Economic Area, United Kingdom and Switzerland, the consent described below applies.
+- **Starting state**: if the region read from your device as described in section 2 is South Korea, the United States, Japan, Taiwan, Hong Kong, Singapore, Malaysia, Australia, New Zealand or Mexico, this setting starts on. In other regions it starts off, and data is sent only if you turn it on yourself. In the European Economic Area, United Kingdom and Switzerland, the consent described below applies.
 - **European Economic Area, United Kingdom and Switzerland**: the setting turns on, and statistics and crash reports are sent, only if you agree to storage on your device and to measurement in the consent form described in section 4. If you do not agree, nothing is sent. After agreeing, you can still turn the setting off.
 - **Retention**: crash reports are kept for 90 days before deletion begins. Records of actions in usage statistics are deleted after 2 months, and data linked to the app instance ID is deleted 14 months after your last use.
 - Usage statistics are not used for personalized ads.
