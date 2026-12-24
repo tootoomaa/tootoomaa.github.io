@@ -33,7 +33,7 @@ on_site_search_exclude: true
 - 고른 통화, 언어, 화면 모드(시스템·라이트·다크), 홈 화면 보기, 마지막에 본 탭, 금액 가리기
 - 화면에 나오는 문구의 순서, 사용 통계와 오류 보고를 보낼지 고른 값
 
-급여 정보는 금액을 계산해 화면에 보여 주는 데만 쓰고 기기 밖으로 보내지 않습니다. 탭, 홈 화면 보기, 금액 가리기를 바꾼 기록은 3절의 사용 통계에 들어갈 수 있습니다. 통화와 언어는 기기의 지역·언어 설정(Android에서는 시간대 설정도 포함)을 기기 안에서 읽어 정하고, 둘 다 앱의 설정에서 바꿀 수 있습니다. 이를 위해 위치 정보를 쓰거나 위치 권한을 요청하지 않습니다.
+급여 정보는 금액을 계산해 화면에 보여 주는 데만 쓰고 기기 밖으로 보내지 않습니다. 탭, 홈 화면 보기, 금액 가리기를 바꾼 기록은 3절의 사용 통계에 들어갈 수 있습니다. 통화와 언어는 기기의 지역·언어 설정(필요하면 시간대 설정도 포함)을 기기 안에서 읽어 정하고, 둘 다 앱의 설정에서 바꿀 수 있습니다. 이를 위해 위치 정보를 쓰거나 위치 권한을 요청하지 않습니다.
 
 iPhone에서는 이 정보가 사용자의 iCloud 백업이나 컴퓨터 백업에 포함될 수 있습니다. Android에서는 Google 클라우드 백업에 포함되지 않도록 설정했지만, 새 기기로 옮기는 기능을 쓰면 기기에 따라 함께 옮겨질 수 있습니다.
 
@@ -150,7 +150,7 @@ iPhone에서는 이 정보가 사용자의 iCloud 백업이나 컴퓨터 백업�
 - Your chosen currency, language, appearance (system, light or dark), home screen view, last tab viewed and whether amounts are hidden
 - The order of the quotes shown on screen, and whether you chose to share usage and crash reports
 
-Your pay information is used only to calculate and display amounts and is never sent off your device. Changes to the tab, home screen view and hidden amounts may be recorded in the usage statistics in section 3. The app picks your currency and language by reading your device's region and language settings (and, on Android, its time zone setting) on the device, and you can change both in the app's Settings. It does not use your location or ask for location permission for this.
+Your pay information is used only to calculate and display amounts and is never sent off your device. Changes to the tab, home screen view and hidden amounts may be recorded in the usage statistics in section 3. The app picks your currency and language by reading your device's region and language settings (and, where needed, its time zone setting) on the device, and you can change both in the app's Settings. It does not use your location or ask for location permission for this.
 
 On iPhone, this data may be included in your iCloud or computer backup. On Android, the app is set not to be included in Google cloud backup, but the data may be carried over by a device-to-device transfer, depending on the device.
 
