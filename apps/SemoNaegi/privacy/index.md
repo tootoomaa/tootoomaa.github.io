@@ -3,16 +3,16 @@
 # 앱 활동 선택 화면 링크: app-rn/src/screens/ActivityScreen.tsx 의 PRIVACY_URL 과 같은 주소.
 # 원본: SemoNaegi 저장소의 docs/privacy-policy.md. 내용을 고칠 때는 원본을 먼저 고치고 이 파일 본문에 그대로 복사한다.
 layout: app-doc
-title: "둘이한판(Durihanpan) 개인정보 처리방침 (Privacy Policy)"
+title: "둘이한판(Duri VS) 개인정보 처리방침 (Privacy Policy)"
 lng_pair: id_apps_semonaegi_privacy
-meta_description: "둘이한판 앱의 개인정보 처리방침입니다. Durihanpan privacy policy."
+meta_description: "둘이한판 앱의 개인정보 처리방침입니다. Duri VS privacy policy."
 on_site_search_exclude: true
 ---
 
-# 둘이한판(Durihanpan) 개인정보 처리방침 (Privacy Policy)
+# 둘이한판(Duri VS) 개인정보 처리방침 (Privacy Policy)
 
 - 시행일: 2026년 12월 24일
-- 적용 앱: 둘이한판(Durihanpan) (iOS App Store / Google Play)
+- 적용 앱: 둘이한판(Duri VS) (iOS App Store / Google Play)
 - 운영자: Kwangsoo Kim (개인 개발자)
 - 문의: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
 - 한국어 → English 순서로 같은 내용을 실었습니다. ([English](#english))
@@ -94,12 +94,12 @@ iPhone과 iPad에서 3절의 추적 허용 여부만 묻습니다. 카메라, �
 # English
 
 - Effective date: December 24, 2026
-- Applies to: Durihanpan (iOS App Store / Google Play)
+- Applies to: Duri VS (iOS App Store / Google Play)
 - Operator: Kwangsoo Kim (individual developer)
 
 ## 1. Information we collect ourselves
 
-None. Durihanpan has no accounts, purchases, usage analytics, or crash reporting, and we run no server. Google AdMob, which is included in the app, collects some information to show ads. Section 3 explains this.
+None. Duri VS has no accounts, purchases, usage analytics, or crash reporting, and we run no server. Google AdMob, which is included in the app, collects some information to show ads. Section 3 explains this.
 
 ## 2. Names you type
 
@@ -116,7 +116,7 @@ To serve and measure ads, Google AdMob automatically collects the following, sta
 - Ad information, such as ads you have seen or tapped, and app interactions
 - Performance information, such as app launch time, and crash information
 
-Durihanpan requests only non-personalized ads, which are not based on your interests, and limits ads to those suitable for general audiences.
+Duri VS requests only non-personalized ads, which are not based on your interests, and limits ads to those suitable for general audiences.
 
 On iPhone and iPad, the app asks once for permission to track before it loads the first ad. If you allow it, Google AdMob may use your device's advertising identifier (IDFA) to serve and measure ads, and this information may be linked with information from other companies' apps and websites. If you do not allow it, the advertising identifier is not used and every game works the same. You can change your choice at any time in Settings > Privacy & Security > Tracking.
 
@@ -149,7 +149,7 @@ If you live in the EEA, the United Kingdom, or Switzerland:
 
 ## 8. Children
 
-Durihanpan is not directed to children under 14, and we do not collect children's personal information ourselves.
+Duri VS is not directed to children under 14, and we do not collect children's personal information ourselves.
 
 ## 9. Privacy officer and contact
 

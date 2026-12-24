@@ -1,14 +1,14 @@
 ---
-# 둘이한판(Durihanpan) 앱 지원 페이지 (스토어 등록용 지원 URL: https://tootoomaa.github.io/apps/SemoNaegi/)
+# 둘이한판(Duri VS) 앱 지원 페이지 (스토어 등록용 지원 URL: https://tootoomaa.github.io/apps/SemoNaegi/)
 # 원본: SemoNaegi 저장소의 docs/pages/support.md.
 layout: app-doc
-title: "둘이한판(Durihanpan) 지원 (Support)"
+title: "둘이한판(Duri VS) 지원 (Support)"
 lng_pair: id_apps_semonaegi_support
-meta_description: "둘이한판(Durihanpan) 앱 문의와 지원 안내입니다. Durihanpan support."
+meta_description: "둘이한판(Duri VS) 앱 문의와 지원 안내입니다. Duri VS support."
 on_site_search_exclude: true
 ---
 
-- 한국어 → English 순서로 같은 내용을 실었습니다. ([English](#durihanpan-support))
+- 한국어 → English 순서로 같은 내용을 실었습니다. ([English](#duri-vs-support))
 
 # 둘이한판 지원
 
@@ -35,7 +35,7 @@ on_site_search_exclude: true
 
 ---
 
-# Durihanpan Support
+# Duri VS Support
 
 Quick games for two players on one device. Free, with no sign-up and no purchases. The app is in Korean and English.
 
