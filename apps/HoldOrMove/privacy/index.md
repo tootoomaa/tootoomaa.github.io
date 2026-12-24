@@ -62,7 +62,7 @@ iPhone에서는 이 정보가 사용자의 iCloud 백업이나 컴퓨터 백업�
 
 ## 4. 광고 (Google AdMob)
 
-앱은 홈 화면 아래에 배너 광고 하나를 보여 줍니다. 다른 화면에는 광고가 없습니다. 광고를 보여 주고 성과를 재며 부정 사용을 막기 위해 Google Mobile Ads SDK가 다음 정보를 Google로 보낼 수 있습니다.
+앱 버전에 따라 홈 화면 하단에 배너 광고 하나가 표시되거나, 홈 화면 중간과 보기 목록의 두 번째 항목 다음에 배너 광고가 하나씩 표시됩니다. 광고를 보여 주고 성과를 재며 부정 사용을 막기 위해 Google Mobile Ads SDK가 다음 정보를 Google로 보낼 수 있습니다.
 
 - IP 주소와 이를 바탕으로 추정한 대략적 위치
 - 기기 식별자(광고 식별자 또는 앱·개발자 단위의 식별자)
@@ -179,7 +179,7 @@ We use Google Analytics for Firebase (usage statistics) and Firebase Crashlytics
 
 ## 4. Ads (Google AdMob)
 
-The app shows one banner ad at the bottom of the home screen. There are no ads on other screens. To show ads, measure them and prevent fraud, the Google Mobile Ads SDK may send Google:
+Depending on the app version, you may see one banner at the bottom of the home screen, or one in the middle of the home screen and another after the second item in the view selection list. To show ads, measure them and prevent fraud, the Google Mobile Ads SDK may send Google:
 
 - your IP address and the approximate location estimated from it
 - device identifiers (the advertising identifier, or app- or developer-level identifiers)
