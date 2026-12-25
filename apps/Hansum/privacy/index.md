@@ -59,6 +59,7 @@ on_site_search_exclude: true
 운영자는 개인정보를 직접 수집하거나 서버에 보관하지 않습니다. 회원가입, 외부 로그인, 결제, 광고, 위치, 연락처, 사진 접근 기능이 없습니다. 3절의 Google Firebase를 제외하면 개인정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다.
 
 ## 5. 처리 위탁
+
 | 받는 곳 | 하는 일 |
 |---|---|
 | Google LLC (Firebase Analytics, Firebase Crashlytics) | 앱 사용 통계 집계, 오류 보고 |
@@ -141,6 +142,7 @@ To fix and improve the app, we use Google Firebase Analytics (usage statistics) 
 We do not collect personal information ourselves or keep it on any server. The app has no accounts, third-party sign-in, payments, ads, or access to your location, contacts, or photos. Apart from Google Firebase in section 3, we do not share personal information with third parties or outsource its processing.
 
 ## 5. Service providers
+
 | Provider | Purpose |
 |---|---|
 | Google LLC (Firebase Analytics, Firebase Crashlytics) | Usage statistics and crash reports |
