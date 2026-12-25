@@ -32,6 +32,7 @@ on_site_search_exclude: true
 - [캔들다이얼 (CandleDial)](/apps/CandleDial/)
 - [하일릿 (Highlit)](/apps/Highlit/)
 - [체감한끗 (Feels Notch)](/apps/ChegamHankkeut/)
+- [수다판 (Sudapan)](/apps/Sudapan/)
 - [한눈엔 (YenGlance)](/apps/YenGlance/)
 
 ---
@@ -59,4 +60,5 @@ An independent developer that builds and publishes mobile apps.
 - [CandleDial](/apps/CandleDial/)
 - [Highlit](/apps/Highlit/)
 - [Feels Notch](/apps/ChegamHankkeut/)
+- [Sudapan](/apps/Sudapan/)
 - [YenGlance](/apps/YenGlance/)
