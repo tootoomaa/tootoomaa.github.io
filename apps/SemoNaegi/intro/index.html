@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>둘이한판 - 둘이서 하는 미니게임</title>
+<meta name="description" content="기기 하나로 둘이서 하는 미니게임 다섯 가지. 점 잇기부터 반응속도 대결까지. 가입 없이 무료.">
+<link rel="canonical" href="https://tootoomaa.github.io/apps/SemoNaegi/intro/">
+<link rel="icon" type="image/png" href="/apps/SemoNaegi/intro/icon.png">
+<link rel="apple-touch-icon" href="/apps/SemoNaegi/intro/icon.png">
+<meta name="theme-color" content="#FBF7EC">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="둘이한판">
+<meta property="og:title" content="둘이한판 - 둘이서 하는 미니게임">
+<meta property="og:description" content="기기 하나로 둘이서 딱 한 판. 미니게임 다섯 가지.">
+<meta property="og:url" content="https://tootoomaa.github.io/apps/SemoNaegi/intro/">
+<meta property="og:image" content="https://tootoomaa.github.io/apps/SemoNaegi/intro/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"둘이한판","operatingSystem":"iOS, Android","applicationCategory":"GameApplication","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<style>
+  :root { --paper:#FBF7EC; --board:#FFFDF6; --grid:#E9E1CC; --ink:#2B2A27; --sub:#6F6A5E; --line:#D9CFB6; --red:#D43D2F; --blue:#2463C6; }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; font-size:17px; line-height:1.6; word-break:keep-all; overflow-wrap:break-word; }
+  a { color:inherit; }
+  a:focus-visible { outline:3px solid var(--blue); outline-offset:3px; border-radius:4px; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+  .top { display:flex; align-items:center; justify-content:space-between; min-height:72px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:18px; text-decoration:none; }
+  .brand img { width:34px; height:34px; border-radius:8px; border:1px solid var(--line); }
+  .top nav a { display:inline-block; padding:10px 0; color:var(--sub); font-size:15px; }
+  h1,h2,h3 { font-weight:900; letter-spacing:-.03em; line-height:1.25; text-wrap:balance; margin:0; }
+  h1 { font-size:clamp(38px,6vw,60px); line-height:1.15; }
+  h2 { font-size:clamp(27px,3.6vw,36px); }
+  h3 { font-size:21px; }
+  p { margin:0; }
+  .hero { display:grid; grid-template-columns:1fr minmax(0,440px); gap:56px; align-items:center; padding-top:32px; padding-bottom:88px; }
+  .lead { margin:20px 0 28px; font-size:19px; color:var(--sub); max-width:27em; }
+  .store { display:inline-block; background:var(--ink); color:#fff; border-radius:14px; padding:13px 22px; font-weight:700; }
+  .free { margin-top:12px; font-size:15px; color:var(--sub); }
+  svg { display:block; width:100%; height:auto; }
+  .play svg, .pic svg { background:var(--board); border:1.5px solid var(--line); border-radius:8px; }
+  .grid { fill:none; stroke:var(--grid); stroke-width:.3; }
+  .l { fill:none; stroke-width:1.1; stroke-linecap:round; }
+  .l.p0 { stroke:var(--red); } .l.p1 { stroke:var(--blue); }
+  .t { fill-opacity:.55; } .t.p0 { fill:var(--red); } .t.p1 { fill:var(--blue); }
+  circle { fill:var(--ink); }
+  .choc { fill:#6B4226; } .bad { fill:var(--red); } .half0 { fill:var(--red); } .half1 { fill:var(--blue); } .tap { fill:#fff; }
+  .score { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px; }
+  .score div { display:flex; justify-content:space-between; align-items:center; border-radius:12px; border:2px solid; padding:5px 14px; font-weight:800; }
+  .score b { font-size:24px; font-weight:900; font-variant-numeric:tabular-nums; }
+  .score .r { color:#fff; background:var(--red); border-color:var(--red); } .score .b { color:var(--blue); }
+  section.band { border-top:1.5px solid var(--line); padding:76px 0; }
+  .steps { list-style:none; margin:36px 0 0; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  .steps h3, .games h3 { margin:16px 0 4px; }
+  .steps p, .games p { color:var(--sub); font-size:16px; }
+  .pic svg .l { stroke-width:1.8; }
+  .bet { height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; aspect-ratio:4/3; background:var(--board); border:1.5px solid var(--line); border-radius:8px; text-align:center; padding:12px; height:auto; }
+  .bet strong { font-size:28px; font-weight:900; color:var(--blue); letter-spacing:-.02em; }
+  .bet span { font-weight:700; color:var(--sub); }
+  .games { margin-top:36px; display:grid; gap:0; }
+  .game { display:grid; grid-template-columns:230px 1fr; gap:32px; align-items:center; padding:26px 0; border-top:1px dashed var(--line); }
+  .game:first-child { border-top:0; padding-top:0; }
+  .game h3 { margin-top:0; font-size:24px; }
+  .game p { max-width:36em; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:56px; }
+  .two p { margin-top:12px; color:var(--sub); }
+  footer { border-top:1.5px solid var(--line); padding:28px 0 48px; color:var(--sub); font-size:15px; }
+  footer nav a { display:inline-block; padding:8px 0; margin-right:20px; }
+  @media (max-width:820px) {
+    .hero { grid-template-columns:1fr; gap:40px; padding-top:20px; padding-bottom:64px; }
+    .play { max-width:440px; width:100%; margin:0 auto; }
+    .steps, .two { grid-template-columns:1fr; gap:36px; }
+    .steps li { max-width:440px; }
+    section.band { padding:56px 0; }
+  }
+  @media (max-width:560px) { .wrap { padding-left:20px; padding-right:20px; } .game { grid-template-columns:104px 1fr; gap:18px; align-items:start; } .game h3 { font-size:21px; } }
+  @media (prefers-reduced-motion:no-preference) {
+    .play .l { stroke-dasharray:1; animation:draw .35s ease-out calc(.3s + var(--i)*.13s) backwards; }
+    .play .t { animation:fill .3s ease-out calc(.6s + var(--i)*.13s) backwards; }
+    @keyframes draw { from { stroke-dashoffset:1; stroke-opacity:0; } }
+    @keyframes fill { from { fill-opacity:0; } }
+  }
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="/apps/SemoNaegi/intro/"><img src="/apps/SemoNaegi/intro/icon.png" alt="" width="34" height="34">둘이한판</a>
+  <nav><a href="/apps/SemoNaegi/">지원·문의</a></nav>
+</header>
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>심심할 때,<br>둘이서<br>딱 한 판</h1>
+      <p class="lead">기기 하나를 가운데 두고 둘이서 하는 미니게임 다섯 가지예요. 규칙은 쉽고, 한 판이면 승부가 나요.</p>
+      <span class="store">App Store · Google Play 출시 준비 중</span>
+      <p class="free">무료예요. 가입도 결제도 없어요.</p>
+    </div>
+    <div class="play">
+      <div class="score" aria-hidden="true"><div class="r">빨강<b>6</b></div><div class="b">파랑<b>9</b></div></div>
+      <svg class="board" viewBox="0 0 100 110" role="img" aria-label="점 18개를 이어 빨강이 6개, 파랑이 9개 삼각형을 만든 놀이판"><path class="grid" d="M10 0V110M20 0V110M30 0V110M40 0V110M50 0V110M60 0V110M70 0V110M80 0V110M90 0V110M0 10H100M0 20H100M0 30H100M0 40H100M0 50H100M0 60H100M0 70H100M0 80H100M0 90H100M0 100H100"/><polygon class="t p1" style="--i:3" points="9.7,65.9 43.3,46.5 28,59.2"/><polygon class="t p1" style="--i:5" points="28,59.2 9.1,86.7 9.7,65.9"/><polygon class="t p0" style="--i:6" points="9.1,86.7 43.3,46.5 28,59.2"/><polygon class="t p1" style="--i:9" points="9.1,86.7 60.6,36.3 43.3,46.5"/><polygon class="t p1" style="--i:13" points="29.8,30 60.6,36.3 43.3,46.5"/><polygon class="t p0" style="--i:14" points="33.3,10.9 60.6,36.3 29.8,30"/><polygon class="t p1" style="--i:15" points="29.8,30 9.7,65.9 43.3,46.5"/><polygon class="t p0" style="--i:16" points="33.3,10.9 9.7,65.9 29.8,30"/><polygon class="t p0" style="--i:18" points="61.3,89.6 27.3,98.9 41.2,83.3"/><polygon class="t p0" style="--i:20" points="60.6,14.2 33.3,10.9 60.6,36.3"/><polygon class="t p1" style="--i:21" points="81.8,17.2 60.6,36.3 60.6,14.2"/><polygon class="t p1" style="--i:23" points="79.9,101.2 27.3,98.9 61.3,89.6"/><polygon class="t p1" style="--i:25" points="9.1,86.7 41.2,83.3 27.3,98.9"/><polygon class="t p0" style="--i:26" points="41.2,83.3 60.6,36.3 9.1,86.7"/><polygon class="t p1" style="--i:27" points="61.3,89.6 60.6,36.3 41.2,83.3"/><path class="l p0" style="--i:0" pathLength="1" d="M28 59.2L9.7 65.9"/><path class="l p1" style="--i:1" pathLength="1" d="M71.7 63.6L86.2 76.3"/><path class="l p0" style="--i:2" pathLength="1" d="M28 59.2L43.3 46.5"/><path class="l p1" style="--i:3" pathLength="1" d="M9.7 65.9L43.3 46.5"/><path class="l p0" style="--i:4" pathLength="1" d="M9.1 86.7L9.7 65.9"/><path class="l p1" style="--i:5" pathLength="1" d="M28 59.2L9.1 86.7"/><path class="l p0" style="--i:6" pathLength="1" d="M9.1 86.7L43.3 46.5"/><path class="l p1" style="--i:7" pathLength="1" d="M29.8 30L33.3 10.9"/><path class="l p0" style="--i:8" pathLength="1" d="M60.6 36.3L43.3 46.5"/><path class="l p1" style="--i:9" pathLength="1" d="M9.1 86.7L60.6 36.3"/><path class="l p0" style="--i:10" pathLength="1" d="M60.6 14.2L81.8 17.2"/><path class="l p1" style="--i:11" pathLength="1" d="M41.2 83.3L27.3 98.9"/><path class="l p0" style="--i:12" pathLength="1" d="M29.8 30L43.3 46.5"/><path class="l p1" style="--i:13" pathLength="1" d="M29.8 30L60.6 36.3"/><path class="l p0" style="--i:14" pathLength="1" d="M33.3 10.9L60.6 36.3"/><path class="l p1" style="--i:15" pathLength="1" d="M29.8 30L9.7 65.9"/><path class="l p0" style="--i:16" pathLength="1" d="M33.3 10.9L9.7 65.9"/><path class="l p1" style="--i:17" pathLength="1" d="M61.3 89.6L41.2 83.3"/><path class="l p0" style="--i:18" pathLength="1" d="M61.3 89.6L27.3 98.9"/><path class="l p1" style="--i:19" pathLength="1" d="M60.6 14.2L60.6 36.3"/><path class="l p0" style="--i:20" pathLength="1" d="M60.6 14.2L33.3 10.9"/><path class="l p1" style="--i:21" pathLength="1" d="M81.8 17.2L60.6 36.3"/><path class="l p0" style="--i:22" pathLength="1" d="M61.3 89.6L79.9 101.2"/><path class="l p1" style="--i:23" pathLength="1" d="M79.9 101.2L27.3 98.9"/><path class="l p0" style="--i:24" pathLength="1" d="M9.1 86.7L27.3 98.9"/><path class="l p1" style="--i:25" pathLength="1" d="M9.1 86.7L41.2 83.3"/><path class="l p0" style="--i:26" pathLength="1" d="M41.2 83.3L60.6 36.3"/><path class="l p1" style="--i:27" pathLength="1" d="M61.3 89.6L60.6 36.3"/><circle cx="28" cy="59.2" r="1.9"/><circle cx="60.6" cy="14.2" r="1.9"/><circle cx="9.1" cy="86.7" r="1.9"/><circle cx="29.8" cy="30" r="1.9"/><circle cx="91.6" cy="52.2" r="1.9"/><circle cx="61.3" cy="89.6" r="1.9"/><circle cx="71.7" cy="63.6" r="1.9"/><circle cx="33.3" cy="10.9" r="1.9"/><circle cx="41.2" cy="83.3" r="1.9"/><circle cx="81.8" cy="17.2" r="1.9"/><circle cx="60.6" cy="36.3" r="1.9"/><circle cx="79.9" cy="101.2" r="1.9"/><circle cx="9.7" cy="65.9" r="1.9"/><circle cx="9.9" cy="13.7" r="1.9"/><circle cx="43.3" cy="46.5" r="1.9"/><circle cx="8.6" cy="39.5" r="1.9"/><circle cx="27.3" cy="98.9" r="1.9"/><circle cx="86.2" cy="76.3" r="1.9"/></svg>
+    </div>
+  </section>
+
+  <!-- 게임 목록: 앱의 활동 선택 화면과 이름·규칙이 같아야 한다 -->
+  <section class="band"><div class="wrap">
+    <h2>오늘은 어떤 걸로 할까요?</h2>
+    <div class="games">
+      <div class="game"><svg class="board" viewBox="0 0 100 84" role="img" aria-label="빨강과 파랑 삼각형이 섞인 세모내기 판"><polygon class="t p0" points="14,30 44,10 38,48"/><polygon class="t p1" points="44,10 38,48 72,30"/><polygon class="t p1" points="38,48 72,30 56,74"/><polygon class="t p0" points="38,48 56,74 20,68"/><path class="l p0" pathLength="1" d="M14 30L44 10"/><path class="l p1" pathLength="1" d="M44 10L38 48"/><path class="l p0" pathLength="1" d="M14 30L38 48"/><path class="l p1" pathLength="1" d="M38 48L72 30"/><path class="l p1" pathLength="1" d="M44 10L72 30"/><path class="l p0" pathLength="1" d="M72 30L56 74"/><path class="l p1" pathLength="1" d="M38 48L56 74"/><path class="l p0" pathLength="1" d="M38 48L20 68"/><path class="l p0" pathLength="1" d="M56 74L20 68"/><circle cx="14" cy="30" r="3"/><circle cx="44" cy="10" r="3"/><circle cx="38" cy="48" r="3"/><circle cx="72" cy="30" r="3"/><circle cx="86" cy="64" r="3"/><circle cx="56" cy="74" r="3"/><circle cx="20" cy="68" r="3"/></svg><div><h3>세모내기</h3><p>종이에 점 찍고 하던 그 게임이에요. 흩어진 점을 이어 삼각형을 더 많이 만들면 이겨요. 점은 20개, 32개, 48개 중에 고르고, 배치는 판마다 달라요.</p></div></div>
+      <div class="game"><svg class="board" viewBox="0 0 100 84" role="img" aria-label="점 여섯 개를 잇다가 빨강 선만으로 삼각형이 생긴 모습"><polygon class="t p0" points="50,6 81.2,60 50,78"/><path class="l p0" pathLength="1" d="M50 6L50 78"/><path class="l p1" pathLength="1" d="M81.2 24L18.8 60"/><path class="l p0" pathLength="1" d="M50 6L81.2 60"/><path class="l p1" pathLength="1" d="M81.2 60L18.8 24"/><path class="l p0" pathLength="1" d="M81.2 60L50 78"/><circle cx="50" cy="6" r="3"/><circle cx="81.2" cy="24" r="3"/><circle cx="81.2" cy="60" r="3"/><circle cx="50" cy="78" r="3"/><circle cx="18.8" cy="60" r="3"/><circle cx="18.8" cy="24" r="3"/></svg><div><h3>세모 피하기</h3><p>이번엔 반대예요. 점 여섯 개를 잇다가 내 색 선만으로 삼각형을 먼저 만든 사람이 져요. 무승부가 없어요.</p></div></div>
+      <div class="game"><svg class="board" viewBox="0 0 100 84" role="img" aria-label="네모 두 개가 완성된 네모내기 판"><polygon class="t p1" points="20,12 40,12 40,32 20,32"/><polygon class="t p0" points="40,32 60,32 60,52 40,52"/><path class="l p0" pathLength="1" d="M20 12L40 12"/><path class="l p1" pathLength="1" d="M40 12L40 32"/><path class="l p0" pathLength="1" d="M20 32L40 32"/><path class="l p1" pathLength="1" d="M20 12L20 32"/><path class="l p0" pathLength="1" d="M40 32L60 32"/><path class="l p1" pathLength="1" d="M40 52L60 52"/><path class="l p0" pathLength="1" d="M40 32L40 52"/><path class="l p0" pathLength="1" d="M60 32L60 52"/><path class="l p1" pathLength="1" d="M80 52L80 72"/><path class="l p1" pathLength="1" d="M20 72L40 72"/><circle cx="20" cy="12" r="3"/><circle cx="40" cy="12" r="3"/><circle cx="60" cy="12" r="3"/><circle cx="80" cy="12" r="3"/><circle cx="20" cy="32" r="3"/><circle cx="40" cy="32" r="3"/><circle cx="60" cy="32" r="3"/><circle cx="80" cy="32" r="3"/><circle cx="20" cy="52" r="3"/><circle cx="40" cy="52" r="3"/><circle cx="60" cy="52" r="3"/><circle cx="80" cy="52" r="3"/><circle cx="20" cy="72" r="3"/><circle cx="40" cy="72" r="3"/><circle cx="60" cy="72" r="3"/><circle cx="80" cy="72" r="3"/></svg><div><h3>네모내기</h3><p>나란히 놓인 점을 이어 네모를 더 많이 완성하면 이겨요. 완성해도 차례는 상대에게 넘어가요.</p></div></div>
+      <div class="game"><svg viewBox="0 0 100 84" role="img" aria-label="오른쪽 아래를 떼어 먹은 초콜릿 판. 왼쪽 위 빨간 칸이 독이다"><rect class="choc" x="34" y="6" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="46" y="6" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="58" y="6" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="70" y="6" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="22" y="18" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="34" y="18" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="46" y="18" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="58" y="18" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="70" y="18" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="22" y="30" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="34" y="30" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="46" y="30" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="58" y="30" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="70" y="30" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="22" y="42" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="34" y="42" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="46" y="42" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="22" y="54" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="34" y="54" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="46" y="54" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="22" y="66" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="34" y="66" width="10.5" height="10.5" rx="1.6"/><rect class="choc" x="46" y="66" width="10.5" height="10.5" rx="1.6"/><rect class="bad" x="22" y="6" width="10.5" height="10.5" rx="1.6"/></svg><div><h3>초콜릿 먹기</h3><p>한 칸을 고르면 그 칸과 오른쪽, 아래가 모두 사라져요. 왼쪽 위 독 칸을 먹게 되는 사람이 져요.</p></div></div>
+      <div class="game"><svg viewBox="0 0 100 84" role="img" aria-label="빨강과 파랑이 마주 보는 반응속도 대결 화면"><path class="half0" d="M26 6H74A6 6 0 0 1 80 12V41H20V12A6 6 0 0 1 26 6Z"/><path class="half1" d="M20 43H80V72A6 6 0 0 1 74 78H26A6 6 0 0 1 20 72Z"/><circle class="tap" cx="50" cy="60" r="8"/></svg><div><h3>반응속도 대결</h3><p>신호가 뜨면 자기 쪽을 먼저 누른 사람이 1점이에요. 신호 전에 누르면 상대가 1점을 얻고, 3점을 먼저 얻으면 이겨요.</p></div></div>
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2>세모내기는 이렇게 해요</h2>
+    <ol class="steps">
+      <li class="pic"><svg class="board" viewBox="0 0 100 75" role="img" aria-label="점 두 개를 이은 선"><path class="grid" d="M10 0V75M20 0V75M30 0V75M40 0V75M50 0V75M60 0V75M70 0V75M80 0V75M90 0V75M0 10H100M0 20H100M0 30H100M0 40H100M0 50H100M0 60H100M0 70H100"/><path class="l p0" pathLength="1" d="M18 40L52 14"/><circle cx="18" cy="40" r="2.6"/><circle cx="52" cy="14" r="2.6"/><circle cx="74" cy="50" r="2.6"/><circle cx="36" cy="62" r="2.6"/><circle cx="88" cy="20" r="2.6"/></svg><h3>점 두 개를 이어요</h3><p>점에서 점까지 손가락으로 끌면 선이 그어져요. 다른 선과 겹칠 수는 없어요.</p></li>
+      <li class="pic"><svg class="board" viewBox="0 0 100 75" role="img" aria-label="빨강이 마지막 선을 그어 삼각형을 완성한 모습"><path class="grid" d="M10 0V75M20 0V75M30 0V75M40 0V75M50 0V75M60 0V75M70 0V75M80 0V75M90 0V75M0 10H100M0 20H100M0 30H100M0 40H100M0 50H100M0 60H100M0 70H100"/><polygon class="t p0" points="18,40 52,14 36,62"/><path class="l p0" pathLength="1" d="M18 40L52 14"/><path class="l p1" pathLength="1" d="M52 14L36 62"/><path class="l p0" pathLength="1" d="M18 40L36 62"/><circle cx="18" cy="40" r="2.6"/><circle cx="52" cy="14" r="2.6"/><circle cx="74" cy="50" r="2.6"/><circle cx="36" cy="62" r="2.6"/><circle cx="88" cy="20" r="2.6"/></svg><h3>삼각형을 완성하면 1점</h3><p>선 하나로 두 개를 완성하면 2점이에요. 완성해도 차례는 상대에게 넘어가요.</p></li>
+      <li><div class="bet"><strong>파랑 승리!</strong><span>빨강 6 · 파랑 9</span></div><h3>많이 만든 사람이 이겨요</h3><p>더 그을 선이 없으면 끝나요. 점수가 같으면 비겨요.</p></li>
+    </ol>
+  </div></section>
+
+  <section class="band"><div class="wrap two">
+    <div><h3>게임하는 동안엔 광고가 없어요</h3><p>광고는 게임을 고르는 화면과 승자를 보여 주는 화면에만 나와요.</p></div>
+    <div><h3>적은 이름은 남지 않아요</h3><p>이름은 화면에 보여 주는 데만 쓰고, 앱을 완전히 닫으면 사라져요.</p></div>
+  </div></section>
+</main>
+<footer><div class="wrap">
+  <nav><a href="/apps/SemoNaegi/">지원·문의</a><a href="/apps/SemoNaegi/privacy/">개인정보 처리방침</a></nav>
+  <p>문의 <a href="mailto:tootoomaa@gmail.com">tootoomaa@gmail.com</a> · © 2026 Kwangsoo Kim</p>
+</div></footer>
+</body>
+</html>

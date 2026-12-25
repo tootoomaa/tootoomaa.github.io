@@ -1,0 +1,143 @@
+---
+# SemoNaegi 앱 개인정보 처리방침 (스토어 등록용 공개 URL: https://tootoomaa.github.io/apps/SemoNaegi/privacy/)
+# 앱 활동 선택 화면 링크: app-rn/src/screens/ActivityScreen.tsx 의 PRIVACY_URL 과 같은 주소.
+# 원본: SemoNaegi 저장소의 docs/privacy-policy.md. 내용을 고칠 때는 원본을 먼저 고치고 이 파일 본문에 그대로 복사한다.
+layout: app-doc
+title: "둘이한판(Durihanpan) 개인정보 처리방침 (Privacy Policy)"
+lng_pair: id_apps_semonaegi_privacy
+meta_description: "둘이한판 앱의 개인정보 처리방침입니다. Durihanpan privacy policy."
+on_site_search_exclude: true
+---
+
+# 둘이한판(Durihanpan) 개인정보 처리방침 (Privacy Policy)
+
+- 시행일: 2026년 12월 24일
+- 적용 앱: 둘이한판(Durihanpan) (iOS App Store / Google Play)
+- 운영자: Kwangsoo Kim (개인 개발자)
+- 문의: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
+- 한국어 → English 순서로 같은 내용을 실었습니다. ([English](#english))
+
+---
+
+# 한국어
+
+## 1. 운영자가 직접 수집하는 정보
+
+없습니다. 둘이한판은 회원가입, 결제, 사용 통계, 오류 보고 기능이 없고, 운영자의 서버도 없습니다. 다만 앱에 들어 있는 Google AdMob이 광고를 보여 주기 위해 일부 정보를 수집하며, 그 내용은 3절에 적었습니다.
+
+## 2. 게임에 적은 이름
+
+게임을 시작할 때 적은 이름은 앱이 켜져 있는 동안 화면에 보여 주는 데만 쓰입니다. 기기에 저장하지 않으며, 앱을 완전히 닫으면 사라집니다. 광고에 쓰거나 Google에 보내지 않습니다. 기기에 저장하는 값은 처음 안내를 봤는지 하나뿐이며, 앱을 삭제하면 지워집니다.
+
+## 3. 광고 (Google AdMob)
+
+게임을 고르는 화면 아래쪽과, 한 판이 끝나고 이긴 사람을 보여 주는 화면 가운데에 Google AdMob 광고가 나옵니다. 게임을 하는 동안에는 광고가 없습니다.
+
+광고를 보여 주고 측정하기 위해 Google AdMob이 다음 정보를 자동으로 수집합니다. 수집은 게임을 고르는 화면이 열릴 때 시작됩니다.
+
+- IP 주소와 이를 바탕으로 추정한 대략적 위치
+- 기기 또는 앱을 구분하는 식별자 (Android에서는 광고 ID 포함)
+- 본 광고, 광고를 누른 기록 같은 광고 정보와 앱 이용 정보
+- 앱 실행 시간 같은 성능 정보와 오류 정보
+
+둘이한판은 이용자의 관심사에 맞춘 광고가 아닌 비맞춤 광고만 요청하고, 광고 등급은 전체 이용가로 제한합니다.
+
+iPhone과 iPad에서는 광고를 처음 불러오기 전에 추적을 허용할지 묻는 창이 한 번 나옵니다. 허용하면 Google AdMob이 기기의 광고 식별자(IDFA)를 광고 제공과 측정에 사용할 수 있으며, 이 정보가 다른 회사의 앱과 웹사이트에서 얻은 정보와 연결될 수 있습니다. 허용하지 않으면 광고 식별자를 사용하지 않고, 모든 게임을 똑같이 할 수 있습니다. 선택은 기기의 설정 > 개인정보 보호 및 보안 > 추적에서 언제든 바꿀 수 있습니다.
+
+수집된 정보는 Google의 서버(미국 등 해외 포함)에서 처리됩니다. Google의 정보 처리 방식은 <https://policies.google.com/technologies/partner-sites> 에서 볼 수 있습니다.
+
+## 4. 기기 권한
+
+iPhone과 iPad에서 3절의 추적 허용 여부만 묻습니다. 카메라, 마이크, 위치, 연락처, 알림 권한은 요청하지 않습니다.
+
+## 5. 이메일 문의
+
+이메일로 문의하시면 보내신 주소와 내용은 답변하는 데만 사용합니다. 지우기를 원하시면 같은 주소로 알려 주세요.
+
+## 6. 보관과 삭제
+
+운영자는 앱에서 얻은 개인정보를 보관하지 않습니다. Google AdMob이 수집한 정보의 보관과 삭제는 Google의 정책을 따릅니다. 그 밖에 운영자가 개인정보를 제3자에게 제공하거나 처리를 위탁하는 일은 없습니다.
+
+## 7. 이용자의 권리
+
+개인정보의 열람, 정정, 삭제에 관해 궁금한 점은 아래 문의처로 연락해 주세요. 운영자가 보관하는 정보는 이메일 문의 내용뿐입니다.
+
+## 8. 아동
+
+둘이한판은 만 14세 미만 아동을 대상으로 만든 앱이 아니며, 운영자는 아동의 개인정보를 직접 수집하지 않습니다.
+
+## 9. 개인정보 보호책임자와 문의
+
+- 개인정보 보호책임자: Kwangsoo Kim
+- 이메일: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
+
+개인정보 침해에 관한 신고나 상담은 아래 기관에 할 수 있습니다.
+
+- 개인정보침해신고센터(한국인터넷진흥원): 국번 없이 118, privacy.kisa.or.kr
+- 개인정보분쟁조정위원회: 1833-6972, www.kopico.go.kr
+
+## 10. 변경
+
+이 방침이 바뀌면 이 페이지에 게시하고 시행일을 갱신합니다.
+
+---
+
+# English
+
+- Effective date: December 24, 2026
+- Applies to: Durihanpan (iOS App Store / Google Play)
+- Operator: Kwangsoo Kim (individual developer)
+
+## 1. Information we collect ourselves
+
+None. Durihanpan has no accounts, purchases, usage analytics, or crash reporting, and we run no server. Google AdMob, which is included in the app, collects some information to show ads. Section 3 explains this.
+
+## 2. Names you type
+
+Names you enter are only shown on screen while the app is running. They are not saved, and they disappear when you fully close the app. They are not used for ads or sent to Google. The only value stored on your device is whether you have seen the introduction. It is removed when you delete the app.
+
+## 3. Ads (Google AdMob)
+
+Google AdMob ads appear at the bottom of the screen where you choose a game and in the middle of the screen that shows the winner after a game ends. There are no ads while you play.
+
+To serve and measure ads, Google AdMob automatically collects the following, starting when the game selection screen opens:
+
+- IP address and the approximate location estimated from it
+- Identifiers for your device or app (including the advertising ID on Android)
+- Ad information, such as ads you have seen or tapped, and app interactions
+- Performance information, such as app launch time, and crash information
+
+Durihanpan requests only non-personalized ads, which are not based on your interests, and limits ads to those suitable for general audiences.
+
+On iPhone and iPad, the app asks once for permission to track before it loads the first ad. If you allow it, Google AdMob may use your device's advertising identifier (IDFA) to serve and measure ads, and this information may be linked with information from other companies' apps and websites. If you do not allow it, the advertising identifier is not used and every game works the same. You can change your choice at any time in Settings > Privacy & Security > Tracking.
+
+This information is processed on Google's servers, including in the United States and other countries. See how Google uses it at <https://policies.google.com/technologies/partner-sites>.
+
+## 4. Permissions
+
+On iPhone and iPad, the app asks only for the tracking permission described in Section 3. It does not ask for access to the camera, microphone, location, contacts, or notifications.
+
+## 5. Email
+
+If you email us, we use your address and message only to reply. Write to the same address if you want them deleted.
+
+## 6. Retention and deletion
+
+We do not keep personal information from the app. Information collected by Google AdMob is retained and deleted under Google's policies. Otherwise, we do not share personal information with third parties or outsource its processing.
+
+## 7. Your rights
+
+Contact us with any question about accessing, correcting, or deleting personal information. The only information we hold is email you send us.
+
+## 8. Children
+
+Durihanpan is not directed to children under 14, and we do not collect children's personal information ourselves.
+
+## 9. Privacy officer and contact
+
+- Privacy officer: Kwangsoo Kim
+- Email: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
+
+## 10. Changes
+
+If this policy changes, we will post it on this page and update the effective date.
