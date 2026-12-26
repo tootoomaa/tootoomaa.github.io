@@ -11,7 +11,7 @@ on_site_search_exclude: true
 
 # 둘이한판(Duri VS) 개인정보 처리방침 (Privacy Policy)
 
-- 시행일: 2026년 12월 24일
+- 적용 시점: 사용 통계 기능이 포함된 버전 출시일부터
 - 적용 앱: 둘이한판(Duri VS) (iOS App Store / Google Play)
 - 운영자: Kwangsoo Kim (개인 개발자)
 - 문의: [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
@@ -21,13 +21,15 @@ on_site_search_exclude: true
 
 # 한국어
 
-## 1. 운영자가 직접 수집하는 정보
+## 1. 선택 사항인 사용 통계
 
-없습니다. 둘이한판은 회원가입, 결제, 사용 통계, 오류 보고 기능이 없고, 운영자의 서버도 없습니다. 다만 앱에 들어 있는 Google AdMob이 광고를 보여 주기 위해 일부 정보를 수집하며, 그 내용은 3절에 적었습니다.
+게임을 고르는 화면에서 통계 공유를 켜면 Google Analytics for Firebase가 게임 선택과 진행을 개선하기 위한 통계를 수집합니다. 기본값은 꺼짐이며 같은 화면에서 언제든 끌 수 있습니다. 광고 동의와 별개이며 모든 게임은 동의 없이도 이용할 수 있습니다.
+
+게임 종류, 기기 분류, 시작·완료·중도 종료·다시하기 여부를 보냅니다. Google은 앱 인스턴스 식별자, 기기 모델, 운영체제, 앱 버전, 대략적인 지역, 세션과 이용 시간 등의 정보도 처리할 수 있습니다. 게임에 입력한 이름과 점수는 보내지 않습니다. 광고는 3절에서 설명합니다.
 
 ## 2. 게임에 적은 이름
 
-게임을 시작할 때 적은 이름은 앱이 켜져 있는 동안 화면에 보여 주는 데만 쓰입니다. 기기에 저장하지 않으며, 앱을 완전히 닫으면 사라집니다. 광고에 쓰거나 Google에 보내지 않습니다. 기기에 저장하는 값은 처음 안내를 봤는지 하나뿐이며, 앱을 삭제하면 지워집니다.
+게임을 시작할 때 적은 이름은 앱이 켜져 있는 동안 화면에 보여 주는 데만 쓰입니다. 기기에 저장하지 않으며, 앱을 완전히 닫으면 사라집니다. 광고에 쓰거나 Google에 보내지 않습니다. 앱은 처음 안내를 봤는지와 통계 공유 설정을 기기에 저장합니다.
 
 ## 3. 광고 (Google AdMob)
 
@@ -58,15 +60,15 @@ iPhone과 iPad에서 3절의 추적 허용 여부만 묻습니다. 카메라, �
 
 ## 6. 보관과 삭제
 
-운영자는 앱에서 얻은 개인정보를 보관하지 않습니다. Google AdMob이 수집한 정보의 보관과 삭제는 Google의 정책을 따릅니다. 그 밖에 운영자가 개인정보를 제3자에게 제공하거나 처리를 위탁하는 일은 없습니다.
+통계 및 광고 정보는 미국 등 해외의 Google 서버에서 처리될 수 있습니다. 통계는 Google Analytics 속성의 보관 설정에 따라, 광고 정보는 Google 정책에 따라 보관·삭제됩니다. 통계 공유를 끄면 이후 수집이 중단되며 이미 보낸 정보가 즉시 삭제되지는 않습니다.
 
 ## 7. 이용자의 권리
 
-개인정보의 열람, 정정, 삭제에 관해 궁금한 점은 아래 문의처로 연락해 주세요. 운영자가 보관하는 정보는 이메일 문의 내용뿐입니다.
+개인정보의 열람, 정정, 삭제에 관해 궁금한 점은 아래 문의처로 연락해 주세요.
 
 유럽 경제 지역, 영국, 스위스에 사는 이용자는 다음 권리가 있습니다.
 
-- 처리 근거: 광고를 위해 기기에 정보를 저장하거나 읽는 일은 이용자의 동의, 이메일 답변은 문의에 답할 정당한 이익에 근거합니다. 광고 동의 화면에서 고른 광고 회사는 화면에 표시된 근거에 따라 처리합니다.
+- 처리 근거: 선택적 사용 통계 수집과 광고를 위해 기기에 정보를 저장하거나 읽는 일은 이용자의 동의, 이메일 답변은 문의에 답할 정당한 이익에 근거합니다. 광고 동의 화면에서 고른 광고 회사는 화면에 표시된 근거에 따라 처리합니다.
 - 개인정보의 열람, 정정, 삭제, 처리 제한, 이동을 요구하고 처리에 반대할 수 있습니다. 동의는 언제든 철회할 수 있으며, 철회 전에 한 처리에는 영향이 없습니다.
 - 사는 곳, 일하는 곳, 또는 침해가 일어난 곳의 개인정보 감독기관에 불만을 제기할 수 있습니다.
 - Google은 유럽 밖으로 정보를 옮길 때 적정성 결정이나 표준 계약 조항을 따른다고 밝히고 있습니다. <https://policies.google.com/privacy/frameworks>
@@ -93,17 +95,19 @@ iPhone과 iPad에서 3절의 추적 허용 여부만 묻습니다. 카메라, �
 
 # English
 
-- Effective date: December 24, 2026
+- Effective from the release of the version with optional analytics
 - Applies to: Duri VS (iOS App Store / Google Play)
 - Operator: Kwangsoo Kim (individual developer)
 
-## 1. Information we collect ourselves
+## 1. Optional usage analytics
 
-None. Duri VS has no accounts, purchases, usage analytics, or crash reporting, and we run no server. Google AdMob, which is included in the app, collects some information to show ads. Section 3 explains this.
+If you turn on sharing on the game selection screen, Google Analytics for Firebase collects usage statistics to help us improve game selection and play. Sharing is off by default. You can turn it off at any time on the same screen. This choice is independent of ad consent. All games work with sharing off.
+
+We send the game type, device category and events for starts, completions, early exits and rematches. Google may also process an app instance identifier, device model, operating system, app version, approximate region, sessions and time spent in the app. We do not send player names or scores. Section 3 covers ads.
 
 ## 2. Names you type
 
-Names you enter are only shown on screen while the app is running. They are not saved, and they disappear when you fully close the app. They are not used for ads or sent to Google. The only value stored on your device is whether you have seen the introduction. It is removed when you delete the app.
+Names you enter are only shown on screen while the app is running. They are not saved, and they disappear when you fully close the app. They are not used for ads or sent to Google. The app saves your introduction status and analytics preference on the device.
 
 ## 3. Ads (Google AdMob)
 
@@ -134,15 +138,15 @@ If you email us, we use your address and message only to reply. Write to the sam
 
 ## 6. Retention and deletion
 
-We do not keep personal information from the app. Information collected by Google AdMob is retained and deleted under Google's policies. Otherwise, we do not share personal information with third parties or outsource its processing.
+Google may process analytics and ad data on servers abroad, including in the US. Analytics retention depends on the property settings. Google policies govern retention of ad data. Turning off sharing stops future analytics collection and does not immediately erase previously sent data.
 
 ## 7. Your rights
 
-Contact us with any question about accessing, correcting, or deleting personal information. The only information we hold is email you send us.
+Contact us with any question about accessing, correcting, or deleting personal information.
 
 If you live in the EEA, the United Kingdom, or Switzerland:
 
-- Legal bases: we rely on your consent to store or read information on your device for ads, and on our legitimate interest in answering you when you email us. The ad companies listed in the consent message process information on the legal bases shown there.
+- Legal bases: we rely on your consent for optional analytics and to store or read information on your device for ads, and on our legitimate interest in answering you when you email us. The ad companies listed in the consent message process information on the legal bases shown there.
 - You may request access, correction, deletion, restriction, or portability of your personal information, and you may object to its processing. You may withdraw consent at any time. This does not affect processing that took place before you withdrew it.
 - You may complain to the data protection authority where you live or work, or where you believe an infringement took place.
 - Google states that it relies on adequacy decisions or standard contractual clauses when it transfers information outside Europe. See <https://policies.google.com/privacy/frameworks>.
