@@ -1,0 +1,69 @@
+---
+layout: app-doc
+title: "온기(Ongi) 개인정보 처리방침 (Privacy Policy)"
+lng_pair: id_apps_ongi_privacy
+on_site_search_exclude: true
+---
+# 온기(Ongi) 개인정보 처리방침 · Privacy Policy
+
+Kwangsoo Kim · [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com) · [English](#english)
+
+최종 수정일 2026년 12월 29일
+
+## 건강 앱에서 읽는 정보
+
+온기는 회원가입 없이 사용할 수 있습니다. 건강 앱 연결을 선택하고 읽기를 허용하면 Apple HealthKit에서 온기를 처음 실행한 뒤 시작한 운동을 읽습니다. 운동 종류, 시작·종료 시각, 실제 운동 시간, 거리(있는 경우)를 이용해 기록을 표시하고 불꽃의 성장을 계산합니다. 같은 운동을 두 번 세지 않도록 운동 식별자를 사용합니다. 건강 앱에 기록을 쓰거나 수정하지 않습니다.
+
+## 보관과 삭제
+
+운동 기록, 첫 실행 및 동기화 시각, 누적 운동 시간과 성장에 사용한 최고 누적 시간은 기기 안에서만 처리합니다. 온기가 저장한 운동 자료는 백업에서 제외하며 운영자나 제3자에게 전송하지 않습니다. 광고, 마케팅, 이용 분석이나 오류 보고에도 사용하지 않습니다.
+
+건강 앱에서 프로필 사진을 누르고 개인정보 보호 아래의 앱 목록에서 온기를 선택해 읽기 권한을 변경할 수 있습니다. 권한을 끄면 이후 접근이 중단됩니다. 이미 저장한 자료와 성장 기록까지 지우려면 기기에서 온기 앱을 삭제하세요. 건강 앱의 원본은 그대로 남습니다.
+
+## 선택적 이용 분석과 오류 보고
+
+Google Firebase Analytics와 Crashlytics의 자동 수집은 기본적으로 꺼져 있습니다. 각 항목에 동의한 경우에만 다음 정보를 Google에 전송할 수 있습니다.
+
+- 이용 분석은 기능 개선을 위해 연결·새로고침 버튼 사용, 불꽃과의 상호작용, 메뉴 선택 및 앱 인스턴스 식별자와 기기 정보를 처리합니다.
+- 오류 보고는 장애 조사를 위해 오류 단계와 코드, 충돌 시 호출 기록, 설치 식별자와 앱·기기 정보를 처리합니다.
+
+운동 유무, 운동 식별자, 시각과 운동량은 보내지 않습니다. 전송된 진단 정보의 처리와 보관에 관한 자세한 내용은 [Firebase 개인정보 보호 안내](https://firebase.google.com/support/privacy?hl=ko)를 참고하세요.
+
+## 문의 및 변경 안내
+
+개인정보 열람·정정·삭제, 처리 정지나 동의 철회 요청은 위 이메일로 보내 주세요. 기기에만 있는 운동 기록은 운영자가 열람하거나 대신 삭제할 수 없습니다. 문의에 포함된 이메일 주소와 내용은 답변에만 사용하고 문의 처리가 끝나면 삭제합니다. 건강 기록은 첨부하지 마세요. 방침이 변경되면 이 페이지에 변경 내용과 날짜를 안내합니다.
+
+[온기 소개](/apps/Ongi/intro/)
+
+---
+
+## English
+
+**Ongi Privacy Policy** · Last updated December 29, 2026
+
+Developer: Kwangsoo Kim · [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
+
+### Apple Health
+
+No account is required. If you connect Apple Health and grant read access, Ongi uses HealthKit to read workouts that started after you first opened Ongi. It uses workout type, start and end times, active duration and available distance to show your history and calculate growth. Workout IDs prevent double counting. Ongi does not write to Apple Health.
+
+### Storage and deletion
+
+Workout data, first launch and sync times, total active time and the highest total used for growth stay on your device. Ongi excludes its workout files from backups. It never sends health data to the developer or third parties or uses it for advertising, marketing, analytics or crash reporting.
+
+To stop future access, tap your profile picture in Health and choose Ongi in the apps list under Privacy. Turn off read access. To remove existing local copies and growth history, delete Ongi from your device. Your original workouts remain in Apple Health.
+
+### Optional analytics and crash reports
+
+Automatic collection is off by default. Only with your separate consent for each service may Ongi send the following information to Google.
+
+- Firebase Analytics uses connect and refresh actions, flame interactions, menu selections, an app instance ID and device information to help improve features.
+- Firebase Crashlytics uses error stages and codes, crash stack traces, installation IDs and app and device information to investigate failures.
+
+These reports exclude workout availability, IDs, times and measurements. See [Firebase privacy and security](https://firebase.google.com/support/privacy) for processing and retention details.
+
+### Requests and updates
+
+Email the developer to request access, correction, deletion, restriction or withdrawal of consent. The developer cannot access or erase workouts stored on your device. We use your email address and message only to respond and delete them once the inquiry is resolved. Please omit health records. Changes and revision dates will appear here.
+
+[About Ongi](/apps/Ongi/intro/en/)
