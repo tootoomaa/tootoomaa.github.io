@@ -33,7 +33,7 @@ Google Firebase Analytics와 Crashlytics의 자동 수집은 기본적으로 꺼
 
 개인정보 열람·정정·삭제, 처리 정지나 동의 철회 요청은 위 이메일로 보내 주세요. 기기에만 있는 운동 기록은 운영자가 열람하거나 대신 삭제할 수 없습니다. 문의에 포함된 이메일 주소와 내용은 답변에만 사용하고 문의 처리가 끝나면 삭제합니다. 건강 기록은 첨부하지 마세요. 방침이 변경되면 이 페이지에 변경 내용과 날짜를 안내합니다.
 
-[온기 소개](/apps/Ongi/intro/)
+[온기 지원](/apps/Ongi/) · [온기 소개](/apps/Ongi/intro/)
 
 ---
 
@@ -66,4 +66,4 @@ These reports exclude workout availability, IDs, times and measurements. See [Fi
 
 Email the developer to request access, correction, deletion, restriction or withdrawal of consent. The developer cannot access or erase workouts stored on your device. We use your email address and message only to respond and delete them once the inquiry is resolved. Please omit health records. Changes and revision dates will appear here.
 
-[About Ongi](/apps/Ongi/intro/en/)
+[Ongi support](/apps/Ongi/#english) · [About Ongi](/apps/Ongi/intro/en/)
