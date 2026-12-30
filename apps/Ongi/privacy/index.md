@@ -16,7 +16,9 @@ Kwangsoo Kim · [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com) · [English](#
 
 ## 보관과 삭제
 
-운동 기록, 첫 실행 및 동기화 시각, 누적 운동 시간과 성장에 사용한 최고 누적 시간은 기기 안에서만 처리합니다. 온기가 저장한 운동 자료는 백업에서 제외하며 운영자나 제3자에게 전송하지 않습니다. 광고, 마케팅, 이용 분석이나 오류 보고에도 사용하지 않습니다.
+운동 기록, 첫 실행 및 동기화 시각, 누적 운동 시간과 성장에 사용한 최고 누적 시간은 기기 안에서 처리합니다. 온기가 저장한 운동 자료는 백업에서 제외하며 운영자나 제3자에게 전송하지 않습니다. 광고, 마케팅, 이용 분석이나 오류 보고에도 사용하지 않습니다.
+
+설정에서 성장 기록 백업을 선택하면 사용자가 고른 위치에 파일을 저장합니다. 파일에는 레벨 계산에 쓰는 누적 운동 시간과 경험치, 첫 실행·마지막 동기화·백업 시각, 친구를 만난 시각이 들어갑니다. 개별 운동의 종류, 시각, 거리, 식별자는 넣지 않습니다. 파일은 암호화하지 않으며 운영자에게 전송하지 않습니다. iCloud Drive나 Google Drive 같은 클라우드 위치를 고르면 해당 서비스에 보관됩니다. 복구를 선택하면 고른 파일을 읽어 기기의 성장 기록을 바꿉니다. 앱을 삭제해도 백업 파일은 남으므로 필요 없으면 직접 삭제하세요.
 
 Android에서는 헬스 커넥트의 앱 권한에서 온기를 선택하세요. iOS에서는 건강 앱에서 프로필 사진을 누르고 개인정보 보호 아래의 앱 목록에서 온기를 선택해 읽기 권한을 변경할 수 있습니다. 권한을 끄면 이후 접근이 중단됩니다. 이미 저장한 자료와 성장 기록까지 지우려면 기기에서 온기 앱을 삭제하세요. 건강 앱의 원본은 그대로 남습니다.
 
@@ -24,7 +26,7 @@ Android에서는 헬스 커넥트의 앱 권한에서 온기를 선택하세요.
 
 Google Firebase Analytics와 Crashlytics의 자동 수집은 기본적으로 꺼져 있습니다. 각 항목에 동의한 경우에만 다음 정보를 Google에 전송할 수 있습니다.
 
-- 이용 분석은 기능 개선을 위해 연결·새로고침 버튼 사용, 불꽃과의 상호작용, 메뉴 선택 및 앱 인스턴스 식별자와 기기 정보를 처리합니다.
+- 이용 분석은 기능 개선을 위해 첫 안내 진행, 메뉴 이동, 불꽃·친구와의 교감, 도감과 추억 열람, 기록 탐색, 건강 앱 연결·새로고침 요청, 성장 백업·복구 요청과 설정 사용을 집계합니다. 앱 인스턴스 식별자, 앱·기기 정보, 세션과 이용 시각, 대략적인 지역도 처리합니다. 건강 앱 권한 결과, 운동 기록, 레벨, XP와 백업 파일은 전송하지 않습니다. 거절해도 모든 기능을 사용할 수 있고 설정의 ‘앱 사용 분석’에서 언제든 철회할 수 있습니다.
 - 오류 보고는 장애 조사를 위해 오류 단계와 코드, 충돌 시 호출 기록, 설치 식별자와 앱·기기 정보를 처리합니다.
 
 운동 유무, 운동 식별자, 시각과 운동량은 보내지 않습니다. 전송된 진단 정보의 처리와 보관에 관한 자세한 내용은 [Firebase 개인정보 보호 안내](https://firebase.google.com/support/privacy?hl=ko)를 참고하세요.
@@ -49,7 +51,9 @@ No account is required. If you connect Apple Health or Health Connect and grant 
 
 ### Storage and deletion
 
-Workout data, first launch and sync times, total active time and the highest total used for growth stay on your device. Ongi excludes its workout files from backups. It never sends health data to the developer or third parties or uses it for advertising, marketing, analytics or crash reporting.
+Workout data, first launch and sync times, total active time and the highest total used for growth are processed on your device. Ongi excludes its workout files from backups. It never sends health data to the developer or third parties or uses it for advertising, marketing, analytics or crash reporting.
+
+If you choose Back up growth in Settings, Ongi saves a file to the location you pick. It contains the total active time and XP used for your level, the first launch, last sync and backup times and the times you met your friends. It never includes the type, time, distance or ID of individual workouts. The file is not encrypted and is not sent to the developer. If you pick a cloud location such as iCloud Drive or Google Drive, that service stores the file. Restore growth reads the file you pick and replaces the growth on your device. The file remains after you delete Ongi, so delete it yourself when you no longer need it.
 
 On Android, manage Ongi in Health Connect app permissions. On iOS, tap your profile picture in Health and choose Ongi in the apps list under Privacy. Turn off read access. To remove existing local copies and growth history, delete Ongi from your device. Your original workouts remain in the original service.
 
@@ -57,7 +61,7 @@ On Android, manage Ongi in Health Connect app permissions. On iOS, tap your prof
 
 Automatic collection is off by default. Only with your separate consent for each service may Ongi send the following information to Google.
 
-- Firebase Analytics uses connect and refresh actions, flame interactions, menu selections, an app instance ID and device information to help improve features.
+- To improve features, Firebase Analytics measures onboarding, navigation, flame and friend interactions, book and memory views, record browsing, connection and refresh requests, backup and restore requests, and settings use. It also processes an app instance ID, app and device information, sessions, usage times and approximate region. This excludes health permission results, workouts, levels, XP and backup files. Declining does not limit features. You can withdraw consent in Settings under Usage analytics.
 - Firebase Crashlytics uses error stages and codes, crash stack traces, installation IDs and app and device information to investigate failures.
 
 These reports exclude workout availability, IDs, times and measurements. See [Firebase privacy and security](https://firebase.google.com/support/privacy) for processing and retention details.
