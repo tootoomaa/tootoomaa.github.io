@@ -8,11 +8,11 @@ on_site_search_exclude: true
 
 Kwangsoo Kim · [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com) · [English](#english)
 
-최종 수정일 2026년 12월 30일
+최종 수정일 2027년 1월 2일
 
 ## 건강 앱에서 읽는 정보
 
-온기는 회원가입 없이 사용할 수 있습니다. 건강 앱 연결을 선택하고 읽기를 허용하면 Apple HealthKit 또는 Android 헬스 커넥트에서 온기를 처음 실행한 뒤 시작한 운동을 읽습니다. 운동 종류, 시작·종료 시각, 실제 운동 시간, 거리(있는 경우)를 이용해 기록과 추억을 표시하고 불꽃의 성장을 계산합니다. Android에서는 일시 정지와 휴식 구간을 제외하며, 거리 읽기를 허용하면 기록 출처와 시간으로 해당 운동의 거리를 연결합니다. 같은 운동을 두 번 세지 않도록 운동 식별자를 사용합니다. iOS에서는 읽기 권한이 켜져 있는지 앱이 알 수 없으므로, 새로 읽힌 운동이 없으면 그 전에 한 운동이 하나라도 있는지 확인합니다. 이 결과는 연결 상태를 표시할 때만 사용하며 저장하거나 기록·성장에 반영하지 않습니다. 건강 앱에 기록을 쓰거나 수정하지 않습니다.
+온기는 회원가입 없이 사용할 수 있습니다. 건강 앱 연결을 선택하고 읽기를 허용하면 Apple HealthKit 또는 Android 헬스 커넥트에서 온기를 처음 실행한 뒤 시작한 운동을 읽습니다. 운동 종류, 시작·종료 시각, 실제 운동 시간을 이용해 기록과 추억을 표시하고 불꽃의 성장을 계산합니다. Android는 운동 세션 읽기 권한만 사용하며 일시 정지와 휴식 구간을 제외합니다. Android에서는 거리, 걸음 수, 칼로리, 심박수 등 별도 건강 데이터에 접근하지 않습니다. iOS에서는 운동 기록에 포함된 거리가 있을 때 거리와 평균 페이스를 표시합니다. 같은 운동을 두 번 세지 않도록 운동 식별자를 사용합니다. iOS에서는 읽기 권한이 켜져 있는지 앱이 알 수 없으므로, 새로 읽힌 운동이 없으면 그 전에 한 운동이 하나라도 있는지 확인합니다. 이 결과는 연결 상태를 표시할 때만 사용하며 저장하거나 기록·성장에 반영하지 않습니다. 건강 앱에 기록을 쓰거나 수정하지 않습니다.
 
 ## 보관과 삭제
 
@@ -41,13 +41,13 @@ Google Firebase Analytics와 Crashlytics의 자동 수집은 기본적으로 꺼
 
 ## English
 
-**Ongi Privacy Policy** · Last updated December 30, 2026
+**Ongi Privacy Policy** · Last updated January 2, 2027
 
 Developer: Kwangsoo Kim · [tootoomaa@gmail.com](mailto:tootoomaa@gmail.com)
 
 ### Apple Health and Health Connect
 
-No account is required. If you connect Apple Health or Health Connect and grant read access, Ongi uses the selected service to read workouts that started after you first opened Ongi. It uses workout type, start and end times, active duration and available distance to show your history and memories and calculate growth. On Android we exclude recorded pauses and rests and use the recording source and time to match optional distance data. Workout IDs prevent double counting. On iOS an app cannot see whether read access is on, so when no such workout is found Ongi checks whether any older workout exists. It uses the result only to show the connection status and never saves it or counts it toward history or growth. Ongi does not write to either health service.
+No account is required. If you connect Apple Health or Health Connect and grant read access, Ongi uses the selected service to read workouts that started after you first opened Ongi. It uses workout type, start and end times, and active duration to show your history and memories and calculate growth. On Android, Ongi requests only read access to exercise sessions and excludes recorded pauses and rests. It does not access separate distance, steps, calories, or heart rate data on Android. On iOS it displays distance and average pace when included in a workout. Workout IDs prevent double counting. On iOS an app cannot see whether read access is on, so when no such workout is found Ongi checks whether any older workout exists. It uses the result only to show the connection status and never saves it or counts it toward history or growth. Ongi does not write to either health service.
 
 ### Storage and deletion
 
